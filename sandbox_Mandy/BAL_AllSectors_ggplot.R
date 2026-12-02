@@ -223,7 +223,7 @@ BALplot_combined
 
 # Save plot
 dir.create("figures", showWarnings = FALSE, recursive = TRUE)
-output_path <- "figures/plots/combined_biomass_acl_ggplot_2.png"
+output_path <- "figures/plots/combined_biomass_acl_ggplot_final.png"
 png(output_path, width = 19, height = 11, units = "in", res = 500, pointsize = 20)
 print(BALplot_combined)
 dev.off()
@@ -331,13 +331,11 @@ redSnapper_landings <- read_xlsx(rs_landings_file, sheet = 2) %>%
   filter(year >= 2018)
 rs_private_landings <- redSnapper_landings[which(redSnapper_landings$Sector == 'Private Angler'),c('year','ACL')] 
 colnames(rs_private_landings)[2] <- 'Private_ACL'
-
 sero_recreational_rs <- sero_recreational[which(sero_recreational$species == 'Red Snapper'),] %>%
   left_join(., rs_private_landings, by = 'year') %>%
   mutate(acl2 = acl - (Private_ACL/1000000)) %>%
   mutate(acl = ifelse(is.na(acl2), acl, acl2)) %>%
   select(-c(Private_ACL, acl2))
-
 sero_recreational <- rbind(sero_recreational[-which(sero_recreational$species == 'Red Snapper'),],
                            sero_recreational_rs)
 
@@ -367,49 +365,4 @@ png(output_path, width = 19, height = 10, units = "in", res = 500, pointsize = 2
 print(BALplot_recreational)
 dev.off()
 
-
-# 6. SPECIES WITH SEPARATE RECREATIONAL AND COMMERCIAL ACLS: COMMERCIAL PLOTS LIMITED TO REC SP-------------------
-
-# Filter & Clean Commercial ACL Data
-sero_commercialSpp       <- sero_recreationalSpp[-grep('Water Grouper|Tilefish',sero_recreationalSpp)]
-sero_commercial          <- sero_comm[which(tolower(sero_comm$sector) == "commercial" & sero_comm$species %in% sero_commercialSpp), ]
-
-# Make an index for deep and shallow water grouper
-#   * Use Yellowedge grouper biomass as proxy for deep water grouper biomass
-#   * Use Scamp biomass as proxy for shallow water grouper biomass
-sero_commercialSpp_indx  <- data.frame('complex' = sero_commercialSpp) %>%
-  mutate(species = ifelse(complex == 'Deep Water Grouper', 'Yellowedge Grouper', 
-                          ifelse(complex  == 'Shallow Water Grouper', 'Scamp Grouper', complex))) 
-
-# Filter biomass data 
-biomass_commercial <- biomass_long[which(biomass_long$species %in% unique(c(sero_commercialSpp_indx$complex, sero_commercialSpp_indx$species))),] %>%
-  mutate(species = ifelse(species == 'Yellowedge Grouper', 'Deep Water Grouper', 
-                          ifelse(species  == 'Scamp Grouper', 'Shallow Water Grouper', species)))
-
-unique(biomass_commercial$species)
-
-
-# Plot by looping over each species and wrapping outputs together
-BALplt_lst_comm    <- list()
-for(i in 1:length(sero_commercialSpp)){BALplt_lst_comm[[i]] <- f.plotBAL(sp           = sero_commercialSpp[i],
-                                                                         sero_data    = sero_commercial,
-                                                                         biomass_data = biomass_commercial)}
-#BALplt_lst_comm[[10]] <- guide_area() # Add guide to bottom white space
-BALplot_commercial    <- wrap_plots(BALplt_lst_comm) + 
-  plot_layout(guides = "collect", axis_titles = "collect") +
-  plot_annotation("Commercial Catch Limits, Landings & Stock Biomass Trends",
-                  theme = theme(plot.title = element_text(hjust = 0.5, size = 16, face = "bold"),
-                                theme(legend.position = "bottom")))
-BALplot_commercial
-
-# Save plot
-dir.create("figures", showWarnings = FALSE, recursive = TRUE)
-output_path <- "figures/plots/commercial_limitedSpp_biomass_acl_ggplot.png"
-png(output_path, width = 15, height = 11, units = "in", res = 500, pointsize = 20)
-print(BALplot_commercial)
-dev.off()
-
-# Clean up environment
-keepls <- c(keepls, 'sero_recreationalSpp', 'BALplot_recreational')
-rm(list = ls()[which(!ls() %in% keepls)])
 
