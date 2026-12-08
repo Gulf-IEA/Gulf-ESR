@@ -26,10 +26,9 @@ plot_filename <- here(paste0("figures/plots/", root_name, "_plot.png"))
 #   - Filename should use the syntax rootname_descriptivename
 
 ### confidential Coastal Fisheries Logbook Data (NDA required)
-cflp_dir <- Sys.getenv("CFLP_DATA_DIR", unset = here("data", "confidential", "cflp"))
-cflp_file <- file.path(cflp_dir, "CFLPBlake.rds")
-if (!file.exists(cflp_file)) stop("Missing CFLP data file: ", cflp_file, call. = FALSE)
-cflp <- readRDS(cflp_file)
+setwd('~/CMP/data/cflp/')
+cflp <- readRDS('CFLPBlake.rds')
+names(cflp)
 cflp_gom <- subset(cflp, cflp$REGION == "GOM") # select only Gulf
 
 #----------------------------------------------------
