@@ -34,10 +34,15 @@ red_snapper_df <- data.frame(
 
 print(red_snapper_df)
 
-# Pivot and make the data match the sero_acl_scrape.csv file
-spp	year	sector	total_landings_lbs	acl_lbs	acl_percent
-red_snapper_df %>%
-  dplyr::
+# Pivot and make the column names and format match the sero_acl_scrape.csv file 
+red_snapper_df <- red_snapper_df %>%
+  pivot_longer(!Year, names_to = 'state', values_to = 'total_landings_lbs') %>%
+  mutate(spp    = 'Red Snapper',
+         sector = 'recreational') %>%
+  dplyr::rename(year = Year)
 
 
-write.csv()
+# Save the file
+write.csv(red_snapper_df,
+          './data/intermediate/stateRecreational_RedSnapperLandings_Scrape.csv', 
+          row.names = FALSE)

@@ -1,4 +1,4 @@
-"Year","state","total_landings_lbs","spp","sector"
+"year","state","total_landings_lbs","species","sector"
 2018,"Texas",254970,"Red Snapper","recreational"
 2018,"Louisiana",736714,"Red Snapper","recreational"
 2018,"Mississippi",131914,"Red Snapper","recreational"
