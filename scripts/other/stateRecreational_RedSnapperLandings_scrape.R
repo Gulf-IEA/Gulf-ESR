@@ -37,7 +37,7 @@ print(red_snapper_df)
 # Pivot and make the column names and format match the sero_acl_scrape.csv file 
 red_snapper_df <- red_snapper_df %>%
   pivot_longer(!Year, names_to = 'state', values_to = 'total_landings_lbs') %>%
-  mutate(spp    = 'Red Snapper',
+  mutate(species= 'Red Snapper',
          sector = 'recreational') %>%
   dplyr::rename(year = Year)
 
