@@ -1,23 +1,26 @@
-# SCRIPT: Scrape_StateRec_RedSnapperLandings.R
-# AUTHOR: J. THORR
+# SCRIPT:    stateRecreational_RedSnapperLandings_Scrape.R
+# AUTHOR:    J. THORR
 # OBJECTIVE: Extract state-wide recreational Red Snapper landings data
 #            online source
-
 
 library(pdftools)
 library(stringr)
 
 pdf_url <- "https://www.fisheries.noaa.gov/s3/2025-01/Gulf_red_snap_Private_landings_thru23_Jan25update.pdf"
 
-# 1. Extract text from page 1
+# Extract text from page with table of state-specific landings:
+# "The following landings are based on state survey program estimates 
+#   as reported to NOAA Fisheries by each Gulf state. All landings 
+#   are in pounds whole weight"
 page_1_text <- pdf_text(pdf_url)[1]
-lines <- str_split(page_1_text, "\r?\n")[[1]]
+lines       <- str_split(page_1_text, "\r?\n")[[1]]
 
-# 2. Keep only the rows belonging to the first table (2018–2023)
-table_rows <- str_subset(lines, "^\\s*(2018|2019|2020|2021|2022|2023)\\s+")
+# Match year rows, split on whitespace, and keep ONLY rows with 6 columns (Year + 5 states)
+year_lines <- str_subset(str_trim(lines), "^(2018|2019|2020|2021|2022|2023)\\b")
+split_rows <- str_split(year_lines, "\\s+")
+six_col_rows <- split_rows[lengths(split_rows) == 6]
 
-# 3. Parse whitespace-separated columns into a matrix, then data.frame
-parsed_matrix <- do.call(rbind, str_split(str_trim(table_rows), "\\s+"))
+parsed_matrix <- do.call(rbind, six_col_rows)
 
 red_snapper_df <- data.frame(
   Year         = as.integer(parsed_matrix[, 1]),
@@ -28,3 +31,13 @@ red_snapper_df <- data.frame(
   West_Florida = as.numeric(str_remove_all(parsed_matrix[, 6], ",")),
   stringsAsFactors = FALSE
 )
+
+print(red_snapper_df)
+
+# Pivot and make the data match the sero_acl_scrape.csv file
+spp	year	sector	total_landings_lbs	acl_lbs	acl_percent
+red_snapper_df %>%
+  dplyr::
+
+
+write.csv()
