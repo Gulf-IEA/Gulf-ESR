@@ -1,0 +1,770 @@
+"SPECIES_ITIS","COMMON_NAME","SCIENTIFIC_NAME","SPECIES_NMFS"
+"170046","MAJOR, SERGEANT","Abudefduf saxatilis",NA
+"172451","WAHOO","Acanthocybium solandri","4710"
+"173246","COWFISH, HONEYCOMBED","Acanthostracion polygonius",NA
+"173245","COWFISH, SCRAWLED","Acanthostracion quadricornis",NA
+"172250","SURGEONFISHES","Acanthuridae",NA
+"172252","SURGEON, OCEAN","Acanthurus bahianus",NA
+"172253","DOCTORFISH","Acanthurus chirurgus",NA
+"172254","TANG, BLUE","Acanthurus coeruleus",NA
+"161064","STURGEONS","Acipenseridae","4211"
+"052541","ANEMONE, OTHER","Actiniidae",NA
+"161061","FISHES, RAY-FINNED","Actinopterygii",NA
+"052016","CORALS, SOFT","Alcyonacea",NA
+"168602","POMPANO, AFRICAN","Alectis ciliaris",NA
+"551771","ALLIGATOR","Alligator mississippiensis","9007"
+"159915","SHARKS, THRESHER","Alopias",NA
+"159921","SHARK, THRESHER, BIGEYE","Alopias superciliosus","3510"
+"159916","SHARK, THRESHER","Alopias vulpinus","3509"
+"161701","HERRINGS, RIVER","Alosa","0010"
+"161704","SHAD, HICKORY","Alosa mediocris","1730"
+"161702","SHAD, AMERICAN","Alosa sapidissima","3474"
+"167746","HAMLET, MUTTON","Alphestes afer",NA
+"096601","SHRIMPS, PISTOL OR SNAPPING","Alpheus",NA
+"173134","FILEFISH, SCRAWLED","Aluterus scriptus",NA
+"080035","THREERIDGE","Amblema plicata",NA
+"170224","HAWKFISH, REDSPOTTED","Amblycirrhitus pinos",NA
+"164034","BULLHEADS","Ameiurus",NA
+"161104","BOWFIN","Amia calva","0360"
+"065164","POLYCHAETE, FIREWORM","Amphinomidae",NA
+"161127","EEL, AMERICAN","Anguilla rostrata","1141"
+"161123","EELS","Anguilliformes",NA
+"202423","ANIMALIA","Animalia",NA
+"169084","MARGATE, BLACK","Anisotremus surinamensis",NA
+"169086","PORKFISH","Anisotremus virginicus","2750"
+"164518","FROGFISHES","Antennariidae",NA
+"164524","FROGFISH, OCELLATED","Antennarius ocellatus",NA
+"167772","BASS, THREADNOSE","Anthias tenuis",NA
+"051938","CORALS","Anthozoa",NA
+"173885","Antillocoris","Antillocoris",NA
+"173423","FROGS","Anura",NA
+"208674","TURTLES, NORTH AMERICAN SOFTSHELL","Apalone",NA
+"169364","DRUM, FRESHWATER","Aplodinotus grunniens","3530"
+"078022","HARES, SEA","Aplysiidae",NA
+"168204","FLAMEFISH","Apogon maculatus",NA
+"168207","CARDINALFISH, TWOSPOT","Apogon pseudomaculatus",NA
+"168196","CARDINALFISHES","Apogonidae",NA
+"168926","SNAPPER, JOBFISH OR UKU","Aprion virescens","3769"
+"168899","SNAPPER, BLACK","Apsilus dentatus","3755"
+"157906","URCHIN, PURPLE-SPINED SEA","Arbacia punctulata",NA
+"169189","SHEEPSHEAD","Archosargus probatocephalus","3560"
+"079734","SCALLOP, ATLANTIC CALICO","Argopecten gibbus","8005"
+"079737","SCALLOP, BAY","Argopecten irradians","8001"
+"164157","CATFISHES, SEA","Ariidae","3380"
+"680665","CATFISH, HARDHEAD","Ariopsis felis",NA
+"158854","TUNICATES, SEA SQUIRTS","Ascidiacea",NA
+"097306","CRAYFISHES, FRESHWATER","Astacoidea","7210"
+"156862","STARS, OTHER SEA","Asteroidea",NA
+"158358","CUCUMBER, FISSURED SEA","Astichopus multifidus",NA
+"157366","STAR, BASKET","Astrophyton muricatum",NA
+"171056","STARGAZER, SOUTHERN","Astroscopus y-graecum",NA
+"201897","GAR, ALLIGATOR","Atractosteus spatula",NA
+"166411","TRUMPETFISH","Aulostomus maculatus",NA
+"172456","MACKEREL, FRIGATE","Auxis thazard","1320"
+"164159","CATFISH, GAFFTOPSAIL","Bagre marinus",NA
+"173137","TRIGGERFISHES","Balistes","4560"
+"173138","TRIGGERFISH, GRAY","Balistes capriscus",NA
+"173139","TRIGGERFISH, QUEEN","Balistes vetula",NA
+"173128","TRIGGERFISHES","Balistidae",NA
+"052774","ANEMONE, RINGED","Bartholomea annulata",NA
+"164412","TOADFISHES","Batrachoididae",NA
+"165546","NEEDLEFISHES","Belonidae",NA
+"166155","BREAM, RED","Beryx decadactylus",NA
+"079118","CLAMS","Bivalvia",NA
+"171124","BLENNY, OTHER","Blenniidae",NA
+"170483","HOGFISH, SPOTFIN","Bodianus pulchellus",NA
+"170484","HOGFISH, SPANISH","Bodianus rufus",NA
+"172714","FLOUNDERS, LEFTEYED","Bothidae",NA
+"098276","CRABS, BRACHYURA","Brachyura",NA
+"170287","POMFRETS","Bramidae","2710"
+"161731","MENHADENS","Brevoortia","2210"
+"161732","MENHADEN, ATLANTIC","Brevoortia tyrannus",NA
+"164740","CUSK","Brosme brosme","0960"
+"164818","BROTULA, BEARDED","Brotula barbata","1144"
+"009309","BRYOPSIDALES","Bryopsidales",NA
+"155469","BRYOZOA, ECTOPROCTA","Bryozoa",NA
+"073106","SNAIL, FROGSNAIL","Bursidae",NA
+"074071","WHELK, KNOBBED","Busycon carica",NA
+"074075","WHELK, LIGHTNING","Busycon sinistrum",NA
+"169196","PORGY, GRASS","Calamus arctifrons",NA
+"169197","PORGY, JOLTHEAD","Calamus bajonado","3312"
+"169200","PORGY, WHITEBONE","Calamus leucosteus","3306"
+"169201","PORGY, KNOBBED","Calamus nodosus",NA
+"169203","PORGY, LITTLEHEAD","Calamus proridens",NA
+"098340","CRABS, BOX","Calappidae",NA
+"098205","HERMIT, ORANGECLAW","Calcinus tibicen",NA
+"098696","CRAB, BLUE","Callinectes sapidus","7000"
+"171691","DRAGONETS","Callionymidae",NA
+"098678","CRAB, JONAH","Cancer borealis",NA
+"173157","FILEFISH, WHITESPOTTED","Cantherhines macrocerus",NA
+"173158","FILEFISH, ORANGESPOTTED","Cantherhines pullus",NA
+"173170","TRIGGERFISH, OCEAN","Canthidermis sufflamen","4562"
+"173320","PUFFER, SHARPNOSE","Canthigaster rostrata",NA
+"168584","JACKS","Carangidae",NA
+"168607","JACK, YELLOW","Carangoides bartholomaei",NA
+"168615","JACK, BAR","Carangoides ruber",NA
+"168612","RUNNER, BLUE","Caranx crysos","0270"
+"168609","JACK, CREVALLE","Caranx hippos","0870"
+"168610","JACK, HORSE-EYE","Caranx latus","1800"
+"168613","JACK, BLACK","Caranx lugubris","1805"
+"160304","SHARK, BLACKNOSE","Carcharhinus acronotus",NA
+"160307","SHARK, BIGNOSE","Carcharhinus altimus",NA
+"160401","SHARK, SPINNER","Carcharhinus brevipinna","3496"
+"160310","SHARK, SILKY","Carcharhinus falciformis",NA
+"160409","SHARK, FINETOOTH","Carcharhinus isodon",NA
+"160275","SHARK, BULL","Carcharhinus leucas","3497"
+"160318","SHARK, BLACKTIP","Carcharhinus limbatus","3495"
+"160268","SHARK, DUSKY","Carcharhinus obscurus",NA
+"160289","SHARK, SANDBAR","Carcharhinus plumbeus","3513"
+"160413","SHARK, NIGHT","Carcharhinus signatus",NA
+"159888","SHARK, SAND TIGER","Carcharias taurus","3482"
+"159903","SHARK, WHITE","Carcharodon carcharias","3512"
+"099128","CRAB, BLUE LAND","Cardisoma guanhumi",NA
+"173830","TURTLE, LOGGERHEAD","Caretta caretta","8114"
+"051774","CASSIOPEA, JAMAICAN","Cassiopea xanthochana",NA
+"073001","SNAIL, HELMET","Cassis",NA
+"163892","SUCKERS","Catostomidae","4230"
+"006962","PLANT, CAULERPA","Caulerpaceae",NA
+"168544","TILEFISH, GOLDFACE","Caulolatilus chrysops","4472"
+"168541","TILEFISH, BLACKLINE","Caulolatilus cyanops","4476"
+"168542","TILEFISH, ANCHOR","Caulolatilus intermedius",NA
+"168543","TILEFISH, BLUELINE","Caulolatilus microps",NA
+"168093","SUNFISHES","Centrarchidae","4260"
+"167648","SNOOK, COMMON","Centropomus undecimalis","3790"
+"167686","BASSES, MIXED SEA","Centropristis",NA
+"167690","BASS, BANK SEA","Centropristis ocyurus",NA
+"167691","BASS, ROCK SEA","Centropristis philadelphica",NA
+"167687","BASS, BLACK SEA","Centropristis striata","3360"
+"169611","CHERUBFISH","Centropyge argi",NA
+"181220","GRAYSBY","Cephalopholis cruentata","1428"
+"167740","GROUPER, CONEY","Cephalopholis fulva",NA
+"071935","CERITHIDEA","Cerithidea",NA
+"620991","CRAB, GOLDEN DEEPSEA","Chaceon fenneri",NA
+"620992","CRAB, RED DEEPSEA","Chaceon quinquedens",NA
+"169539","SPADEFISH, ATLANTIC","Chaetodipterus faber",NA
+"169558","BUTTERFLYFISH, FOUREYE","Chaetodon capistratus",NA
+"169556","BUTTERFLYFISH, SPOTFIN","Chaetodon ocellatus",NA
+"169562","BUTTERFLYFISH, REEF","Chaetodon sedentarius",NA
+"169563","BUTTERFLYFISH, BANDED","Chaetodon striatus",NA
+"169554","ANGELFISHES","Chaetodontidae",NA
+"081649","CLAM, JEWEL BOX","Chamidae",NA
+"171165","BLENNY, FLORIDA","Chasmodes saburrae",NA
+"173833","TURTLE, GREEN","Chelonia mydas","8112"
+"173752","TURTLES, SNAPPING","Chelydra serpentina","8116"
+"173383","BURRFISHES, SPINY BOXFISHES","Chilomycterus",NA
+"615846","BURRFISH, STRIPED","Chilomycterus schoepfi",NA
+"005414","ALGAE, GREEN","Chlorophyta",NA
+"168670","BUMPER, ATLANTIC","Chloroscombrus chrysurus",NA
+"159785","SHARKS","Chondrichthyes","3508"
+"170080","CHROMIS, BLUE","Chromis cyanea",NA
+"613242","REEFFISH,YELLOWTAIL","Chromis enchrysura",NA
+"170082","SUNSHINEFISH","Chromis insolata",NA
+"170084","CHROMIS, BROWN","Chromis multilineata",NA
+"170086","REEFFISH, PURPLE","Chromis scotti",NA
+"173782","TURTLES, PAINTED","Chrysemys","8111"
+"170496","WRASSE, CREOLE","Clepticus parrae",NA
+"098191","HERMIT, TRICOLOR","Clibanarius tricolor",NA
+"098188","HERMIT, THINSTRIPE","Clibanarius vittatus",NA
+"161700","HERRINGS","Clupeidae",NA
+"157987","BISCUITS, SEA","Clypeaster",NA
+"157988","BISCUIT, INFLATED SEA","Clypeaster prostratus",NA
+"157989","DOLLAR, SAND","Clypeaster subdepressus",NA
+"097916","CRABS, LAND HERMIT","Coenobitidae",NA
+"052627","ANEMONE, GIANT CARIBBEAN","Condylactis gigantea",NA
+"161326","EEL, CONGER","Conger oceanicus","1142"
+"161324","EELS, CONGER","Congridae",NA
+"169090","GRUNT, BARRED","Conodon nobilis",NA
+"075281","SNAIL, CONE","Conus",NA
+"168195","BULLEYE","Cookeolus japonicus",NA
+"052460","CORALLIMORPHARIA","Corallimorpharia",NA
+"012303","CORALLINACEAE","Corallinaceae",NA
+"161932","WHITEFISHES","Coregonus","0720"
+"168790","DOLPHINFISH","Coryphaena","1050"
+"168791","DOLPHIN","Coryphaena hippurus",NA
+"167196","SCULPINS","Cottidae","3260"
+"079872","OYSTER, EASTERN","Crassostrea virginica","7891"
+"158541","STARS, FEATHER","Crinoidea",NA
+"083677","CRUSTACEANS","Crustacea",NA
+"163537","CARP, GRASS","Ctenopharyngodon idella","4800"
+"073048","TRITON, ANGULAR","Cymatium femorale",NA
+"169238","SEATROUTS","Cynoscion",NA
+"169243","SEATROUT, SAND","Cynoscion arenarius","3455"
+"169239","SEATROUT, SPOTTED","Cynoscion nebulosus","3447"
+"169240","SEATROUT, SILVER","Cynoscion nothus",NA
+"169241","WEAKFISH","Cynoscion regalis","3446"
+"072774","TONGUE, FLAMINGO","Cyphoma gibbosum",NA
+"072743","COWRIE, ATLANTIC DEER","Cypraea cervus",NA
+"072767","COWRIE, MEASLED","Cypraea zebra",NA
+"163342","MINNOWS","Cyprinidae","2230"
+"165629","KILLIFISHES","Cyprinodontidae","2231"
+"163344","CARP, COMMON","Cyprinus carpio","0630"
+"081796","ANGELWING","Cyrtopleura costata",NA
+"098194","HERMIT, STAREYE","Dardanus venosus",NA
+"160946","STINGRAYS","Dasyatidae",NA
+"160951","STINGRAY, SOUTHERN","Dasyatis americana",NA
+"095599","CRAB","Decapoda","7190"
+"095599","CRABS, SHRIMPS, LOBSTERS","Decapoda","7381"
+"168723","SCADS","Decapterus","0750"
+"168725","SCAD, ROUND","Decapterus punctatus",NA
+"047528","SPONGES, DEMOSPONGIAE","Demospongiae",NA
+"095600","SHRIMP, MARINE","Dendrobranchiata",NA
+"167744","GROUPER, MARBLED","Dermatolepis inermis","1417"
+"157877","URCHIN, LONG-SPINED SEA","Diadema antillarum",NA
+"169029","POMPANO, IRISH","Diapterus auratus",NA
+"173392","BALLOONFISH","Diodon holocanthus",NA
+"173391","PORCUPINEFISH","Diodon hystrix",NA
+"167796","PERCH, DWARF SAND","Diplectrum bivittatum",NA
+"167793","PERCH, SAND","Diplectrum formosum",NA
+"169192","PINFISH, SPOTTAIL","Diplodus holbrooki",NA
+"719026","CORALLIMORPH, DISCOSOMA","Discosoma Ruppell and Leuckart,",NA
+"161737","SHAD, GIZZARD","Dorosoma cepedianum","1340"
+"161738","SHAD, THREADFIN","Dorosoma petenense","3470"
+"1095381","TREEFROG, GREEN","Dryophytes cinereus",NA
+"1095495","TREEFROG, GRAY","Dryophytes versicolor",NA
+"168567","REMORAS, OTHER","Echeneidae",NA
+"168575","SHARKSUCKER","Echeneis naucrates",NA
+"157187","STARFISH, SPINY","Echinaster sentus",NA
+"157821","URCHINS, SEA","Echinoidea",NA
+"157958","URCHIN, ROCK BORING","Echinometra lucunter",NA
+"636776","GOBY, YELLOWLINE","Elacatinus horsti",NA
+"636786","GOBY,NEON","Elacatinus oceanops",NA
+"168738","RUNNER, RAINBOW","Elagatis bipinnulata","1814"
+"159786","SHARKS, SMALL COASTAL","Elasmobranchii",NA
+"172171","SLEEPERS","Eleotridae",NA
+"161111","LADYFISH","Elops saurus","4410"
+"567533","SLUG, LETTUCE","Elysia crispata",NA
+"171405","BLENNY, SAILFIN","Emblemaria pandionis",NA
+"638337","BLENNY, GLASS","Emblemariopsis diaphanus",NA
+"158028","DOLLAR, NOTCHED SAND","Encope emarginata",NA
+"553173","ANCHOVIES","Engraulidae",NA
+"553178","SPADEFISH","Ephippidae","3810"
+"167696","HIND, ROCK","Epinephelus adscensionis","1412"
+"167698","HIND, SPECKLED","Epinephelus drummondhayi","1411"
+"167699","GROUPER, YELLOWEDGE","Epinephelus flavolimbatus","1415"
+"167700","HIND, RED","Epinephelus guttatus","1413"
+"167695","GROUPER, GOLIATH","Epinephelus itajara","1850"
+"167702","GROUPER, RED","Epinephelus morio",NA
+"167703","GROUPER, MISTY","Epinephelus mystacinus","1420"
+"167704","GROUPER, WARSAW","Epinephelus nigritus","4740"
+"167705","GROUPER, SNOWY","Epinephelus niveatus","1414"
+"167706","GROUPER, NASSAU","Epinephelus striatus",NA
+"072232","SNAIL, WENTLETRAP","Epitoniidae",NA
+"169314","JACKKNIFE-FISH","Equetus lanceolatus",NA
+"169317","DRUM, SPOTTED","Equetus punctatus",NA
+"098888","CRAB, REDFINGER RUBBLE","Eriphia gonagra",NA
+"168840","ROVER, CRIMSON","Erythrocles monodi","2525"
+"168902","SNAPPER, QUEEN","Etelis oculatus","3770"
+"161743","HERRING, ROUND","Etrumeus teres",NA
+"157826","URCHIN, SLATE PENCIL","Eucidaris tribuloides",NA
+"563987","SHARK, LARGE PELAGIC SPECIES","Euselachii",NA
+"172402","TUNA, LITTLE TUNNY","Euthynnus alletteratus","4653"
+"172405","SKIPJACK, BLACK","Euthynnus lineatus","3690"
+"165431","FLYINGFISHES","Exocoetidae",NA
+"684690","SHRIMP,FARFANTEPENAEUS","Farfantepenaeus","7309"
+"551570","SHRIMP, NORTHERN BROWN","Farfantepenaeus aztecus","7310"
+"551574","SHRIMP, NORTHERN PINK","Farfantepenaeus duorarum","7320"
+"074182","TULIP, TRUE","Fasciolaria tulipa",NA
+"019081","SNAIL, FIG","Ficus",NA
+"166417","CORNETFISH, RED","Fistularia petimba",NA
+"166416","CORNETFISH, BLUESPOTTED","Fistularia tabacaria",NA
+"044030","FORAMS","Foraminiferida",NA
+"165651","KILLIFISH, GULF","Fundulus grandis",NA
+"164701","CODFISHES","Gadidae","0809"
+"160189","SHARK, TIGER","Galeocerdo cuvier","3515"
+"160181","SHARK, TOPE","Galeorhinus galeus","3506"
+"165882","GAMBUSIA, MANGROVE","Gambusia rhizophorae",NA
+"069459","SNAIL, OTHER","Gastropoda",NA
+"169013","MOJARRAS","Gerreidae","2250"
+"159977","SHARK, NURSE","Ginglymostoma cirratum","3480"
+"914179","OSTEICHTHYES","Gnathostomata","5290"
+"164457","CLINGFISHES","Gobiesocidae",NA
+"171746","GOBIES","Gobiidae",NA
+"171789","GOBY, NAKED","Gobiosoma bosc",NA
+"636783","GOBY, TIGER","Gobiosoma macrodon",NA
+"167798","FLAG, SPANISH","Gonioplectrus hispanus","3371"
+"172990","SOLES, NAKED AND FRINGED","Gymnachirus",NA
+"161186","MORAY, GREEN","Gymnothorax funebris",NA
+"161237","MORAY, GOLDENTAIL","Gymnothorax miliaris",NA
+"161188","MORAY, SPOTTED","Gymnothorax moringa",NA
+"161189","MORAY, BLACKEDGE","Gymnothorax nigromarginatus",NA
+"160960","RAYS, BUTTERFLY","Gymnura",NA
+"169055","GRUNTS","Haemulidae","1440"
+"169060","MARGATE","Haemulon album","1442"
+"169058","TOMTATE","Haemulon aurolineatum",NA
+"169065","GRUNT, FRENCH","Haemulon flavolineatum",NA
+"169067","COTTONWICK","Haemulon melanurum",NA
+"613026","GRUNT, WHITE","Haemulon plumierii",NA
+"170503","DICK, SLIPPERY","Halichoeres bivittatus",NA
+"170506","WRASSE, YELLOWHEAD","Halichoeres garnoti",NA
+"170507","WRASSE, CLOWN","Halichoeres maculipinna",NA
+"170509","WRASSE, BLACKEAR","Halichoeres poeyi",NA
+"170510","PUDDINGWIFE","Halichoeres radiatus",NA
+"047782","SPONGE, RED BALL","Haliclona compressa",NA
+"164593","BATFISH, OTHER","Halieutichthys",NA
+"006922","PLANT, HALIMEDA","Halimeda",NA
+"161753","PILCHARD, FALSE","Harengula clupeola",NA
+"161755","SARDINE, SCALED","Harengula jaguana",NA
+"166787","ROSEFISH, BLACKBELLY","Helicolenus dactylopterus","2420"
+"167800","BASS, LONGTAIL","Hemanthias leptus","3374"
+"167801","BARBIER, RED","Hemanthias vivanus",NA
+"168740","JACK, BLUNTNOSE","Hemicaranx amblyrhynchus",NA
+"171474","BLENNY, WRASSE","Hemiemblemaria simulus",NA
+"165459","BALLYHOOS","Hemiramphus",NA
+"165460","BALLYHOO","Hemiramphus brasiliensis","0150"
+"167289","RAVEN, SEA","Hemitripterus americanus",NA
+"098348","CRAB, CALICO BOX","Hepatus epheliticus",NA
+"168181","SNAPPER, GLASSEYE","Heteropriacanthus cruentatus",NA
+"161903","MOONEYES","Hiodontidae","2280"
+"098131","CRABS, SAND","Hippidae",NA
+"166487","SEAHORSES","Hippocampus",NA
+"166488","SEAHORSE, LINED","Hippocampus erectus",NA
+"166493","SEAHORSE, DWARF","Hippocampus zosterae",NA
+"047614","HIPPOSPONGIA","Hippospongia",NA
+"047618","SPONGES,SHEEPSWOOL","Hippospongia lachne","8203"
+"164520","SARGASSUMFISH","Histrio histrio",NA
+"169626","ANGELFISH, BLUE","Holacanthus bermudensis",NA
+"169623","ANGELFISH, QUEEN","Holacanthus ciliaris",NA
+"169625","BEAUTY, ROCK","Holacanthus tricolor",NA
+"643155","BASS, ROUGHTONGUE","Holanthias martinicensis",NA
+"166170","SQUIRRELFISHES","Holocentridae","4120"
+"158323","CUCUMBER, FLORIDA SEA","Holothuria floridana",NA
+"158330","CUCUMBER, DONKEY DUNG SEA","Holothuria mexicana",NA
+"158309","CUCUMBERS, OTHER SEA","Holothuriidae",NA
+"158140","CUCUMBERS, SEA","Holothuroidea",NA
+"097314","LOBSTER, AMERICAN","Homarus americanus","7270"
+"048739","ANIMALS, HYDRALIKE","Hydrozoa",NA
+"172513","DRIFTFISH, BLACK","Hyperoglyphe bythites","0192"
+"172512","BARRELFISH","Hyperoglyphe perciformis","0193"
+"171200","BLENNY, BARRED","Hypleurochilus bermudensis",NA
+"163691","CARP, SILVER","Hypophthalmichthys molitrix",NA
+"163692","CARP, BIGHEAD","Hypophthalmichthys nobilis",NA
+"167813","HAMLET, BARRED ","Hypoplectrus puella",NA
+"167806","HAMLET, BUTTER","Hypoplectrus unicolor",NA
+"078255","DORIS, FLORIDA REGAL","Hypselodoris edenticulata",NA
+"163996","CATFISHES, CHANNEL","Ictalurus","0661"
+"163996","CATFISHES, FORKTAIL","Ictalurus","0660"
+"163997","CATFISH, BLUE","Ictalurus furcatus","0662"
+"163998","CATFISH, CHANNEL","Ictalurus punctatus","0663"
+"163954","FISHES, BUFFALO","Ictiobus","0420"
+"163955","BUFFALO, SMALLMOUTH","Ictiobus bubalus",NA
+"160683","SHARK, COOKIECUTTER","Isistius brasiliensis","3572"
+"107921","CUCUMBER, FOUR-SIDED SEA","Isostichopus badionotus",NA
+"768125","MARLIN, BLACK","Istiompax indica","2174"
+"172486","MARLINS","Istiophoridae","2180"
+"172488","SAILFISH","Istiophorus platypterus","3026"
+"159924","SHARK, MAKO, SHORTFIN","Isurus oxyrinchus","3505"
+"159926","SHARK, MAKO, LONGFIN","Isurus paucus","3502"
+"072386","SNAIL, PURPLE SEA","Janthinidae",NA
+"768126","MARLIN, WHITE","Kajikia albida","2177"
+"172401","TUNA, SKIPJACK","Katsuwonus pelamis","4654"
+"173762","TURTLE, MUD","Kinosternon",NA
+"169503","RUDDERFISH","Kyphosidae","2990"
+"169504","CHUBS, SEA","Kyphosus",NA
+"645471","CHUB, BERMUDA","Kyphosus sectator",NA
+"170477","WRASSE, OTHER","Labridae",NA
+"171415","BLENNY, HAIRY","Labrisomus nuchipinnis",NA
+"170566","HOGFISH","Lachnolaimus maximus","1790"
+"173236","TRUNKFISHES, THREE-ANGLED","Lactophrys",NA
+"173238","TRUNKFISH, SPOTTED","Lactophrys bicaudalis",NA
+"169187","PINFISH","Lagodon rhomboides","2670"
+"159911","SHARK, PORBEAGLE","Lamna nasus","3501"
+"159851","SHARKS, PELAGIC","Lamniformes",NA
+"166326","OPAH","Lampris guttatus","2503"
+"169267","SPOT","Leiostomus xanthurus","4060"
+"158031","DOLLARS, SIX-HOLED KEYHOLE SAND","Leodia",NA
+"172362","ESCOLAR","Lepidocybium flavobrunneum","2501"
+"161092","GARFISHES","Lepisosteidae","1330"
+"161093","GARS, SLENDER","Lepisosteus",NA
+"161095","GAR, SPOTTED","Lepisosteus oculatus",NA
+"161094","GAR, LONGNOSE","Lepisosteus osseus",NA
+"161096","GAR, SHORTNOSE","Lepisosteus platostomus",NA
+"168141","BLUEGILL","Lepomis macrochirus",NA
+"098453","LIBINIA","Libinia",NA
+"079820","FILECLAM, SPINY","Lima lima",NA
+"082702","CRABS, HORSESHOE","Limulus",NA
+"082703","CRAB, HORSESHOE","Limulus polyphemus",NA
+"167827","BASSLET, CANDY","Liopropoma carmabi",NA
+"167818","BASS, WRASSE","Liopropoma eukrines",NA
+"167820","BASS, PEPPERMINT","Liopropoma rubre",NA
+"168014","BASSLET, THREELINE","Lipogramma trilineata",NA
+"775084","AMERICAN BULLFROG","Lithobates catesbeianus",NA
+"775087","GREEN FROG","Lithobates clamitans",NA
+"775091","PIG FROG","Lithobates grylio",NA
+"551680","SHRIMP, NORTHERN WHITE","Litopenaeus setiferus","7340"
+"070394","PERIWINKLES, ATLANTIC","Littorinidae",NA
+"169007","TRIPLETAIL","Lobotes surinamensis","4590"
+"082369","SQUIDS, LOLIGINIDAE","Loliginidae","8030"
+"082372","SQUID, LONGFIN LOLIGO","Loligo pealeii","8032"
+"082379","SQUID, ATLANTIC BRIEF","Lolliguncula brevis","8037"
+"164499","GOOSEFISH","Lophius americanus","0120"
+"168546","TILEFISH, GOLDEN","Lopholatilus chamaeleonticeps","4470"
+"098477","FILECLAM, ROUGH","Loxorhynchus",NA
+"168845","SNAPPERS","Lutjanidae","3768"
+"168849","SNAPPER, MUTTON","Lutjanus analis","3763"
+"168850","SCHOOLMASTER","Lutjanus apodus",NA
+"168852","SNAPPER, BLACKFIN","Lutjanus buccanella","3757"
+"168853","SNAPPER, RED","Lutjanus campechanus","3764"
+"168847","SNAPPER, CUBERA","Lutjanus cyanopterus",NA
+"168848","SNAPPER, GRAY","Lutjanus griseus","3762"
+"168857","SNAPPER, DOG","Lutjanus jocu",NA
+"168858","SNAPPER, MAHOGANY","Lutjanus mahogoni","3772"
+"168859","SNAPPER, CARIBBEAN RED","Lutjanus purpureus",NA
+"168860","SNAPPER, LANE","Lutjanus synagris","3761"
+"168861","SNAPPER, SILK","Lutjanus vivanus","3758"
+"096896","SHRIMP, CLEANER","Lysmata grabhami",NA
+"096893","SHRIMP, PEPPERMINT","Lysmata wurdemanni",NA
+"157921","URCHIN, GREEN SEA","Lytechinus variegatus",NA
+"096220","SHRIMP, FW","Macrobrachium","7305"
+"081579","VENUS, SUNRAY","Macrocallista nimbosa","7520"
+"668671","TURTLE, ALLIGATOR SNAPPING","Macroclemys temminckii",NA
+"018063","DICOTYLEDONS","Magnoliopsida",NA
+"206956","MAJOIDEA","Majoidea",NA
+"172491","MARLIN, BLUE","Makaira nigricans","2179"
+"168537","TILEFISHES","Malacanthidae","4480"
+"168548","TILEFISH, SAND","Malacanthus plumieri","4478"
+"173780","TERRAPIN, DIAMONDBACK","Malaclemys terrapin","8081"
+"171423","BLENNY, SADDLED","Malacoctenus triangulatus",NA
+"074378","SNAIL, MARGINELLA","Marginellidae",NA
+"080279","WASHBOARD","Megalonaias nervosa",NA
+"076456","SNAIL, MELAMPUS","Melampus",NA
+"164744","HADDOCK","Melanogrammus aeglefinus","1470"
+"173174","DURGON, BLACK","Melichthys niger",NA
+"158019","DOLLARS, KEYHOLE SAND","Mellita",NA
+"158018","DOLLARS, OTHER SAND","Mellitidae",NA
+"074101","CONCH, CROWN","Melongena corona",NA
+"098810","CRAB, STONE","Menippe",NA
+"098811","CRAB, FLORIDA STONE","Menippe mercenaria","7180"
+"169273","KINGFISHES","Menticirrhus","1970"
+"169274","KINGFISH, SOUTHERN","Menticirrhus americanus","1961"
+"169275","KINGFISH, GULF","Menticirrhus littoralis",NA
+"081495","CLAMS, MERCENARIA QUAHOG","Mercenaria","7480"
+"081499","CLAM, SOUTHERN QUAHOG","Mercenaria campechiensis",NA
+"081496","CLAM, NORTHERN QUAHOG","Mercenaria mercenaria",NA
+"164793","HAKE, OFFSHORE","Merluccius albidus","5080"
+"070298","CONCH, OTHER","Mesogastropoda",NA
+"098485","CRAB, FALSE ARROW","Metoporhaphis calcarata",NA
+"169283","CROAKER, ATLANTIC","Micropogonias undulatus","0925"
+"170116","DAMSELFISH, YELLOWTAIL","Microspathodon chrysurus",NA
+"098605","MITHRACULUS","Mithraculus",NA
+"098610","CRAB, RED-RIDGED CLINGING","Mithraculus forceps",NA
+"098614","MITHRACULUS RUBER","Mithraculus ruber",NA
+"098612","CRAB, GREEN CLINGING","Mithraculus sculptus",NA
+"098519","CRABS, CORAL SPIDER","Mithrax",NA
+"074544","MITER, FLORIDA","Mitra florida",NA
+"203428","FILEFISHES","Monacanthidae",NA
+"173178","FILEFISHES","Monacanthus",NA
+"167680","BASS, STRIPED","Morone saxatilis","4180"
+"170335","MULLET, STRIPED","Mugil cephalus","2341"
+"170336","MULLET, WHITE","Mugil curema","2346"
+"170333","MULLETS","Mugilidae","2347"
+"169406","GOATFISHES","Mullidae","1350"
+"169408","GOATFISH, YELLOW","Mulloidichthys martinicus",NA
+"161160","EEL, MORAYS","Muraenidae","1143"
+"073236","SNAIL, MUREX","Muricidae",NA
+"160230","DOGFISH, SMOOTH","Mustelus canis","3511"
+"160234","SHARK, SMOOTHHOUND, FLORIDA","Mustelus norrisi",NA
+"167760","GROUPER, BLACK","Mycteroperca bonaci","1422"
+"167762","GROUPER, YELLOWMOUTH","Mycteroperca interstitialis","1425"
+"167759","GROUPER, GAG","Mycteroperca microlepis","1423"
+"167763","SCAMP","Mycteroperca phenax","1424"
+"167767","GROUPER, TIGER","Mycteroperca tigris",NA
+"167764","GROUPER, YELLOWFIN","Mycteroperca venenosa",NA
+"160976","RAYS, EAGLE","Myliobatidae",NA
+"160981","RAY, BAT","Myliobatis californica",NA
+"161449","EEL, SHARPTAIL","Myrichthys breviceps",NA
+"161450","EEL, GOLDSPOTTED","Myrichthys ocellatus",NA
+"166211","SOLDIERFISH, BLACKBAR","Myripristis jacobus",NA
+"161453","EEL, SPECKLED WORM","Myrophis punctatus",NA
+"079451","MYTILIDAE","Mytilidae",NA
+"159753","HAGFISHES","Myxinidae","1500"
+"160844","RAY, LESSER ELECTRIC","Narcine brasiliensis",NA
+"074103","NASSARIUS","Nassarius",NA
+"074111","MUDSNAIL, EASTERN","Nassarius obsoletus",NA
+"074107","NASSA, BRUISED","Nassarius vibex",NA
+"072878","SNAIL, MOON","Naticidae",NA
+"168742","PILOTFISH","Naucrates ductor",NA
+"160433","SHARK, LEMON","Negaprion brevirostris","3517"
+"166794","SCORPIONFISH, SPINYCHEEK","Neomerinthe hemingwayi","3263"
+"070159","SNAIL, NERITES","Neritidae",NA
+"174244","REDBELLY WATER SNAKE","Nerodia erythrogaster",NA
+"174248","SOUTHERN WATER SNAKE","Nerodia fasciata",NA
+"563904","DIAMONDBACK WATER SNAKE","Nerodia rhombifer",NA
+"072961","EYE, SHARK","Neverita duplicata",NA
+"079771","SCALLOP, LIONS-PAW","Nodipecten nodosus",NA
+"078156","NUDIBRANCHS","Nudibranchia",NA
+"082590","OCTOPUSES","Octopodidae","7860"
+"082610","OCTOPUS, CARIBBEAN REEF","Octopus briareus",NA
+"082607","OCTOPUS, ATLANTIC PYGMY","Octopus joubini",NA
+"082611","OCTOPUS, ATLANTIC WHITE-SPOTTED","Octopus macropus",NA
+"082603","OCTOPUS, COMMON","Octopus vulgaris",NA
+"168907","SNAPPER, YELLOWTAIL","Ocyurus chrysurus","3767"
+"164966","BROTULA, KEY","Ogilbia cayorum",NA
+"168673","LEATHERJACK","Oligoplites saurus",NA
+"074222","SNAIL, OLIVE","Olividae",NA
+"174172","ROUGH GREEN SNAKE","Opheodrys aestivus",NA
+"161419","EELS, SNAKE","Ophichthidae","1137"
+"164807","EELS, CUSK","Ophidiidae",NA
+"553139","OPHIDIIFORMES","Ophidiiformes",NA
+"171203","BLENNY, REDLIP","Ophioblennius atlanticus",NA
+"157486","STAR, BLACK BRITTLE","Ophiocoma echinata",NA
+"157520","STAR, SERPENT BRITTLE","Ophioderma brevispinum",NA
+"157518","STAR, SCALY BRITTLE","Ophioderma squamosissimum",NA
+"157325","STARS, BRITTLE","Ophiuroidea",NA
+"161748","HERRING, ATLANTIC THREAD","Opisthonema oglinum","1687"
+"170920","JAWFISHES","Opistognathidae",NA
+"170925","JAWFISHES, SPOTFIN","Opistognathus",NA
+"170928","JAWFISH, YELLOWHEAD","Opistognathus aurifrons",NA
+"170932","JAWFISH, DUSKY","Opistognathus whitehursti",NA
+"157043","STAR, CUSHIONED","Oreaster reticulatus",NA
+"106318","ORECTODERUS MONTANUS","Orectoderus montanus",NA
+"163589","BLACKFISH, SACRAMENTO","Orthodon microlepidotus","0194"
+"169077","PIGFISH","Orthopristis chrysoptera","2580"
+"173235","BOXFISHES","Ostraciidae",NA
+"169207","PORGY, RED","Pagrus pagrus","3302"
+"098178","HERMIT, RED REEF","Paguristes cadenati",NA
+"098170","PAGURISTES ERYTHROPS","Paguristes erythrops",NA
+"098168","PAGURISTES PUNCTICEPS","Paguristes puncticeps",NA
+"206947","CRABS, HERMIT","Paguroidea",NA
+"096383","SHRIMPS, PALAEMONETES","Palaemonetes",NA
+"052433","ANEMONE, SUN ZOANTHID","Palythoa",NA
+"097648","LOBSTER, CARIBBEAN SPINY","Panulirus argus","7300"
+"097651","LOBSTER, SPOTTED SPINY","Panulirus guttatus",NA
+"171430","BLENNY, BANDED","Paraclinus fasciatus",NA
+"171433","BLENNY, MARBLED","Paraclinus marmoratus",NA
+"172734","FLOUNDERS, PARALICHTHYS","Paralichthys",NA
+"172736","FLOUNDER, GULF","Paralichthys albigutta",NA
+"172735","FLOUNDER, SUMMER","Paralichthys dentatus",NA
+"172738","FLOUNDER, SOUTHERN","Paralichthys lethostigma",NA
+"172739","FLOUNDER, FOURSPOT","Paralichthys oblongus","1234"
+"167838","CREOLE-FISH","Paranthias furcifer",NA
+"646513","HIGH-HAT","Pareques acuminatus",NA
+"169323","DRUM, BLACKBAR","Pareques iwamotoi",NA
+"169319","CUBBYU","Pareques umbrosus",NA
+"079611","SCALLOPS","Pectinidae",NA
+"208070","EUROPEAN SPADEFOOT TOADS","Pelodytidae",NA
+"169472","SWEEPER, GLASSY","Pempheris schomburgki",NA
+"095601","SHRIMPS, PENAEOID","Penaeoidea","7360"
+"095759","SHRIMP, PINK-SPECKLED","Penaeopsis serrata","7350"
+"095603","SHRIMPS, BAIT","Penaeus",NA
+"095638","PRAWN, GIANT TIGER","Penaeus monodon",NA
+"006949","PLANT, MERMAID'S SHAVING BRUSH","Penicillus",NA
+"052348","PENS/PANSIES, SEA","Pennatulacea",NA
+"172564","HARVESTFISHES","Peprilus","0521"
+"172568","BUTTERFISH,GULF","Peprilus burti",NA
+"172566","HARVESTFISH, NORTHERN","Peprilus paru","1656"
+"172567","BUTTERFISH","Peprilus triacanthus",NA
+"099074","CRAB, NIMBLE SPRAY","Percnon gibbesi",NA
+"096421","SHRIMP, PEDERSON CLEANER","Periclimenes pedersoni",NA
+"096424","SHRIMP, SPOTTED CLEANER","Periclimenes yucatanicus",NA
+"108182","Peritrechus tristis","Peritrechus tristis",NA
+"567088","MUSSELS, PERNA","Perna Philipsson",NA
+"098200","HERMIT, GIANT","Petrochirus diogenes",NA
+"097863","HERMIT, POLKADOTTED","Phimochirus operculatus",NA
+"052794","ANEMONE, RED BEADED","Phymanthus crucifer",NA
+"079578","PENSHELLS","Pinnidae",NA
+"095966","SHRIMP, ROYAL RED","Pleoticus robustus","7330"
+"172702","FLATFISHES","Pleuronectiformes","1235"
+"074187","CONCH, HORSE","Pleuroploca gigantea",NA
+"169288","DRUM, BLACK","Pogonias cromis","1081"
+"163603","SPLITTAIL","Pogonichthys macrolepidotus","4030"
+"169725","LEAFFISH, AFRICAN","Polycentropsis abbreviata",NA
+"064358","WORM, MARINE","Polychaeta",NA
+"161088","PADDLEFISH","Polyodon spathula","2510"
+"078807","CHITONS","Polyplacophora",NA
+"553237","ANGELFISHES","Pomacanthidae","0090"
+"169632","ANGELFISH, GRAY","Pomacanthus arcuatus",NA
+"169633","ANGELFISH, FRENCH","Pomacanthus paru",NA
+"170044","DAMSELFISHES","Pomacentridae",NA
+"615345","BEAUGREGORY","Pomacentrus leucostictus",NA
+"168559","BLUEFISH","Pomatomus saltatrix","0230"
+"166799","SCORPIONFISH, LONGSNOUT","Pontinus castor",NA
+"098088","CRAB, SPOTTED PORCELAIN","Porcellana sayana",NA
+"098058","CRABS, PORCELAIN","Porcellanidae",NA
+"046861","SPONGES","Porifera",NA
+"080289","BLEUFER","Potamilus purpuratus",NA
+"168176","BIGEYES","Priacanthidae",NA
+"168178","BIGEYE","Priacanthus arenatus","0140"
+"160424","SHARK, BLUE","Prionace glauca","3504"
+"168190","BIGEYE, SHORT","Pristigenys alta","0145"
+"168913","WENCHMAN","Pristipomoides aquilonaris","3756"
+"160809","SAWFISH, SMALLTOOTH","Pristis pectinata","3230"
+"097490","PROCAMBARUS","Procambarus",NA
+"169593","BUTTERFLYFISH, LONGSNOUT","Prognathodes aculeatus",NA
+"646776","BUTTERFLYFISH, BANK","Prognathodes aya",NA
+"207303","SPRING PEEPER","Pseudacris crucifer",NA
+"173803","TURTLES, SLIDERS","Pseudemys","8115"
+"173805","COOTER, RIVER","Pseudemys concinna",NA
+"169700","ARMORHEAD, PELAGIC","Pseudopentaceros richardsoni","0126"
+"169421","GOATFISH, SPOTTED","Pseudupeneus maculatus",NA
+"052266","GORGONIAN, SEA BLADES","Pterogorgia guadalupensis",NA
+"166882","LIONFISHES","Pterois",NA
+"166883","LIONFISH, RED","Pterois volitans",NA
+"164029","CATFISH, FLATHEAD","Pylodictis olivaris","0664"
+"080060","MAPLELEAF","Quadrula quadrula",NA
+"168566","COBIA","Rachycentron canadum","0570"
+"160846","SKATES","Raja",NA
+"160845","SKATES","Rajidae","3650"
+"160806","RAYS","Rajiformes",NA
+"566913","CYMATIIDAE","Ranellidae",NA
+"080962","RANGIA, ATLANTIC","Rangia cuneata","7590"
+"173433","FROGS","Ranidae","8140"
+"174127","SNAKE, GRAHAM'S CRAYFISH","Regina grahamii",NA
+"173747","REPTILES","Reptilia","8120"
+"160984","RAYS, COWNOSED","Rhinoptera",NA
+"160985","RAY, COWNOSE","Rhinoptera bonasus",NA
+"160200","SHARK, ATLANTIC SHARPNOSE","Rhizoprionodon terraenovae",NA
+"168909","SNAPPER, VERMILION","Rhomboplites aurorubens","3765"
+"052484","CORALLIMORPH, FLORIDA","Ricordea florida",NA
+"172364","OILFISH","Ruvettus pretiosus","2502"
+"167983","SOAPFISHES","Rypticus",NA
+"068076","POLYCHAETE, FEATHER-DUSTER","Sabellidae",NA
+"161996","SALMON, ATLANTIC","Salmo salar","3050"
+"172409","BONITO, ATLANTIC","Sarda sarda","0330"
+"161763","SARDINE, SPANISH","Sardinella aurita","3870"
+"161729","SARDINE, PACIFIC","Sardinops sagax","3140"
+"622109","SQUIRRELFISH, DEEPWATER","Sargocentron bullisi",NA
+"622125","SQUIRRELFISH, REEF","Sargocentron coruscum",NA
+"161082","STURGEON, SHOVELNOSE","Scaphirhynchus platorynchus","4212"
+"170809","PARROTFISHES","Scaridae","2520"
+"170812","PARROTFISH, MIDNIGHT","Scarus coelestinus",NA
+"170811","PARROTFISH, BLUE","Scarus coeruleus",NA
+"170814","PARROTFISH, RAINBOW","Scarus guacamaia",NA
+"614740","PARROTFISH, STRIPED","Scarus iseri",NA
+"170815","PARROTFISH, PRINCESS","Scarus taeniopterus",NA
+"170816","PARROTFISH, QUEEN","Scarus vetula",NA
+"169237","DRUMS","Sciaenidae","0931"
+"169290","DRUM, RED","Sciaenops ocellatus","1082"
+"172411","MACKERELS","Scomber","2162"
+"172413","MACKEREL, ATLANTIC CHUB","Scomber colias",NA
+"172412","MACKEREL, CHUB","Scomber japonicus",NA
+"641950","Leatherskin, Largemouthed","Scomberoides lysan","2996"
+"172434","MACKERELS, KING AND CERO","Scomberomorus","1940"
+"172435","MACKEREL, KING","Scomberomorus cavalla",NA
+"172436","MACKEREL, SPANISH","Scomberomorus maculatus","3840"
+"172437","CERO","Scomberomorus regalis",NA
+"166825","SCORPIONFISH, SPOTTED","Scorpaena plumieri","3265"
+"166704","SCORPIONFISHES","Scorpaenidae",NA
+"166862","SCORPIONFISH, REEF","Scorpaenodes caribbaeus",NA
+"097660","LOBSTERS, SLIPPER","Scyllaridae","7280"
+"097671","LOBSTER, SPANISH","Scyllarides",NA
+"051483","JELLYFISH","Scyphozoa",NA
+"168677","SCAD, BIGEYE","Selar crumenophthalmus",NA
+"168684","MOONFISH, ATLANTIC","Selene setapinnis","2310"
+"168680","LOOKDOWN","Selene vomer",NA
+"168688","AMBERJACKS","Seriola","0030"
+"168689","AMBERJACK, GREATER","Seriola dumerili",NA
+"168690","AMBERJACK, LESSER","Seriola fasciata",NA
+"168691","JACK, ALMACO","Seriola rivoliana","1810"
+"168693","RUDDERFISH, BANDED","Seriola zonata",NA
+"068232","POLYCHAETE, FANWORM","Serpulidae",NA
+"167674","GROUPERS","Serranidae","1410"
+"167852","BASS, LANTERN","Serranus baldwini",NA
+"167858","SANDFISH, BELTED","Serranus subligarius",NA
+"167859","TOBACCOFISH","Serranus tabacarius",NA
+"167860","BASS, HARLEQUIN","Serranus tigrinus",NA
+"167861","BASS, CHALK","Serranus tortugarum",NA
+"096027","SHRIMPS, ROCK","Sicyonia","7325"
+"096028","SHRIMP, ROCK","Sicyonia brevirostris",NA
+"169180","PORGIES","Sparidae","3295"
+"170863","PARROTFISH, REDBAND","Sparisoma aurofrenatum",NA
+"170867","PARROTFISH, STOPLIGHT","Sparisoma viride",NA
+"173297","PUFFER, SOUTHERN","Sphoeroides nephelus",NA
+"650251","BARRACUDA, GREAT","Sphyraena barracuda",NA
+"170427","SENNET, NORTHERN","Sphyraena borealis",NA
+"170424","BARRACUDAS","Sphyraenidae","0180"
+"160508","SHARK, HAMMERHEAD, SCALLOPED","Sphyrna lewini",NA
+"160515","SHARK, HAMMERHEAD, GREAT","Sphyrna mokarran","3524"
+"160502","SHARK, BONNETHEAD","Sphyrna tiburo",NA
+"160505","SHARK, HAMMERHEAD, SMOOTH","Sphyrna zygaena",NA
+"160497","SHARKS, HAMMERHEAD","Sphyrnidae","3516"
+"068304","POLYCHAETE, HORNED CHRISTMAS-T","Spirobranchus gigantea",NA
+"079779","OYSTER, ATLANTIC THORNY","Spondylus americanus",NA
+"196434","SPONGE, YELLOW","Spongia barbara","8205"
+"196435","SPONGE, GLOVE","Spongia cheiris","8201"
+"196436","SPONGE, GRASS","Spongia graminea","8202"
+"196437","SPONGE, WIRE","Spongia sterea","8204"
+"160604","SHARKS, DOGFISH","Squalidae","3503"
+"160617","DOGFISH, SPINY","Squalus acanthias","3521"
+"160787","SHARK, ATLANTIC ANGEL","Squatina dumeril",NA
+"099143","SQUILLA EMPUSA","Squilla empusa","7386"
+"615394","DAMSELFISH, LONGFIN","Stegastes diencaeus",NA
+"615421","DAMSELFISH, DUSKY","Stegastes fuscus",NA
+"615416","DAMSELFISH, BICOLOR","Stegastes partitus",NA
+"615485","DAMSELFISH, THREESPOT","Stegastes planifrons",NA
+"615412","DAMSELFISH,COCOA","Stegastes variabilis",NA
+"660512","CRAB, FURCATE SPIDER","Stenocionops furcatus",NA
+"097298","SHRIMP, BANDED CORAL","Stenopus hispidus",NA
+"097297","SHRIMP, GOLDEN CORAL","Stenopus scutellatus",NA
+"098483","CRAB, YELLOWLINE ARROW","Stenorhynchus seticornis",NA
+"169183","PORGY, LONGSPINE","Stenotomus caprinus",NA
+"173183","FILEFISH, PLANEHEAD","Stephanolepis hispidus",NA
+"173149","FILEFISH, PYGMY","Stephanolepis setifer",NA
+"173759","TURTLE, RAZOR-BACKED MUSK","Sternotherus carinatus",NA
+"173758","TURTLE, COMMON MUSK","Sternotherus odoratus",NA
+"052830","ANEMONE, SUN","Stichodactyla helianthus",NA
+"099140","SHRIMPS, MANTIS","Stomatopoda",NA
+"051925","JELLYFISH","Stomolophus",NA
+"568327","FLORIDA ROCKSNAIL","Stramonita haemastoma",NA
+"072555","SNAILS (CONCH)","Strombus","7750"
+"072556","CONCH, FLORIDA FIGHTING","Strombus alatus",NA
+"072557","CONCH, MILK","Strombus costatus",NA
+"072558","CONCH, QUEEN","Strombus gigas",NA
+"072561","CONCH, HAWKWING","Strombus raninus",NA
+"165551","NEEDLEFISH, ATLANTIC","Strongylura marina","0190"
+"164988","BROTULA, BLACK","Stygnobrotula latebricola",NA
+"052150","CORAL, DEEPWATER","Swiftia exserta",NA
+"644844","PIPEFISHES","Syngnathinae ",NA
+"166454","PIPEFISH, SARGASSUM","Syngnathus pelagicus",NA
+"162374","LIZARDFISHES","Synodontidae",NA
+"162376","LIZARDFISH, INSHORE","Synodus foetens",NA
+"568342","COWRIE, ATLANTIC GRAY","Talparia cinerea",NA
+"170311","POMFRET, BIGSCALE","Taractichthys longipinnis",NA
+"069948","TEGULA","Tegula",NA
+"208600","TURTLE, THREE-TOED BOX","Terrapene carolina triunguis",NA
+"948936","TERRAPINS, TURTLES","Testudines",NA
+"173283","PUFFERS","Tetraodontidae",NA
+"172498","SPEARFISHES","Tetrapturus","4000"
+"172502","SPEARFISH, LONGBILL","Tetrapturus pfluegeri",NA
+"170568","BLUEHEAD","Thalassoma bifasciatum",NA
+"174133","RIBBON SNAKES","Thamnophis",NA
+"082367","SQUIDS","Theuthoidea",NA
+"172418","TUNAS","Thunnus","4656"
+"172419","TUNA, ALBACORE","Thunnus alalunga","4651"
+"172423","TUNA, YELLOWFIN","Thunnus albacares","4655"
+"172427","TUNA, BLACKFIN","Thunnus atlanticus","4658"
+"172428","TUNA, BIGEYE","Thunnus obesus","4657"
+"172421","TUNA, BLUEFIN","Thunnus thynnus","4652"
+"169809","TILAPIAS","Tilapia","4460"
+"173819","SLIDER, COMMON","Trachemys scripta",NA
+"166135","REDFISHES","Trachichthyidae",NA
+"168708","POMPANO, FLORIDA","Trachinotus carolinus","2720"
+"168709","PERMIT","Trachinotus falcatus","2550"
+"095647","SHRIMP, ROUGHNECK","Trachypenaeus","7339"
+"172384","CUTLASSFISHES","Trichiurus",NA
+"172385","CUTLASSFISH, ATLANTIC","Trichiurus lepturus","0990"
+"166972","SEAROBINS","Triglidae",NA
+"173846","TURTLES, SOFT-SHELL","Trionyx","8117"
+"069794","SNAIL, TOPSNAIL","Trochidae",NA
+"074474","SNAIL, TURBONELLA","Turbinellidae",NA
+"566920","TURBINIDAE","Turbinidae",NA
+"070088","TURBAN, CHESTNUT","Turbo castanea",NA
+"099084","CRABS, FIDDLER","Uca",NA
+"006409","ULOTRICHALES","Ulotrichales",NA
+"079913","MUSSELS, FW,PEARLS&SLUGS","Unionidae","7830"
+"171053","STARGAZERS","Uranoscopidae",NA
+"621035","STINGRAY, YELLOW","Urolophus jamaicensis",NA
+"164729","HAKES, RED AND WHITE","Urophycis","1550"
+"164730","HAKE, RED","Urophycis chuss","1520"
+"164732","HAKE, WHITE","Urophycis tenuis","1540"
+"172482","SWORDFISH","Xiphias gladius","4320"
+"095750","SHRIMP, ATLANIC SEABOB","Xiphopenaeus kroyeri","7338"
+"613036","RAZORFISHES","Xyrichtys",NA
+"052440","MAT, GREEN SEA","Zoanthus sociatus",NA
+"079819","fileclam, rough",NA,NA
+"096221","shrimp, ohio river ",NA,NA
+"161752","sardines, scaly ",NA,NA
+"161906","mooneye",NA,NA
+"163956","buffalo, bigmouth ",NA,NA
+"170288","pomfrets",NA,NA
+"174008","skink, ground ",NA,NA
+"649685","stingrays, myliobatiformes (order)",NA,NA

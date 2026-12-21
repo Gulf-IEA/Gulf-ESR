@@ -1,0 +1,927 @@
+"NEW_SCI","NEW_COM","SP_CODE","SPECIES_ITIS"
+"Ablennes hians","flat needlefish",8803020101,165548
+"Abudefduf saxatilis","sergeant major",8835620101,170046
+"Abudefduf taurus","night sergeant",8835620102,170047
+"Acanthocybium solandri","wahoo",8850030601,172451
+"Acanthurus bahianus","ocean surgeon",8849010101,172252
+"Acanthurus chirurgus","doctorfish",8849010102,172253
+"Acanthurus coeruleus","blue tang",8849010103,172254
+"Acanthurus randalli","gulf surgeonfish",8849010105,172256
+"Acanthurus spp.","surgeonfish genus",8849010100,172251
+"Achirus lineatus","lined sole",8858010202,172986
+"Acipenser brevirostrum","shortnose sturgeon",8729010104,161069
+"Acipenser oxyrhynchus","atlantic sturgeon",8729010105,161070
+"Acipenser spp.","sturgeon genus",8729010100,161065
+"Acipenseridae","sturgeon, unidentified",8729010000,161064
+"Adinia xenica","diamond killifish",8804040401,165682
+"Aetobatus narinari","spotted eagle ray",8713070101,160978
+"Agonostomus monticola","mountain mullet",8836010401,170355
+"Albula vulpes","bonefish",8739010101,161121
+"Alectis ciliaris","african pompano",8835280201,168602
+"Alopias spp.","thresher shark genus",8707040400,159915
+"Alopias superciliosus","bigeye thresher",8707040402,159921
+"Alopias vulpinus","thresher shark",8707040401,159916
+"Alosa aestivalis","blueback herring",8747010102,161703
+"Alosa alabamae","alabama shad",8747010104,161705
+"Alosa chrysochloris","skipjack herring",8747010106,161707
+"Alosa mediocris","hickory shad",8747010103,161704
+"Alosa pseudoharengus","alewife",8747010105,161706
+"Alosa sapidissima","american shad",8747010101,161702
+"Alosa spp.","herring genus",8747010100,161701
+"Aluterus heudeloti","dotterel filefish",8860020102,173132
+"Aluterus monoceros","unicorn filefish",8860020103,173133
+"Aluterus schoepfi","orange filefish",8860020101,173131
+"Aluterus scriptus","scrawled filefish",8860020104,173134
+"Ambloplites rupestris","rock bass",8835160201,168097
+"Ameiurus catus","white catfish",8777020101,164037
+"Ameiurus melas","black bullhead",8777020106,164039
+"Ameiurus natalis","yellow bullhead",8777020103,164041
+"Ameiurus nebulosus","brown bullhead",8777020104,164043
+"Amia calva","bowfin",8734010101,161104
+"Ammodytes americanus","american sand lance",8845010102,171673
+"Ammodytes dubius","northern sand lance",8845010103,171674
+"Ammodytes spp.","sand lance genus",8845010100,171673
+"Anarchias similis","pygmy moray",8741050101,161162
+"Anarhichadidae","wolffish, unidentified",8842020000,171335
+"Anarhichas denticulatus","northern wolffish",8842020102,550561
+"Anarhichas lupus","atlantic wolffish",8842020103,171341
+"Anarhichas minor","spotted wolffish",8842020104,171342
+"Anarhichas spp.","wolffish genus",8842020100,171336
+"Anchoa cayorum","key anchovy",8747020209,161846
+"Anchoa hepsetus","striped anchovy",8747020201,161838
+"Anchoa lamprotaenia","bigeye anchovy",8747020204,161841
+"Anchoa lyolepis","dusky anchovy",8747020205,161842
+"Anchoa mitchilli","bay anchovy",8747020202,161839
+"Ancylopsetta dilecta","three-eye flounder",8857030503,172754
+"Ancylopsetta quadrocellata","ocellated flounder",8857030506,616601
+"Anguilla rostrata","american eel",8741010101,161127
+"Anguilliformes","unidentified eel",8.741e+09,161124
+"Anisotremus surinamensis","black margate",8835400304,169084
+"Anisotremus virginicus","porkfish",8835400306,169086
+"Anotopterus pharao","daggertooth",8762100101,162534
+"Antennarius multiocellatus","longlure frogfish",8787020201,164523
+"Antennarius ocellatus","ocellated frogfish",8787020202,164524
+"Antennarius spp.","frogfish genus",8787020200,164522
+"Apeltes quadracus","fourspine stickleback",8818010301,166397
+"Aplodinotus grunniens","freshwater drum",8835442601,169364
+"Apogon aurolineatus","bridle cardinalfish",8835180104,168201
+"Apogon maculatus","flamefish",8835180107,168204
+"Apogonidae","cardinalfish family",8835180000,168196
+"Apsilus dentatus","black snapper",8835360201,168899
+"Apterichtus ansp","academy eel",8741131202,161534
+"Archosargus probatocephalus","sheepshead",8835430301,169189
+"Archosargus rhomboidalis","sea bream",8835430302,169190
+"Arctogadus borisovi","toothed cod",8791030101,164703
+"Ariidae","sea catfish family",8777180000,164157
+"Ariomma bondi","silver-rag",8851020101,172537
+"Ariomma regulus","spotted driftfish",8851020104,172540
+"Arius felis","hardhead catfish",8777180202,164165
+"Artediellus atlanticus","atlantic hookear sculpin",8831020307,167208
+"Aspidophoroides monopterygius","alligatorfish",8831080304,167439
+"Astroscopus guttatus","northern stargazer",8840140101,171055
+"Astroscopus y-graecum","southern stargazer",8840140102,171056
+"Atherinidae","silverside family",8805020000,165984
+"Atherinomorus stipes","hardhead silverside",8805020501,166006
+"Atractoscion nobilis","white weakfish",8835440101,169387
+"Atractosteus spatula","alligator gar",8732010104,201897
+"Aulostomus maculatus","trumpetfish",8819010101,166411
+"Auxis rochei","bullet mackerel",8850030701,172455
+"Auxis thazard","frigate mackerel",8850030702,172456
+"Bagre marinus","gafftopsail catfish",8777180101,164159
+"Bairdiella batabana","blue croaker",8835440304,169262
+"Bairdiella chrysoura","silver perch",8835440301,169259
+"Bairdiella sanctaeluciae","striped croaker",8835440305,169263
+"Balistes capriscus","gray triggerfish",8860020201,173138
+"Balistes vetula","queen triggerfish",8860020202,173139
+"Balistidae","leatherjacket family",8860020000,173128
+"Bascanichthys scuticaris","whip eel",8741130201,161423
+"Bathyanthias mexicanus","yellowtail bass",8835021902,167868
+"Bathygobius soporator","frillfin goby",8847010903,171820
+"Batrachoididae","toadfish family",8783010000,164412
+"Bellator brachychir","shortfin searobin",8826020201,166998
+"Bellator egretta","streamer searobin",8826020202,166999
+"Bellator militaris","horned searobin",8826020203,167000
+"Belonidae","needlefish family",8803020000,165546
+"Benthoesmus elongatus","cutlassfish (common?)",8850020103,172382
+"Blenniidae","combtooth blenny family",8842010000,171124
+"Bodianus pulchellus","spotfin hogfish",8839010301,170483
+"Bodianus rufus","spanish hogfish",8839010302,170484
+"Bothidae","lefteye flounder family",8857030000,172714
+"Bothus lunatus","peacock flounder",8857030601,172759
+"Brama brama","atlantic pomfret",8835710102,170290
+"Brama caribbea","caribbean pomfret",8835710104,170292
+"Bramidae","pomfret family",8835710000,170287
+"Bregmaceros atlanticus","antenna codlet",8791020101,164696
+"Brevoortia gunteri","finescale menhaden",8747010402,161733
+"Brevoortia patronus","gulf menhaden",8747010403,161734
+"Brevoortia smithi","yellowfin menhaden",8747010404,161735
+"Brevoortia spp.","menhaden genus",8747010400,161731
+"Brevoortia tyrannus","atlantic menhaden",8747010401,161732
+"Brosme brosme","cusk",8791031101,164740
+"Brotula barbata","bearded brotula",8792010401,164818
+"Calamus arctifrons","grass porgy",8835430501,169196
+"Calamus bajonado","jolthead porgy",8835430502,169197
+"Calamus calamus","saucereye porgy",8835430503,169198
+"Calamus leucosteus","whitebone porgy",8835430505,169200
+"Calamus nodosus","knobbed porgy",8835430506,169201
+"Calamus penna","sheepshead porgy",8835430507,169205
+"Calamus pennatula","pluma porgy",8835430515,169202
+"Calamus proridens","littlehead porgy",8835430508,169203
+"Calamus spp.","porgy genus",8835430500,169195
+"Callechelys guiniensis","shorttail snake eel",8741130302,161428
+"Callechelys muraena","blotched snake eel",8741130301,161427
+"Cantherhines macrocerus","whitespotted filefish",8860020401,173157
+"Cantherhines pullus","orangespotted filefish",8860020402,173158
+"Canthidermis maculata","rough triggerfish",8860020501,173169
+"Canthidermis sufflamen","ocean triggerfish",8860020502,173170
+"Canthigaster rostrata","sharpnose puffer",8861010401,173320
+"Carangidae","jack family",8835280000,168584
+"Caranx bartholomaei","yellow jack",8835280301,168606
+"Caranx crysos","blue runner",8835280306,168612
+"Caranx hippos","crevalle jack",8835280303,168609
+"Caranx latus","horse-eye jack",8835280304,168610
+"Caranx lugubris","black jack",8835280307,168613
+"Caranx ruber","bar jack",8835280308,168615
+"Caranx spp.","jack genus",8835280300,168605
+"Carapus bermudensis","pearlfish",8792020101,165096
+"Carcharhinidae","requiem shark family",8708020000,160178
+"Carcharhinus acronotus","blacknose shark",8708020504,160304
+"Carcharhinus altimus","bignose shark",8708020505,160307
+"Carcharhinus brevipinna","spinner shark",8708020509,160401
+"Carcharhinus falciformis","silky shark",8708020506,160310
+"Carcharhinus isodon","finetooth shark",8708021001,160409
+"Carcharhinus leucas","bull shark",8708020502,160275
+"Carcharhinus limbatus","blacktip shark",8708020507,160318
+"Carcharhinus longimanus","ocean whitetip shark",8708020508,160330
+"Carcharhinus obscurus","dusky shark",8708020501,160268
+"Carcharhinus perezi","reef shark",8708020514,160336
+"Carcharhinus plumbeus","sandbar shark",8708020503,160289
+"Carcharhinus porosus","smalltail shark",8708020512,160340
+"Carcharhinus signatus","night shark",8708020701,160413
+"Carcharhinus spp.","requiem shark genus",8708020500,160267
+"Carcharodon carcharias","white shark",8707040101,159903
+"Catostomus commersoni","white sucker",8776040102,553273
+"Caulolatilus chrysops","goldface tilefish",8835220105,168544
+"Caulolatilus cyanops","blackline tilefish",8835220102,168541
+"Caulolatilus intermedius","anchor tilefish",8835220103,168542
+"Caulolatilus microps","blueline tilefish",8835220104,168543
+"Centrarchidae","sunfish family",8835160000,168093
+"Centrolophidae","rudderfishes",8851010000,169504
+"Centropomidae","snook, unidentified",8835010000,167642
+"Centropomus ensiferus","swordspine snook",8835010102,167645
+"Centropomus parallelus","fat snook",8835010103,167646
+"Centropomus pectinatus","tarpon snook",8835010104,167647
+"Centropomus spp.","snook genus",8835010100,167643
+"Centropomus undecimalis","common snook",8835010105,167648
+"Centropristis ocyurus","bank sea bass",8835020304,167690
+"Centropristis philadelphica","rock sea bass",8835020305,167691
+"Centropristis spp.","sea bass genus",8835020300,167686
+"Centropristis striata","black sea bass",8835020301,167687
+"Centropyge argi","cherubfish",8835550201,169611
+"Centroscyllium fabricii","black dogfish",8710010901,160703
+"Cetorhinus maximus","basking shark",8707040201,159907
+"Chaenobryttus gulosus","warmouth",8835160503,168138
+"Chaetodipterus faber","atlantic spadefish",8835520101,169539
+"Chaetodon aya","bank butterflyfish",8835550102,169557
+"Chaetodon capistratus","foureye butterflyfish",8835550103,169558
+"Chaetodon ocellatus","spotfin butterflyfish",8835550101,169556
+"Chaetodon sedentarius","reef butterflyfish",8835550107,169562
+"Chaetodon spp.","butterflyfish genus",8835550100,169555
+"Chaetodon striatus","banded butterflyfish",8835550108,169563
+"Channa argus","northern snakehead",8821010109,166680
+"Chascanopsetta lugubris","pelican flounder",8857030701,172773
+"Chasmodes bosquianus","striped blenny",8842010301,171164
+"Chasmodes saburrae","florida blenny",8842010302,171165
+"Chilomycterus antennatus","bridled burrfish",8861030102,173385
+"Chilomycterus antillarum","web burrfish",8861030103,173386
+"Chilomycterus atinga","spotted burrfish",8861030104,173387
+"Chilomycterus schoepfi","striped burrfish",8861030101,173384
+"Chilomycterus spp.","burrfish genus",8861030100,173383
+"Chilorhinus suensoni","seagrass eel",8741040101,161149
+"Chloeia viridis","chloeia viridis",5001100102,65167
+"Chlopsidae","false moray family",8741040000,161147
+"Chloroscombrus chrysurus","atlantic bumper",8835280401,168670
+"Chondrichthyes","cartilaginous fishes",8.701e+09,159785
+"Chromis cyanea","blue chromis",8835620301,170080
+"Chromis enchrysurus","yellowtail reeffish",8835620302,170081
+"Chromis insolata","sunshinefish",8835620303,170082
+"Chromis multilineata","brown chromis",8835620305,170084
+"Chromis scotti","purple reeffish",8835620307,170086
+"Cichlasoma urophthalmus","mayan cichlid",8835610221,169802
+"Cichlidae","cichlid family",8835610000,169770
+"Citharichthys arctifrons","gulf stream flounder",8857030104,172719
+"Citharichthys macrops","spotted whiff",8857030109,172724
+"Citharichthys spilopterus","bay whiff",8857030110,172725
+"Citharichthys spp.","whiff genus",8857030100,172715
+"Clepticus parrae","creole wrasse",8839010401,170496
+"Clinidae","clinid family",8842090000,171396
+"Clupea harengus","atlantic herring",8747010201,161722
+"Clupeidae","herring family",8747010000,161700
+"Conger oceanicus","conger eel",8741120101,161326
+"Congridae","conger eel family",8741120000,161324
+"Conodon nobilis","barred grunt",8835400401,169090
+"Cookeolus japonicus","bulleye",8835170301,168195
+"Coryphaena equisetis","pompano dolphin",8835290102,168792
+"Coryphaena hippurus","dolphin",8835290101,168791
+"Coryphaena spp.","dolphin genus",8835290100,168790
+"Coryphaenidae","dolphin family",8835290000,168789
+"Cottidae","sculpin family",8831020000,167196
+"Cryptacanthodes maculatus","wrymouth",8842122001,171609
+"Cryptotomus roseus","bluelip parrotfish",8839030201,170857
+"Ctenopharyngodon idella","grass carp",8776012301,163537
+"Cubiceps pauciradiatus","bigeye cigarfish",8851020201,172546
+"Cyclopsetta chittendeni","mexican flounder",8857030801,172776
+"Cyclopsetta fimbriata","spotfin flounder",8857030802,172777
+"Cyclopteridae","snailfish family",8831090000,167483
+"Cyclopterus lumpus","lumpfish",8831091501,167612
+"Cynoscion arenarius","sand seatrout",8835440106,169243
+"Cynoscion nebulosus","spotted seatrout",8835440102,169239
+"Cynoscion nothus","silver seatrout",8835440103,169240
+"Cynoscion regalis","weakfish",8835440104,169241
+"Cynoscion spp.","seatrout genus",8835440100,169238
+"Cyprinidae","carp family",8776010000,163342
+"Cyprinodon variegatus","sheepshead minnow",8804040101,165631
+"Cyprinodontidae","killifish family",8804040000,165629
+"Cyprinus carpio","common carp",8776010101,163344
+"Cypselurus comatus","clearwing flyingfish",8803010102,165435
+"Cypselurus melanurus","atlantic flyingfish",8803010101,165434
+"Dactylopteridae","flying gurnard family",8831010000,167186
+"Dactylopterus volitans","flying gurnard",8832010101,167624
+"Dactyloscopidae","sand stargazer family",8840130000,171036
+"Dactyloscopus tridigitatus","sand stargazer",8840130201,171042
+"Dalatias licha","kitefin shark",8710010401,160651
+"Dasyatidae","stingray family",8713050000,160946
+"Dasyatis americana","southern stingray",8713050103,160951
+"Dasyatis centroura","roughtail stingray",8713050104,160952
+"Dasyatis sabina","atlantic stingray",8713050105,160953
+"Dasyatis say","bluntnose stingray",8713050106,160954
+"Dasyatis spp.","stingray genus",8713050100,160947
+"Decapterus macarellus","mackerel scad",8835281201,168724
+"Decapterus punctatus","round scad",8835281202,168725
+"Decapterus tabl","redtail scad",8835281203,168726
+"Decodon puellaris","red hogfish",8839010501,170498
+"Desmodema polystictum","polka-dot ribbonfish",8815020201,166350
+"Diapterus auratus","irish pompano",8835390201,169029
+"Diapterus plumieri","striped mojarra",8835390203,169028
+"Diodon holocanthus","balloonfish",8861030202,173392
+"Diodon hystrix","porcupinefish",8861030201,173391
+"Diodontidae","porcupinefish family",8861030000,173382
+"Diplectrum bivittatum","dwarf sand perch",8835021005,167796
+"Diplectrum formosum","sand perch",8835021002,167793
+"Diplectrum spp.","sand perch genus",8835021000,167791
+"Diplodus argenteus","silver porgy",8835430402,169193
+"Diplodus holbrooki","spottail pinfish",8835430401,169192
+"Dormitator maculatus","fat sleeper",8847013302,171919
+"Dorosoma cepedianum","gizzard shad",8747010501,161737
+"Dorosoma petenense","threadfin shad",8747010502,161738
+"Echeneidae","remora family",8835270000,168567
+"Echeneis naucrates","sharksucker",8835270201,168575
+"Echeneis neucratoides","whitefin sharksucker",8835270202,168576
+"Echeneis spp.","sharksucker genus",8835270200,168574
+"Echidna catenata","chain moray",8741050201,161171
+"Echidna polyzona","banded moray",8741050205,161177
+"Echiophis intertinctus","spotted spoon-nose eel",8741130901,161551
+"Echiophis punctifer","snapper eel",8741130902,161553
+"Elagatis bipinnulata","rainbow runner",8835281301,168738
+"Elasmobranchii","shark, small coastal species",8702,159786
+"Eleotridae","sleeper family",8847011800,172171
+"Elopidae","tarpon family",8738010000,161109
+"Elops saurus","ladyfish",8738010101,161111
+"Emmelichthyops atlanticus","bonnetmouth",8835350101,168830
+"Enchelycore nigricans","viper moray",8741050301,161180
+"Engraulidae","anchovy family",8747020000,553173
+"Engraulis eurystole","silver anchovy",8747020103,161830
+"Epinephelus adscensionis","rock hind",8835020402,167696
+"Epinephelus afer","mutton hamlet",8835020601,167746
+"Epinephelus cruentatus","graysby",8835021801,167741
+"Epinephelus drummondhayi","speckled hind",8835020404,167698
+"Epinephelus flavolimbatus","yellowedge grouper",8835020405,167699
+"Epinephelus fulvus","coney",8835020802,167740
+"Epinephelus guttatus","red hind",8835020406,167700
+"Epinephelus inermis","marbled grouper",8835020901,167743
+"Epinephelus itajara","goliath grouper",8835020401,167695
+"Epinephelus morio","red grouper",8835020408,167702
+"Epinephelus mystacinus","misty grouper",8835020409,167703
+"Epinephelus nigritus","warsaw grouper",8835020410,167704
+"Epinephelus niveatus","snowy grouper",8835020411,167705
+"Epinephelus spp.","grouper genus Epinephelus",8835020400,167694
+"Epinephelus striatus","nassau grouper",8835020412,167706
+"Epinephelus/Mycteroperca spp.","unidentified grouper",8835025000,167972
+"Equetus acuminatus","high-hat",8835441201,646513
+"Equetus iwamotoi","blackbar drum",8835441208,169322
+"Equetus lanceolatus","jackknife-fish",8835441202,169314
+"Equetus punctatus","spotted drum",8835441205,169317
+"Equetus umbrosus","cubbyu",8835441206,169318
+"Esox niger","chain pickerel",8758010103,162143
+"Etelis oculatus","queen snapper",8835360301,168902
+"Etropus crossotus","fringed flounder",8857030201,172729
+"Etropus microstomus","smallmouth flounder",8857030202,172730
+"Etropus rimosus","gray flounder",8857030204,172732
+"Etrumeus teres","round herring",8747010601,161743
+"Eucinostomus argenteus","spotfin mojarra",8835390101,169015
+"Eucinostomus gula","silver jenny",8835390102,169016
+"Eucinostomus havana","bigeye mojarra",8835390108,169022
+"Eucinostomus jonesi","slender mojarra",8835390106,169020
+"Eucinostomus lefroyi","mottled mojarra",8835390104,169018
+"Eucinostomus melanopterus","flagfin mojarra",8835390105,169019
+"Eumecichthys fiski","unicornfish",8815010201,166338
+"Eumegistus brevorti","tropical pomfret",8835710502,645446
+"Euthynnus alletteratus","little tunny",8850030102,172402
+"Euthynnus spp.","Euthynnus genus",8850030100,172399
+"Evermannichthys spongicola","sponge goby",8847011002,171826
+"Evorthodus lyricus","lyre goby",8847010401,171764
+"Exocoetidae","flyingfish family",8803010000,165431
+"Fistularia petimba","red cornetfish",8819020103,166417
+"Fistularia spp.","cornetfish genus",8819020100,166415
+"Fistularia tabacaria","bluespotted cornetfish",8819020101,166416
+"Floridichthys carpio","goldspotted killifish",8804040501,165685
+"Fundulidae","killifish family",8804040000,165629
+"Fundulus confluentus","marsh killifish",8804040201,165645
+"Fundulus grandis","gulf killifish",8804040207,165651
+"Fundulus heteroclitus","mummichog",8804040203,165647
+"Fundulus jenkinsi","saltmarsh topminnow",8804040209,165653
+"Fundulus luciae","spotfin killifish",8804040204,165648
+"Fundulus majalis","striped killifish",8804040205,165649
+"Fundulus pulvereus","bayou killifish",8804040212,165656
+"Fundulus similis","longnose killifish",8804040213,165657
+"Gadidae","cod family",8791030000,164701
+"Gadus morhua","atlantic cod",8791030402,164712
+"Galeocerdo cuvier","tiger shark",8708020201,160189
+"Gambusia affinis","western mosquitofish",8804080101,165878
+"Gambusia holbrooki","eastern mosquitofish",8804080116,165896
+"Gasterosteidae","stickleback family",8818010000,166363
+"Gempylus serpens","snake mackerel",8850010201,172360
+"Gephyroberyx darwinii","Darwins slimehead",8810020102,615855
+"Gerreidae","mojarra family",8835390000,169013
+"Gerres cinereus","yellowfin mojarra",8835390301,169032
+"Gillellus greyae","arrow stargazer",8840130101,171038
+"Ginglymostoma cirratum","nurse shark",8707020101,159977
+"Gobiesocidae","clingfish family",8784010000,164457
+"Gobiesox strumosus","skilletfish",8784010102,164460
+"Gobiidae","goby family",8847010000,171746
+"Gobioides broussonneti","violet goby",8847011201,171832
+"Gobiomorus dormitor","bigmouth sleeper",8847013401,171921
+"Gobionellus oceanicus","highfin goby",8847010503,171769
+"Gobiosoma oceanops","neon goby",8847010608,171796
+"Gobiosoma robustum","code goby",8847010603,171791
+"Gonioplectrus hispanus","spanish flag",8835021101,167798
+"Gordiichthys springeri","thread eel",8741130502,161432
+"Gymnachirus melas","naked sole",8858010301,172991
+"Gymnachirus texae","fringed sole",8858010302,172993
+"Gymnothorax funebris","green moray",8741050401,161186
+"Gymnothorax miliaris","goldentail moray",8741050501,161237
+"Gymnothorax moringa","spotted moray",8741050403,161188
+"Gymnothorax nigromarginatus","blackedge moray",8741050404,161189
+"Gymnothorax saxicola","ocellated moray",8741050407,161192
+"Gymnothorax spp.","moray genus",8741050400,161185
+"Gymnothorax vicinus","purplemouth moray",8741050408,161193
+"Gymnura altavela","spiny butterfly ray",8713050201,160961
+"Gymnura micrura","smooth butterfly ray",8713050202,160962
+"Gymnura spp.","butterfly ray genus",8713050200,160960
+"Haemulidae","grunt family",8835400000,169055
+"Haemulon album","margate",8835400103,169060
+"Haemulon aurolineatum","tomtate",8835400101,169058
+"Haemulon bonariense","black grunt",8835400104,169061
+"Haemulon carbonarium","caesar grunt",8835400106,169063
+"Haemulon chrysargyreum","smallmouth grunt",8835400107,169064
+"Haemulon flavolineatum","french grunt",8835400108,169065
+"Haemulon macrostomum","spanish grunt",8835400110,169066
+"Haemulon melanurum","cottonwick",8835400111,169067
+"Haemulon parra","sailors choice",8835400117,169074
+"Haemulon plumieri","white grunt",8835400102,169059
+"Haemulon sciurus","bluestriped grunt",8835400113,169069
+"Haemulon spp.","grunt genus",8835400100,169057
+"Haemulon striatum","striped grunt",8835400116,169073
+"Halichoeres bathyphilus","greenband wrasse",8839010701,170502
+"Halichoeres bivittatus","slippery dick",8839010702,170503
+"Halichoeres caudalis","painted wrasse",8839010703,170504
+"Halichoeres cyanocephalus","yellowcheek wrasse",8839010704,170505
+"Halichoeres garnoti","yellowhead wrasse",8839010705,170506
+"Halichoeres maculipinna","clown wrasse",8839010706,170507
+"Halichoeres pictus","rainbow wrasse",8839010707,170508
+"Halichoeres poeyi","blackear wrasse",8839010708,170509
+"Halichoeres radiatus","puddingwife",8839010709,170510
+"Harengula clupeola","false pilchard",8747010801,161753
+"Harengula humeralis","redear sardine",8747010802,161754
+"Harengula jaguana","scaled sardine",8747010804,161755
+"Helicolenus dactylopterus","blackbelly rosefish",8826010301,166787
+"Hemanthias leptus","longtail bass",8835021201,167800
+"Hemanthias vivanus","red barbier",8835021202,167801
+"Hemicaranx amblyrhynchus","bluntnose jack",8835281401,168740
+"Hemipteronotus martinicensis","rosy razorfish",8839010801,170536
+"Hemipteronotus novacula","pearly razorfish",8839010802,170537
+"Hemipteronotus splendens","green razorfish",8839010804,170539
+"Hemiramphus balao","balao",8803010202,165461
+"Hemiramphus brasiliensis","ballyhoo",8803010201,165460
+"Hemiramphus spp.","Hemiramphus spp.",8803010200,165459
+"Hemitripterus americanus","sea raven",8831021503,167289
+"Hexanchiformes","shark, unidentified",8.705e+09,159810
+"Hexanchus griseus","six gill shark",8705020101,159819
+"Hildebrandia flava","yellow conger",8741120302,161355
+"Hippocampus erectus","lined seahorse",8820020201,166488
+"Hippocampus spp.","seahorse genus",8820020200,166487
+"Hippocampus zosterae","dwarf seahorse",8820020205,166493
+"Hippoglossoides platessoides","american plaice",8857040603,172877
+"Hippoglossus hippoglossus","atlantic halibut",8857041902,172933
+"Histrio histrio","sargassumfish",8787020101,164520
+"Holacanthus bermudensis","blue angelfish",8835550304,169626
+"Holacanthus ciliaris","queen angelfish",8835550301,169623
+"Holacanthus tricolor","rock beauty",8835550303,169625
+"Holocentridae","squirrelfish family",8810080000,166170
+"Holocentrus adscensionis","squirrelfish",8810080101,166172
+"Holocentrus bullisi","deepwater squirrelfish",8810080102,166178
+"Holocentrus coruscus","reef squirrelfish",8810080104,166180
+"Holocentrus marianus","longjaw squirrelfish",8810080105,166175
+"Holocentrus rufus","longspine squirrelfish",8810080103,166173
+"Holocentrus spp.","squirrelfish genus",8810080100,166171
+"Holocentrus vexillarius","dusky squirrelfish",8810080106,166184
+"Hoplunnis macrurus","freckled pike-conger",8741080102,161291
+"Hyperoglyphe bythites","black driftfish",8851010202,172513
+"Hyperoglyphe perciformis","barrelfish",8851010201,172512
+"Hypleurochilus aequipinnis","oyster blenny",8842010502,171199
+"Hypleurochilus geminatus","crested blenny",8842010501,171198
+"Hypogastrura glancei","hypogastrura glancei",6209060148,100000
+"Hypophthalmichthys molitrix","Silver Carp",8776015601,163691
+"Hypoplectrus gemma","blue hamlet",8835021304,167809
+"Hypoplectrus unicolor","butter hamlet",8835021301,167806
+"Hyporhamphus unifasciatus","silverstripe halfbeak",8803010301,165474
+"Hypsoblennius hentz","feather blenny",8842010201,171156
+"Icelus bicornis","twohorn sculpin",8831010101,167188
+"Ictaluridae","freshwater catfish family",8777020000,163995
+"Ictalurus furcatus","blue catfish",8777020102,163997
+"Ictalurus punctatus","channel catfish",8777020105,163998
+"Ictalurus spp.","freshwater catfish genus",8777020100,163996
+"Ictiobus bubalus","smallmouth buffalo",8776040701,163955
+"Ictiobus cyprinellus","bigmouth buffalo",8776040702,163956
+"Istiophoridae","billfish family",8850060000,172486
+"Istiophorus platypterus","sailfish",8850060101,172488
+"Isurus oxyrinchus","shortfin mako",8707040501,159924
+"Isurus sp.","mako shark",8707040500,159923
+"Kathetostoma albigutta","lancer stargazer",8840140301,171061
+"Katsuwonus pelamis","skipjack tuna",8850030101,172401
+"Kaupichthys hyoproroides","false moray",8741040201,161152
+"Kyphosidae","sea chub family",8835510000,169503
+"Kyphosus incisor","yellow chub",8835510101,169505
+"Kyphosus sectatrix","bermuda chub",8835510102,645471
+"Kyphosus spp.","sea chub genus",8835510100,169504
+"Labridae","wrasse family",8839010000,170477
+"Labrisomus guppyi","mimic blenny",8842090304,171412
+"Labrisomus kalisherae","downy blenny",8842090308,171416
+"Labrisomus nuchipinnis","hairy blenny",8842090307,171415
+"Lachnolaimus maximus","hogfish",8839010901,170566
+"Lactophrys bicaudalis","spotted trunkfish",8860030102,173238
+"Lactophrys polygonia","honeycomb cowfish",8860030202,173241
+"Lactophrys quadricornis","scrawled cowfish",8860030201,173240
+"Lactophrys spp.","boxfish genus",8860030100,173236
+"Lactophrys trigonus","trunkfish",8860030101,173237
+"Lactophrys triqueter","smooth trunkfish",8860030103,173239
+"Lagocephalus laevigatus","smooth puffer",8861010101,173285
+"Lagocephalus lagocephalus","oceanic puffer",8861010102,173286
+"Lagocephalus spp.","puffer genus lagocephalus",8861010100,173284
+"Lagodon rhomboides","pinfish",8835430201,169187
+"Lamna nasus","porbeagle",8707040302,159911
+"Lamnidae","mackerel shark family",8707040000,159901
+"Larimus fasciatus","banded drum",8835440501,169269
+"Leiostomus xanthurus","spot",8835440401,169267
+"Lepidocybium flavobrunneum","escolar",8850010301,172362
+"Lepisosteidae","gar family",8732010000,NA
+"Lepisosteus oculatus","spotted gar",8732010102,161095
+"Lepisosteus osseus","longnose gar",8732010101,161094
+"Lepisosteus platostomus","shortnose gar",8732010103,161096
+"Lepisosteus platyrhincus","florida gar",8732010105,161098
+"Lepisosteus spp.","gar genus",8732010100,161093
+"Lepomis auritus","redbreast sunfish",8835160501,168131
+"Lepomis cyanellus","green sunfish",8835160502,168132
+"Lepomis gibbosus","pumpkinseed",8835160505,168144
+"Lepomis macrochirus","bluegill",8835160504,168141
+"Lepomis microlophus","redear sunfish",8835160509,168154
+"Lepomis punctatus","spotted sunfish",8835160510,168155
+"Lepomis spp.","sunfish genus",8835160500,168130
+"Lepophidium profundorum","fawn cusk-eel",8792010503,164831
+"Liopropoma eukrines","wrasse bass",8835021402,167818
+"Liopsetta","flounders, eelback",8857041000,172883
+"Lobotes surinamensis","tripletail",8835380101,169007
+"Lophidae","goosefish, unidentified",8786010000,164497
+"Lophius americanus","goosefish",8786010101,164499
+"Lopholatilus chamaeleonticeps","tilefish",8835220201,168546
+"Lucania parva","rainwater killifish",8804040301,165679
+"Luidia clathrata","star, lined sea",8105010102,156868
+"Lutjanidae","snapper family",8835360000,168845
+"Lutjanus analis","mutton snapper",8835360103,168849
+"Lutjanus apodus","schoolmaster",8835360104,168850
+"Lutjanus buccanella","blackfin snapper",8835360106,168852
+"Lutjanus campechanus","red snapper",8835360107,168853
+"Lutjanus cyanopterus","cubera snapper",8835360101,168847
+"Lutjanus griseus","gray snapper",8835360102,168848
+"Lutjanus jocu","dog snapper",8835360109,168857
+"Lutjanus mahogoni","mahogany snapper",8835360110,168858
+"Lutjanus purpureus","Caribbean red snapper",8835360111,168859
+"Lutjanus spp.","snapper genus",8835360100,168846
+"Lutjanus synagris","lane snapper",8835360112,168860
+"Lutjanus vivanus","silk snapper",8835360113,168861
+"Macrozoarces americanus","ocean pout",8793011601,630979
+"Makaira nigricans","blue marlin",8850060201,172491
+"Malacanthidae","tilefish family",8835220000,168537
+"Malacanthus plumieri","sand tilefish",8835220301,168548
+"Malacoctenus aurolineatus","goldline blenny",8842090401,171420
+"Malacoctenus triangulatus","saddled blenny",8842090404,171423
+"Manta birostris","manta",8713080101,160992
+"Megalops atlanticus","atlantic tarpon",8738020201,161116
+"Melanogrammus aeglefinus","haddock",8791031301,164744
+"Melichthys niger","black durgon",8860020601,173174
+"Membras martinica","rough silverside",8805020201,165989
+"Menidia beryllina","inland silverside",8805020301,165993
+"Menidia menidia","atlantic silverside",8805020302,165994
+"Menidia spp.","silverside genus",8805020300,165992
+"Menticirrhus americanus","southern kingfish",8835440601,169274
+"Menticirrhus littoralis","gulf kingfish",8835440602,169275
+"Menticirrhus saxatilis","northern kingfish",8835440603,169276
+"Menticirrhus spp.","kingfish genus",8835440600,169273
+"Merluccius bilinearis","silver hake",8791040101,164791
+"Microgadus tomcod","atlantic tomcod",8791030602,164720
+"Micrognathus crinitus","banded pipefish",8820020502,166525
+"Microgobius gulosus","clown goby",8847010701,171808
+"Micropogonias furnieri","whitemouth croaker",8835440704,169285
+"Micropogonias undulatus","atlantic croaker",8835440702,169283
+"Micropterus dolomieu","smallmouth bass",8835160601,168159
+"Micropterus punctulatus","spotted bass",8835160603,168161
+"Micropterus salmoides","largemouth bass",8835160602,168160
+"Micropterus spp.","bass genus",8835160600,168158
+"Microspathodon chrysurus","yellowtail damselfish",8835620401,170116
+"Mobula hypostoma","devil ray",8713080202,160997
+"Mobulidae","manta family",8713080000,160990
+"Mola mola","ocean sunfish",8861040101,173414
+"Molidae","mola family",8861040000,173412
+"Monacanthus ciliatus","fringed filefish",8860020701,173179
+"Monacanthus hispidus","planehead filefish",8860020301,173182
+"Monacanthus tuckeri","slender filefish",8860020702,173180
+"Monolene sessilicauda","deepwater flounder",8857031204,172789
+"Morone americana","white perch",8835020101,167678
+"Morone chrysops","white bass",8835020104,167682
+"Morone mississippiensis","yellow bass",8835020105,167683
+"Morone saxatilis","striped bass",8835020102,167680
+"Morone saxatilis x chrysops","hybrid striped bass",8835020103,167681
+"Morone spp.","temperate bass genus",8835020100,167676
+"Mugil cephalus","striped mullet",8836010101,170335
+"Mugil curema","white mullet",8836010102,170336
+"Mugil gaimardianus","redeye mullet",8836010103,170337
+"Mugil gyrans","fantail mullet",8836010105,170339
+"Mugil liza","liza",8836010104,170338
+"Mugil spp.","mullet genus",8836010100,170334
+"Mugilidae","mullet family",8836010000,170333
+"Mullidae","goatfish family",8835450000,169406
+"Mulloidichthys martinicus","yellow goatfish",8835450101,169408
+"Mullus auratus","red goatfish",8835450201,169417
+"Muraena retifera","reticulate moray",8741050502,161240
+"Muraenidae","moray family",8741050000,161160
+"Mustelus canis","smooth dogfish",8708020401,160230
+"Mustelus norrisi","florida smoothhound",8708020403,160234
+"Mustelus spp.","smoothhound genus",8708020400,160226
+"Mycteroperca bonaci","black grouper",8835020502,167760
+"Mycteroperca interstitialis","yellowmouth grouper",8835020504,167762
+"Mycteroperca microlepis","gag",8835020501,167759
+"Mycteroperca phenax","scamp",8835020505,167763
+"Mycteroperca rubra","comb grouper",8835020510,167768
+"Mycteroperca spp.","grouper genus Mycteroperca",8835020500,167758
+"Mycteroperca tigris","tiger grouper",8835020550,167767
+"Mycteroperca venenosa","yellowfin grouper",8835020506,167764
+"Myliobatidae","eagle ray family",8713070000,160976
+"Myliobatis freminvillei","bullnose ray",8713070201,160980
+"Myliobatis goodei","southern eagle ray",8713070203,160982
+"Myoxocephalus aenaeus","grubby",8831022210,167321
+"Myoxocephalus octodecemspinosu","longhorn sculpin",8831022209,167320
+"Myoxocephalus scorpius","shorthorn sculpin",8831022207,167318
+"Myrichthys breviceps","sharptail eel",8741130703,161449
+"Myrichthys ocellatus","goldspotted eel",8741130701,161450
+"Myripristis jacobus","blackbar soldierfish",8810080201,166211
+"Myrophis punctatus","speckled worm eel",8741130802,161453
+"Narcine brasiliensis","lesser electric ray",8713030401,160844
+"Naucrates ductor","pilotfish",8835281501,168742
+"Negaprion brevirostris","lemon shark",8708020801,160433
+"Neoconger mucronatus","ridged eel",8741020201,161143
+"Neomerinthe hemingwayi","spinycheek scorpionfish",8826010402,166794
+"Nicholsina usta","emerald parrotfish",8839030301,170860
+"Nomeidae","driftfishes",8851020000,172535
+"Notacanthus chemnitzi","spiny eel",8743030301,161690
+"Notemigonus crysoleucas","golden shiner",8776010601,163368
+"Ocyurus chrysurus","yellowtail snapper",8835360401,168907
+"Odontaspididae","sand tiger family",8707030000,159875
+"Odontaspis taurus","sand tiger",8707030101,159888
+"Odontoscion dentex","reef croaker",8835441301,169325
+"Ogcocephalidae","batfish family",8787040000,164573
+"Ogcocephalus corniger","longnose batfish",8787040101,164575
+"Ogcocephalus radiatus","polka-dot batfish",8787040106,164579
+"Oligoplites saurus","leatherjack",8835280501,168673
+"Oncorhynchus mykiss","rainbow trout",8755010302,161989
+"Ophichthidae","snake eel family",8741130000,161419
+"Ophichthus gomesi","shrimp eel",8741131001,161462
+"Ophichthus ophis","spotted snake eel",8741131004,161465
+"Ophichthus puncticeps","palespotted eel",8741131003,161464
+"Ophichthus rex","king snake eel",8741131009,161472
+"Ophichthus spp.","banded shrimp eel",8741131000,161458
+"Ophidiidae","cusk-eel family",8792010000,164807
+"Ophidion grayi","blotched cusk-eel",8792010602,164841
+"Ophidion holbrooki","bank cusk-eel",8792010603,164842
+"Ophidion marginatum","striped cusk-eel",8792010901,164883
+"Opisthonema oglinum","atlantic thread herring",8747010701,161748
+"Opistognathidae","jawfish family",8840020000,170920
+"Opistognathus macrognathus","spotfin jawfish",8840020206,170931
+"Opistognathus maxillosus","mottled jawfish",8840020202,170927
+"Opsanus beta","gulf toadfish",8783010202,164424
+"Opsanus pardus","leopard toadfish",8783010203,164425
+"Opsanus spp.","toadfish genus",8783010200,164422
+"Opsanus tau","oyster toadfish",8783010201,164423
+"Orectolobidae","Orectolobidae shark family",8707020000,159859
+"Oreochromis aureus","blue tilapia",8835610401,169810
+"Oreochromis spp.","blue tilapia genus",8835614000,170014
+"Orthopristis chrysoptera","pigfish",8835400201,169077
+"Osmeridae","smelt family",8755030000,162028
+"Osmerus mordax","rainbow smelt",8755030302,162041
+"Ostichthys trachypoma","bigeye soldierfish",8810080301,166240
+"Otophidium dormitator","sleeper cusk-eel",8792010703,164862
+"Pagrus pagrus","red porgy",8835430602,169207
+"Paraconger caudilimbatus","margintail conger",8741120501,161369
+"Paralichthys albigutta","gulf flounder",8857030302,172736
+"Paralichthys dentatus","summer flounder",8857030301,172735
+"Paralichthys lethostigma","southern flounder",8857030304,172738
+"Paralichthys oblongus","fourspot flounder",8857030305,172739
+"Paralichthys spp.","lefteye flounder genus",8857030300,172734
+"Paralichthys squamilentus","broad flounder",8857030306,172740
+"Paranthias furcifer","creole-fish",8835021701,167838
+"Pempheris schomburgkii","glassy sweeper",8835470101,169472
+"Peprilus alepidotus","harvestfish",8851030106,172566
+"Peprilus burti","gulf butterfish",8851030104,172568
+"Peprilus triacanthus","butterfish",8851030103,172567
+"Perca flavescens","yellow perch",8835200201,168469
+"Perciae","perch/tilefish family",8835200000,168356
+"Peristedion miniatum","armored searobin",8826020307,167010
+"Petromyzon marinus","sea lamprey",8603010301,159722
+"Platybelone argalus","keeltail needlefish",8803020401,165585
+"Platygillellus rubrocinctus","saddle stargazer",8840130102,171051
+"Pleuronectes americanus","winter flounder",8857042001,172904
+"Pleuronectes ferrugineus","yellowtail flounder",8857040903,172908
+"Pleuronectes putnami","smooth flounder",8857041003,172914
+"Pleuronectes spp.","righteye flounder genus",8857040900,172880
+"Pleuronectidae","righteye flounder family",8857040000,172859
+"Pleuronectiformes","unidentified flounder or sole",8.857e+09,172707
+"Poecilia latipinna","sailfin molly",8804080201,165898
+"Poeciliidae","livebearer family",8804080000,165876
+"Pogonias cromis","black drum",8835440801,169288
+"Pollachius virens","pollock",8791030901,164727
+"Polydactylus octonemus","atlantic threadfin",8838010101,170447
+"Polydactylus oligodon","littlescale threadfin",8838010104,170450
+"Polydactylus spp.","threadfin genus",8838010100,170446
+"Polydactylus virginicus","barbu",8838010102,170448
+"Polymixia nobilis","stout beardfish",8809010102,166127
+"Polyprion americanus","wreckfish",8835022801,167914
+"Pomacanthidae","angelfish family",8835550200,553237
+"Pomacanthus arcuatus","gray angelfish",8835550401,169632
+"Pomacanthus paru","french angelfish",8835550402,169633
+"Pomacentridae","damselfish family",8835620000,170044
+"Pomacentrus fuscus","dusky damselfish",8835620501,170178
+"Pomacentrus leucostictus","beaugregory",8835620502,615345
+"Pomacentrus partitus","bicolor damselfish",8835620506,170188
+"Pomacentrus planifrons","threespot damselfish",8835620504,170184
+"Pomacentrus variabilis","cocoa damselfish",8835620505,170186
+"Pomadasys crocro","burro grunt",8835400502,169093
+"Pomatomus saltatrix","bluefish",8835250101,168559
+"Pomoxis annularis","white crappie",8835160701,168166
+"Pomoxis nigromaculatus","black crappie",8835160702,168167
+"Pomoxis spp.","crappie genus",8835160700,168165
+"Pontinus castor","longsnout scorpionfish",8826010501,166799
+"Pontinus longispinis","longspine scorpionfish",8826010503,166801
+"Pontinus rathbuni","highfin scorpionfish",8826010505,166803
+"Porichthys plectrodon","atlantic midshipman",8783010106,164419
+"Priacanthidae","bigeye family",8835170000,168176
+"Priacanthus arenatus","bigeye",8835170101,168178
+"Priacanthus cruentatus","glasseye snapper",8835170102,168181
+"Prionace glauca","blue shark",8708020601,160424
+"Prionotus alatus","spiny searobin",8826020105,166978
+"Prionotus carolinus","northern searobin",8826020101,166974
+"Prionotus evolans","striped searobin",8826020102,166975
+"Prionotus longispinosus","bigeye searobin",8826020118,166991
+"Prionotus martis","barred searobin",8826020111,166984
+"Prionotus ophryas","bandtail searobin",8826020113,166986
+"Prionotus paralatus","mexican searobin",8826020114,166987
+"Prionotus roseus","bluespotted searobin",8826020117,166990
+"Prionotus rubio","blackwing searobin",8826020120,166991
+"Prionotus scitulus","leopard searobin",8826020103,166976
+"Prionotus spp.","searobin genus",8826020100,166973
+"Prionotus tribulus","bighead searobin",8826020104,166977
+"Pristidae","sawfish family",8713010000,160807
+"Pristigenys alta","short bigeye",8835170201,168190
+"Pristipomoides aquilonaris","wenchman",8835360701,168913
+"Pristis pectinata","smalltooth sawfish",8713010101,160809
+"Pristis pristis","largetooth sawfish",8713010102,160810
+"Pristis spp.","sawfish genus",8713010100,160808
+"Pseudupeneus maculatus","spotted goatfish",8835450301,169421
+"Pterois spp.","lionfish genus",8826011400,166882
+"Pterois volitans","turkeyfish",8826011401,166883
+"Pylodictis olivaris","flathead catfish",8777020301,164029
+"Rachycentron canadum","cobia",8835260101,168566
+"Raja eglanteria","clearnose skate",8713040113,160855
+"Raja erinacea","little skate",8713040114,564130
+"Raja garmani","rosette skate",8713040124,564136
+"Raja laevis","barndoor skate",8713040115,564139
+"Raja lentiginosa","freckled skate",8713040126,160868
+"Raja ocellata","winter skate",8713040116,564145
+"Raja radiata","thorny skate",8713040134,564149
+"Raja senta","smooth skate",8713040131,160873
+"Raja spinicauda","spinytail skate",8713040135,160877
+"Raja spp.","skate genus",8713040100,160846
+"Raja texana","roundel skate",8713040133,160875
+"Rajidae","skate, unidentified",8713040000,160845
+"Rajiformes","unidentified skate or ray",8.713e+09,160806
+"Regalecus glesne","oarfish",8815030101,166356
+"Remora australis","whalesucker",8835270101,168569
+"Remora brachyptera","spearfish remora",8835270104,168572
+"Remora osteochir","marlinsucker",8835270102,168570
+"Remora remora","remora",8835270103,168571
+"Remora spp.","remora genus",8835270100,168568
+"Rhincodontidae","carpet shark family",8707010000,159854
+"Rhinobatos lentiginosus","atlantic guitarfish",8713020101,160815
+"Rhinoptera bonasus","cownose ray",8713070301,160985
+"Rhizoprionodon terraenovae","atlantic sharpnose shark",8708020301,160200
+"Rhomboplites aurorubens","vermilion snapper",8835360501,168909
+"Ruvettus pretiosus","oilfish",8850010401,172364
+"Rypticus maculatus","whitespotted soapfish",8835030204,167987
+"Rypticus saponaceus","greater soapfish",8835030207,167990
+"Rypticus spp.","soapfish genus",8835030200,167983
+"Rypticus subbifrenatus","spotted soapfish",8835030208,167991
+"Salmo salar","atlantic salmon",8755010305,161996
+"Salmo trutta","brown trout",8755010306,161997
+"Salmonidae","trout family",8755010000,161931
+"Salvelinus fontinalis","brook trout",8755010404,162003
+"Sarda chiliensis","pacific bonito",8850030201,172408
+"Sarda orientalis","bonito, striped",8850030203,172410
+"Sarda sarda","atlantic bonito",8850030202,172409
+"Sarda spp.","Sarda genus",8850030200,172407
+"Sardinella aurita","spanish sardine",8747011003,161763
+"Sardinella brasiliensis","orangespot sardine",8747011002,161764
+"Saurida brasiliensis","largescale lizardfish",8762020301,162408
+"Scaridae","parrotfish family",8839030000,170809
+"Scartella cristata","molly miller",8842010102,171307
+"Scarus coelestinus","midnight parrotfish",8839030102,170812
+"Scarus coeruleus","blue parrotfish",8839030101,170811
+"Scarus croicensis","striped parrotfish",8839030103,170813
+"Scarus guacamaia","rainbow parrotfish",8839030104,170814
+"Scarus taeniopterus","princess parrotfish",8839030105,170815
+"Scarus vetula","queen parrotfish",8839030106,170816
+"Schultzea beta","school bass",8835022101,167846
+"Sciaenidae","drum family",8835440000,169237
+"Sciaenops ocellatus","red drum",8835440901,169290
+"Scomber japonicus","chub mackerel",8850030301,172412
+"Scomber scombrus","atlantic mackerel",8850030302,172414
+"Scomber spp.","scomber mackerel genus",8850030300,172411
+"Scomberesox saurus","atlantic saury",8803030201,165612
+"Scomberomorus cavalla","king mackerel",8850030501,172435
+"Scomberomorus maculatus","spanish mackerel",8850030502,172436
+"Scomberomorus regalis","cero",8850030503,172437
+"Scomberomorus spp.","mackerel genus",8850030500,172434
+"Scombridae","mackerel family",8850030000,172398
+"Scophthalmus aquosus","windowpane",8857030401,172746
+"Scorpaena agassizi","longfin scorpionfish",8826010601,166812
+"Scorpaena bergi","goosehead scorpionfish",8826010603,166814
+"Scorpaena brasiliensis","barbfish",8826010605,166816
+"Scorpaena grandicornis","plumed scorpionfish",8826010609,166820
+"Scorpaena plumieri","spotted scorpionfish",8826010614,166825
+"Scorpaenidae","scorpionfish family",8826010000,166704
+"Scorpaenodes caribbaeus","reef scorpionfish",8826011201,166862
+"Scyliorhinidae","cat shark family",8708010000,159985
+"Scyliorhinus retifer","chain dogfish",8708010304,160060
+"Sebastes fasciatus","acadian redfish",8826010169,166774
+"Sebastes mentella","deepwater redfish",8826010151,166756
+"Sebastes norvegicus","golden redfish",8826010139,166774
+"Selar crumenophthalmus","bigeye scad",8835280601,168677
+"Selene setapinnis","atlantic moonfish",8835281001,168684
+"Selene vomer","lookdown",8835280701,168680
+"Seriola dumerili","greater amberjack",8835280801,168689
+"Seriola fasciata","lesser amberjack",8835280802,168690
+"Seriola rivoliana","almaco jack",8835280803,168691
+"Seriola spp.","amberjack genus",8835280800,168688
+"Seriola zonata","banded rudderfish",8835280804,168693
+"Serranidae","sea bass family",8835020000,167674
+"Serranus atrobranchus","blackear bass",8835022302,167851
+"Serranus baldwini","lantern bass",8835022303,167852
+"Serranus phoebe","tattler",8835022308,167857
+"Serranus subligarius","belted sandfish",8835022309,167858
+"Serranus tabacarius","tobaccofish",8835022310,167859
+"Serranus tigrinus","harlequin bass",8835022311,167860
+"Siluriformes","unidentified catfishes",8.777e+09,163992
+"Soleidae","sole family",8858010000,172980
+"Sparidae","porgy family",8835430000,169180
+"Sparisoma atomarium","greenblotch parrotfish",8839030401,170862
+"Sparisoma aurofrenatum","redband parrotfish",8839030402,170863
+"Sparisoma chrysopterum","redtail parrotfish",8839030403,170864
+"Sparisoma rubripinne","redfin parrotfish",8839030405,170866
+"Sparisoma viride","stoplight parrotfish",8839030406,170867
+"Sphoeroides dorsalis","marbled puffer",8861010205,173294
+"Sphoeroides maculatus","northern puffer",8861010201,173290
+"Sphoeroides nephelus","southern puffer",8861010208,173297
+"Sphoeroides pachygaster","blunthead puffer",8861010209,173298
+"Sphoeroides parvus","least puffer",8861010210,173299
+"Sphoeroides spengleri","bandtail puffer",8861010211,173300
+"Sphoeroides spp.","puffer genus sphoeroides",8861010200,173290
+"Sphoeroides testudineus","checkered puffer",8861010202,173291
+"Sphyraena barracuda","great barracuda",8837010104,650251
+"Sphyraena borealis","northern sennet",8837010102,170427
+"Sphyraena guachancho","guaguanche",8837010103,170428
+"Sphyraena picudilla","southern sennet",8837010105,170430
+"Sphyraena spp.","barracuda genus",8837010100,170425
+"Sphyraenidae","barracuda family",8837010000,170424
+"Sphyrna lewini","scalloped hammerhead",8708030103,160508
+"Sphyrna mokarran","great hammerhead",8708030104,160515
+"Sphyrna spp.","hammerhead shark genus",8708030100,160499
+"Sphyrna tiburo","bonnethead",8708030101,160502
+"Sphyrna tudes","smalleye hammerhead",8708030105,160519
+"Sphyrna zygaena","smooth hammerhead",8708030102,160505
+"Sphyrnidae","hammerhead shark family",8708030000,160497
+"Squalidae","dogfish shark family",8710010000,160604
+"Squalus acanthias","spiny dogfish",8710010201,160617
+"Squalus cubensis","cuban dogfish",8710010203,160623
+"Squatina dumeril","atlantic angel shark",8711010102,160787
+"Stathmonotus stahli","eelgrass blenny",8842090702,171447
+"Steindachneria argentea","luminous hake",8791040201,164802
+"Stellifer lanceolatus","star drum",8835441001,169292
+"Stenotomus caprinus","longspine porgy",8835430102,169183
+"Stenotomus chrysops","scup",8835430101,169182
+"Stenotomus sp.","porgy sp.",8835430105,169181
+"Stromateidae","butterfish family",8851030000,172563
+"Strongylura marina","atlantic needlefish",8803020201,165551
+"Strongylura notata","redfin needlefish",8803020202,165553
+"Strongylura timucu","timucu",8803020203,165554
+"Syacium gunteri","shoal flounder",8857031301,172791
+"Syacium papillosum","dusky flounder",8857031303,172793
+"Symphurus plagiusa","blackcheek tonguefish",8858020101,173062
+"Symphurus spp.","tonguefish genus",8858020000,173060
+"Syngnathidae","pipefish family",8820020000,166443
+"Syngnathus floridae","dusky pipefish",8820020102,166446
+"Synodontidae","lizardfish family",8762020000,162374
+"Synodus foetens","inshore lizardfish",8762020101,162376
+"Synodus intermedius","sand diver",8762020102,162377
+"Synodus poeyi","offshore lizardfish",8762020104,162379
+"Synodus spp.","lizardfish genus",8762020100,162375
+"Synodus synodus","red lizardfish",8762020106,162382
+"Taractes rubescens","taractes rubescens",8835710402,170301
+"Taractichthys longipinnis","bigscale pomfret",8835710401,170311
+"Tautoga onitis","tautog",8839010101,170479
+"Tautogolabrus adspersus","cunner",8839010201,170481
+"Tetraodontidae","puffer family",8861010000,173289
+"Tetrapturus albidus","white marlin",8850060301,172499
+"Tetrapturus pfluegeri","longbill spearfish",8850060304,172502
+"Thalassoma bifasciatum","bluehead",8839011001,170568
+"Thunnus alalunga","albacore",8850030401,172419
+"Thunnus albacares","yellowfin tuna",8850030403,172423
+"Thunnus atlanticus","blackfin tuna",8850030404,172427
+"Thunnus obesus","bigeye tuna",8850030405,172428
+"Thunnus spp.","tuna genus",8850030400,172418
+"Thunnus thynnus","bluefin tuna",8850030402,172421
+"Thunnus thynnus","giant bluefin",8850030462,172421
+"Thunnus thynnus","large medium bluefin",8850030452,172421
+"Thunnus thynnus","large school bluefin",8850030432,172421
+"Thunnus thynnus","school bluefin",8850030422,172421
+"Thunnus thynnus","small medium bluefin",8850030442,172421
+"Thunnus thynnus","young school bluefin",8850030412,172421
+"Tilapia spp.","tilapia genus",8835610400,169809
+"Torpedinidae","electric ray family",8713030000,160829
+"Torpedo nobiliana","atlantic torpedo",8713030102,160834
+"Trachinocephalus myops","snakefish",8762020401,162420
+"Trachinotus carolinus","florida pompano",8835280901,168708
+"Trachinotus falcatus","permit",8835280902,168709
+"Trachinotus goodei","palometa",8835280903,168710
+"Trachinotus sp.","pompano, unidentified",8835280900,168707
+"Trachipteridae","ribbonfish family",8815020000,166339
+"Trachipterus arcticus","dealfish",8815020102,166342
+"Trachipterus fukuzakii","tapertail ribbonfish",8815020103,166343
+"Trachurus lathami","rough scad",8835280102,168587
+"Triakis semifasciata","leopard shark",8708020902,160448
+"Trichiuridae","cutlassfish, unidentified",8850020000,172378
+"Trichiurus lepturus","atlantic cutlassfish",8850020201,172385
+"Triglidae","searobin family",8826020000,166972
+"Trinectes maculatus","hogchoker",8858010101,172982
+"Tylosurus acus","agujon",8803020301,165571
+"Tylosurus crocodilus","houndfish",8803020302,165577
+"Tylosurus spp.","needlefish genus",8803020300,165570
+"Umbrina coroides","sand drum",8835441101,169298
+"Uranoscopidae","stargazer family",8840140000,171053
+"Uraspis secunda","cottonmouth jack",8835281701,168746
+"Urolophus jamaicensis","yellow stingray",8713050301,621035
+"Urolophus spp.","stingray genus",8713050300,160964
+"Urophycis chesteri","longfin hake",8791031601,164733
+"Urophycis chuss","red hake",8791031001,164730
+"Urophycis cirrata","gulf hake",8791031005,164735
+"Urophycis earlli","carolina hake",8791031006,164736
+"Urophycis floridana","southern hake",8791031007,164737
+"Urophycis regia","spotted hake",8791031002,164731
+"Urophycis spp.","hake genus",8791031000,164729
+"Urophycis tenuis","white hake",8791031003,164732
+"Xanthichthys ringens","sargassum triggerfish",8860020801,173187
+"Xiphias gladius","swordfish",8850040101,172482
+"Zalieutes mcgintyi","tricorn batfish",8787040401,164597
+"Zenopsis conchifera","buckler dory",8811030201,166283
+"Zoarcidae","eelpout family",8793010000,165215
+"unidentified bottom fish","unidentified bottom fish",1000000001,161030
+"unidentified fish","unidentified fish",1e+09,161030
+"unidentified sharks","unidentified sharks",1000000002,159786
+"unidentified surface fish","unidentified surface fish",1000000003,161030
+NA,NA,NA,NA

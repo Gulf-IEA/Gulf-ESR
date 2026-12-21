@@ -1,0 +1,1334 @@
+"COMMON_NAME_REF","SCIENTIFIC_NAME_REF","NEW_SCI","NEW_COM","SP_CODE","SPECIES_ITIS_MRIP","SCIENTIFIC_NAME","COMMON_NAME","SPECIES_NMFS","SPECIES_ITIS_COM","AFS_Family","AFS_Scientific_Name","AFS_Common_Name"
+"Flat Needlefish","Ablennes hians","Ablennes hians","flat needlefish",8803020101,165548,NA,NA,NA,NA,"Belonidae","Ablennes hians","Flat Needlefish"
+"Sergeant Major","Abudefduf saxatilis","Abudefduf saxatilis","sergeant major",8835620101,170046,"Abudefduf saxatilis","MAJOR, SERGEANT",NA,170046,"Pomacentridae","Abudefduf saxatilis","Sergeant Major"
+"Night Sergeant","Abudefduf taurus","Abudefduf taurus","night sergeant",8835620102,170047,NA,NA,NA,NA,"Pomacentridae","Abudefduf taurus","Night Sergeant"
+"Wahoo","Acanthocybium solandri","Acanthocybium solandri","wahoo",8850030601,172451,"Acanthocybium solandri","WAHOO",4710,172451,"Scombridae","Acanthocybium solandri","Wahoo"
+"Honeycombed Cowfish","Acanthostracion polygonius",NA,NA,NA,NA,"Acanthostracion polygonius","COWFISH, HONEYCOMBED",NA,173246,NA,NA,NA
+"Scrawled Cowfish","Acanthostracion quadricornis",NA,NA,NA,NA,"Acanthostracion quadricornis","COWFISH, SCRAWLED",NA,173245,"Ostraciidae","Acanthostracion quadricornis","Scrawled Cowfish"
+"Surgeonfishes","Acanthuridae",NA,NA,NA,NA,"Acanthuridae","SURGEONFISHES",NA,172250,NA,NA,NA
+"Ocean Surgeon","Acanthurus bahianus","Acanthurus bahianus","ocean surgeon",8849010101,172252,"Acanthurus bahianus","SURGEON, OCEAN",NA,172252,NA,NA,NA
+"Doctorfish","Acanthurus chirurgus","Acanthurus chirurgus","doctorfish",8849010102,172253,"Acanthurus chirurgus","DOCTORFISH",NA,172253,"Acanthuridae","Acanthurus chirurgus","Doctorfish"
+"Blue Tang","Acanthurus coeruleus","Acanthurus coeruleus","blue tang",8849010103,172254,"Acanthurus coeruleus","TANG, BLUE",NA,172254,"Acanthuridae","Acanthurus coeruleus","Blue Tang"
+"Gulf Surgeonfish","Acanthurus randalli","Acanthurus randalli","gulf surgeonfish",8849010105,172256,NA,NA,NA,NA,NA,NA,NA
+"Surgeonfish Genus","Acanthurus spp.","Acanthurus spp.","surgeonfish genus",8849010100,172251,NA,NA,NA,NA,NA,NA,NA
+"Lined Sole","Achirus lineatus","Achirus lineatus","lined sole",8858010202,172986,NA,NA,NA,NA,"Achiridae","Achirus lineatus","Lined Sole"
+"Shortnose Sturgeon","Acipenser brevirostrum","Acipenser brevirostrum","shortnose sturgeon",8729010104,161069,NA,NA,NA,NA,"Acipenseridae","Acipenser brevirostrum","Shortnose Sturgeon"
+"Atlantic Sturgeon","Acipenser oxyrhynchus","Acipenser oxyrhynchus","atlantic sturgeon",8729010105,161070,NA,NA,NA,NA,NA,NA,NA
+"Sturgeon Genus","Acipenser spp.","Acipenser spp.","sturgeon genus",8729010100,161065,NA,NA,NA,NA,NA,NA,NA
+"Sturgeon, Unidentified","Acipenseridae","Acipenseridae","sturgeon, unidentified",8729010000,161064,"Acipenseridae","STURGEONS",4211,161064,NA,NA,NA
+"Other Anemone","Actiniidae",NA,NA,NA,NA,"Actiniidae","ANEMONE, OTHER",NA,52541,NA,NA,NA
+"Ray-Finned Fishes","Actinopterygii",NA,NA,NA,NA,"Actinopterygii","FISHES, RAY-FINNED",NA,161061,NA,NA,NA
+"Diamond Killifish","Adinia xenica","Adinia xenica","diamond killifish",8804040401,165682,NA,NA,NA,NA,NA,NA,NA
+"Spotted Eagle Ray","Aetobatus narinari","Aetobatus narinari","spotted eagle ray",8713070101,160978,NA,NA,NA,NA,"Aetobatidae","Aetobatus narinari","Spotted Eagle Ray"
+"Mountain Mullet","Agonostomus monticola","Agonostomus monticola","mountain mullet",8836010401,170355,NA,NA,NA,NA,NA,NA,NA
+"Bonefish","Albula vulpes","Albula vulpes","bonefish",8739010101,161121,NA,NA,NA,NA,"Albulidae","Albula vulpes","Bonefish"
+"Soft Corals","Alcyonacea",NA,NA,NA,NA,"Alcyonacea","CORALS, SOFT",NA,52016,NA,NA,NA
+"African Pompano","Alectis ciliaris","Alectis ciliaris","african pompano",8835280201,168602,"Alectis ciliaris","POMPANO, AFRICAN",NA,168602,"Carangidae","Alectis ciliaris","African Pompano"
+"Alligator","Alligator mississippiensis",NA,NA,NA,NA,"Alligator mississippiensis","ALLIGATOR",9007,551771,NA,NA,NA
+"Thresher Sharks","Alopias",NA,NA,NA,NA,"Alopias","SHARKS, THRESHER",NA,159915,NA,NA,NA
+"Thresher Shark Genus","Alopias spp.","Alopias spp.","thresher shark genus",8707040400,159915,NA,NA,NA,NA,NA,NA,NA
+"Bigeye Thresher","Alopias superciliosus","Alopias superciliosus","bigeye thresher",8707040402,159921,"Alopias superciliosus","SHARK, THRESHER, BIGEYE",3510,159921,"Alopiidae","Alopias superciliosus","Bigeye Thresher"
+"Thresher Shark","Alopias vulpinus","Alopias vulpinus","thresher shark",8707040401,159916,"Alopias vulpinus","SHARK, THRESHER",3509,159916,"Alopiidae","Alopias vulpinus","Common Thresher Shark"
+"River Herrings","Alosa",NA,NA,NA,NA,"Alosa","HERRINGS, RIVER",10,161701,NA,NA,NA
+"Blueback Herring","Alosa aestivalis","Alosa aestivalis","blueback herring",8747010102,161703,NA,NA,NA,NA,"Alosidae","Alosa aestivalis","Blueback Herring"
+"Alabama Shad","Alosa alabamae","Alosa alabamae","alabama shad",8747010104,161705,NA,NA,NA,NA,"Alosidae","Alosa alabamae","Alabama Shad"
+"Skipjack Herring","Alosa chrysochloris","Alosa chrysochloris","skipjack herring",8747010106,161707,NA,NA,NA,NA,"Alosidae","Alosa chrysochloris","Skipjack Herring"
+"Hickory Shad","Alosa mediocris","Alosa mediocris","hickory shad",8747010103,161704,"Alosa mediocris","SHAD, HICKORY",1730,161704,"Alosidae","Alosa mediocris","Hickory Shad"
+"Alewife","Alosa pseudoharengus","Alosa pseudoharengus","alewife",8747010105,161706,NA,NA,NA,NA,"Alosidae","Alosa pseudoharengus","Alewife"
+"American Shad","Alosa sapidissima","Alosa sapidissima","american shad",8747010101,161702,"Alosa sapidissima","SHAD, AMERICAN",3474,161702,"Alosidae","Alosa sapidissima","American Shad"
+"Herring Genus","Alosa spp.","Alosa spp.","herring genus",8747010100,161701,NA,NA,NA,NA,NA,NA,NA
+"Mutton Hamlet","Alphestes afer",NA,NA,NA,NA,"Alphestes afer","HAMLET, MUTTON",NA,167746,"Epinephelidae","Alphestes afer","Mutton Hamlet"
+"Pistol Or Snapping Shrimps","Alpheus",NA,NA,NA,NA,"Alpheus","SHRIMPS, PISTOL OR SNAPPING",NA,96601,NA,NA,NA
+"Dotterel Filefish","Aluterus heudeloti","Aluterus heudeloti","dotterel filefish",8860020102,173132,NA,NA,NA,NA,NA,NA,NA
+"Unicorn Filefish","Aluterus monoceros","Aluterus monoceros","unicorn filefish",8860020103,173133,NA,NA,NA,NA,"Monacanthidae","Aluterus monoceros","Unicorn Filefish"
+"Orange Filefish","Aluterus schoepfi","Aluterus schoepfi","orange filefish",8860020101,173131,NA,NA,NA,NA,NA,NA,NA
+"Scrawled Filefish","Aluterus scriptus","Aluterus scriptus","scrawled filefish",8860020104,173134,"Aluterus scriptus","FILEFISH, SCRAWLED",NA,173134,"Monacanthidae","Aluterus scriptus","Scrawled Filefish"
+"Threeridge","Amblema plicata",NA,NA,NA,NA,"Amblema plicata","THREERIDGE",NA,80035,NA,NA,NA
+"Rock Bass","Ambloplites rupestris","Ambloplites rupestris","rock bass",8835160201,168097,NA,NA,NA,NA,"Centrarchidae","Ambloplites rupestris","Rock Bass"
+"Redspotted Hawkfish","Amblycirrhitus pinos",NA,NA,NA,NA,"Amblycirrhitus pinos","HAWKFISH, REDSPOTTED",NA,170224,"Cirrhitidae","Amblycirrhitus pinos","Redspotted Hawkfish"
+"Bullheads","Ameiurus",NA,NA,NA,NA,"Ameiurus","BULLHEADS",NA,164034,NA,NA,NA
+"White Catfish","Ameiurus catus","Ameiurus catus","white catfish",8777020101,164037,NA,NA,NA,NA,"Ictaluridae","Ameiurus catus","White Catfish"
+"Black Bullhead","Ameiurus melas","Ameiurus melas","black bullhead",8777020106,164039,NA,NA,NA,NA,"Ictaluridae","Ameiurus melas","Black Bullhead"
+"Yellow Bullhead","Ameiurus natalis","Ameiurus natalis","yellow bullhead",8777020103,164041,NA,NA,NA,NA,"Ictaluridae","Ameiurus natalis","Yellow Bullhead"
+"Brown Bullhead","Ameiurus nebulosus","Ameiurus nebulosus","brown bullhead",8777020104,164043,NA,NA,NA,NA,"Ictaluridae","Ameiurus nebulosus","Brown Bullhead"
+"Bowfin","Amia calva","Amia calva","bowfin",8734010101,161104,"Amia calva","BOWFIN",360,161104,"Amiidae","Amia calva","Bowfin"
+"American Sand Lance","Ammodytes americanus","Ammodytes americanus","american sand lance",8845010102,171673,NA,NA,NA,NA,"Ammodytidae","Ammodytes americanus","American Sand Lance"
+"Northern Sand Lance","Ammodytes dubius","Ammodytes dubius","northern sand lance",8845010103,171674,NA,NA,NA,NA,"Ammodytidae","Ammodytes dubius","Northern Sand Lance"
+"Sand Lance Genus","Ammodytes spp.","Ammodytes spp.","sand lance genus",8845010100,171673,NA,NA,NA,NA,NA,NA,NA
+"Fireworm Polychaete","Amphinomidae",NA,NA,NA,NA,"Amphinomidae","POLYCHAETE, FIREWORM",NA,65164,NA,NA,NA
+"Pygmy Moray","Anarchias similis","Anarchias similis","pygmy moray",8741050101,161162,NA,NA,NA,NA,"Muraenidae","Anarchias similis","Pygmy Moray"
+"Wolffish, Unidentified","Anarhichadidae","Anarhichadidae","wolffish, unidentified",8842020000,171335,NA,NA,NA,NA,NA,NA,NA
+"Northern Wolffish","Anarhichas denticulatus","Anarhichas denticulatus","northern wolffish",8842020102,550561,NA,NA,NA,NA,"Anarhichadidae","Anarhichas denticulatus","Northern Wolffish"
+"Atlantic Wolffish","Anarhichas lupus","Anarhichas lupus","atlantic wolffish",8842020103,171341,NA,NA,NA,NA,"Anarhichadidae","Anarhichas lupus","Atlantic Wolffish"
+"Spotted Wolffish","Anarhichas minor","Anarhichas minor","spotted wolffish",8842020104,171342,NA,NA,NA,NA,"Anarhichadidae","Anarhichas minor","Spotted Wolffish"
+"Wolffish Genus","Anarhichas spp.","Anarhichas spp.","wolffish genus",8842020100,171336,NA,NA,NA,NA,NA,NA,NA
+"Key Anchovy","Anchoa cayorum","Anchoa cayorum","key anchovy",8747020209,161846,NA,NA,NA,NA,"Engraulidae","Anchoa cayorum","Key Anchovy"
+"Striped Anchovy","Anchoa hepsetus","Anchoa hepsetus","striped anchovy",8747020201,161838,NA,NA,NA,NA,"Engraulidae","Anchoa hepsetus","Striped Anchovy"
+"Bigeye Anchovy","Anchoa lamprotaenia","Anchoa lamprotaenia","bigeye anchovy",8747020204,161841,NA,NA,NA,NA,"Engraulidae","Anchoa lamprotaenia","Bigeye Anchovy"
+"Dusky Anchovy","Anchoa lyolepis","Anchoa lyolepis","dusky anchovy",8747020205,161842,NA,NA,NA,NA,"Engraulidae","Anchoa lyolepis","Dusky Anchovy"
+"Bay Anchovy","Anchoa mitchilli","Anchoa mitchilli","bay anchovy",8747020202,161839,NA,NA,NA,NA,"Engraulidae","Anchoa mitchilli","Bay Anchovy"
+"Three-Eye Flounder","Ancylopsetta dilecta","Ancylopsetta dilecta","three-eye flounder",8857030503,172754,NA,NA,NA,NA,"Paralichthyidae","Ancylopsetta dilecta","Three-eye Flounder"
+"Ocellated Flounder","Ancylopsetta quadrocellata","Ancylopsetta quadrocellata","ocellated flounder",8857030506,616601,NA,NA,NA,NA,"Paralichthyidae","Ancylopsetta quadrocellata","Ocellated Flounder"
+"American Eel","Anguilla rostrata","Anguilla rostrata","american eel",8741010101,161127,"Anguilla rostrata","EEL, AMERICAN",1141,161127,"Anguillidae","Anguilla rostrata","American Eel"
+"Unidentified Eel","Anguilliformes","Anguilliformes","unidentified eel",8.741e+09,161124,"Anguilliformes","EELS",NA,161123,NA,NA,NA
+"Animalia","Animalia",NA,NA,NA,NA,"Animalia","ANIMALIA",NA,202423,NA,NA,NA
+"Black Margate","Anisotremus surinamensis","Anisotremus surinamensis","black margate",8835400304,169084,"Anisotremus surinamensis","MARGATE, BLACK",NA,169084,"Haemulidae","Anisotremus surinamensis","Black Margate"
+"Porkfish","Anisotremus virginicus","Anisotremus virginicus","porkfish",8835400306,169086,"Anisotremus virginicus","PORKFISH",2750,169086,"Haemulidae","Anisotremus virginicus","Porkfish"
+"Daggertooth","Anotopterus pharao","Anotopterus pharao","daggertooth",8762100101,162534,NA,NA,NA,NA,"Anotopteridae","Anotopterus pharao","Daggertooth"
+"Frogfishes","Antennariidae",NA,NA,NA,NA,"Antennariidae","FROGFISHES",NA,164518,NA,NA,NA
+"Longlure Frogfish","Antennarius multiocellatus","Antennarius multiocellatus","longlure frogfish",8787020201,164523,NA,NA,NA,NA,"Antennariidae","Antennarius multiocellatus","Longlure Frogfish"
+"Ocellated Frogfish","Antennarius ocellatus","Antennarius ocellatus","ocellated frogfish",8787020202,164524,"Antennarius ocellatus","FROGFISH, OCELLATED",NA,164524,NA,NA,NA
+"Frogfish Genus","Antennarius spp.","Antennarius spp.","frogfish genus",8787020200,164522,NA,NA,NA,NA,NA,NA,NA
+"Threadnose Bass","Anthias tenuis",NA,NA,NA,NA,"Anthias tenuis","BASS, THREADNOSE",NA,167772,NA,NA,NA
+"Corals","Anthozoa",NA,NA,NA,NA,"Anthozoa","CORALS",NA,51938,NA,NA,NA
+"Antillocoris","Antillocoris",NA,NA,NA,NA,"Antillocoris","Antillocoris",NA,173885,NA,NA,NA
+"Frogs","Anura",NA,NA,NA,NA,"Anura","FROGS",NA,173423,NA,NA,NA
+"North American Softshell Turtles","Apalone",NA,NA,NA,NA,"Apalone","TURTLES, NORTH AMERICAN SOFTSHELL",NA,208674,NA,NA,NA
+"Fourspine Stickleback","Apeltes quadracus","Apeltes quadracus","fourspine stickleback",8818010301,166397,NA,NA,NA,NA,"Gasterosteidae","Apeltes quadracus","Fourspine Stickleback"
+"Freshwater Drum","Aplodinotus grunniens","Aplodinotus grunniens","freshwater drum",8835442601,169364,"Aplodinotus grunniens","DRUM, FRESHWATER",3530,169364,"Sciaenidae","Aplodinotus grunniens","Freshwater Drum"
+"Sea Hares","Aplysiidae",NA,NA,NA,NA,"Aplysiidae","HARES, SEA",NA,78022,NA,NA,NA
+"Bridle Cardinalfish","Apogon aurolineatus","Apogon aurolineatus","bridle cardinalfish",8835180104,168201,NA,NA,NA,NA,"Apogonidae","Apogon aurolineatus","Bridle Cardinalfish"
+"Flamefish","Apogon maculatus","Apogon maculatus","flamefish",8835180107,168204,"Apogon maculatus","FLAMEFISH",NA,168204,"Apogonidae","Apogon maculatus","Flamefish"
+"Twospot Cardinalfish","Apogon pseudomaculatus",NA,NA,NA,NA,"Apogon pseudomaculatus","CARDINALFISH, TWOSPOT",NA,168207,"Apogonidae","Apogon pseudomaculatus","Twospot Cardinalfish"
+"Cardinalfish Family","Apogonidae","Apogonidae","cardinalfish family",8835180000,168196,"Apogonidae","CARDINALFISHES",NA,168196,NA,NA,NA
+"Jobfish Or Uku Snapper","Aprion virescens",NA,NA,NA,NA,"Aprion virescens","SNAPPER, JOBFISH OR UKU",3769,168926,NA,NA,NA
+"Black Snapper","Apsilus dentatus","Apsilus dentatus","black snapper",8835360201,168899,"Apsilus dentatus","SNAPPER, BLACK",3755,168899,"Lutjanidae","Apsilus dentatus","Black Snapper"
+"Academy Eel","Apterichtus ansp","Apterichtus ansp","academy eel",8741131202,161534,NA,NA,NA,NA,NA,NA,NA
+"Purple-Spined Sea Urchin","Arbacia punctulata",NA,NA,NA,NA,"Arbacia punctulata","URCHIN, PURPLE-SPINED SEA",NA,157906,NA,NA,NA
+"Sheepshead","Archosargus probatocephalus","Archosargus probatocephalus","sheepshead",8835430301,169189,"Archosargus probatocephalus","SHEEPSHEAD",3560,169189,"Sparidae","Archosargus probatocephalus","Sheepshead"
+"Sea Bream","Archosargus rhomboidalis","Archosargus rhomboidalis","sea bream",8835430302,169190,NA,NA,NA,NA,"Sparidae","Archosargus rhomboidalis","Sea Bream"
+"Toothed Cod","Arctogadus borisovi","Arctogadus borisovi","toothed cod",8791030101,164703,NA,NA,NA,NA,NA,NA,NA
+"Atlantic Calico Scallop","Argopecten gibbus",NA,NA,NA,NA,"Argopecten gibbus","SCALLOP, ATLANTIC CALICO",8005,79734,NA,NA,NA
+"Bay Scallop","Argopecten irradians",NA,NA,NA,NA,"Argopecten irradians","SCALLOP, BAY",8001,79737,NA,NA,NA
+"Sea Catfish Family","Ariidae","Ariidae","sea catfish family",8777180000,164157,"Ariidae","CATFISHES, SEA",3380,164157,NA,NA,NA
+"Silver-Rag","Ariomma bondi","Ariomma bondi","silver-rag",8851020101,172537,NA,NA,NA,NA,"Ariommatidae","Ariomma bondi","Silver-rag"
+"Spotted Driftfish","Ariomma regulus","Ariomma regulus","spotted driftfish",8851020104,172540,NA,NA,NA,NA,"Ariommatidae","Ariomma regulus","Spotted Driftfish"
+"Hardhead Catfish","Ariopsis felis",NA,NA,NA,NA,"Ariopsis felis","CATFISH, HARDHEAD",NA,680665,"Ariidae","Ariopsis felis","Hardhead Catfish"
+"Hardhead Catfish","Arius felis","Arius felis","hardhead catfish",8777180202,164165,NA,NA,NA,NA,NA,NA,NA
+"Atlantic Hookear Sculpin","Artediellus atlanticus","Artediellus atlanticus","atlantic hookear sculpin",8831020307,167208,NA,NA,NA,NA,"Psychrolutidae","Artediellus atlanticus","Atlantic Hookear Sculpin"
+"Sea Squirts Tunicates","Ascidiacea",NA,NA,NA,NA,"Ascidiacea","TUNICATES, SEA SQUIRTS",NA,158854,NA,NA,NA
+"Alligatorfish","Aspidophoroides monopterygius","Aspidophoroides monopterygius","alligatorfish",8831080304,167439,NA,NA,NA,NA,"Agonidae","Aspidophoroides monopterygius","Alligatorfish"
+"Freshwater Crayfishes","Astacoidea",NA,NA,NA,NA,"Astacoidea","CRAYFISHES, FRESHWATER",7210,97306,NA,NA,NA
+"Other Sea Stars","Asteroidea",NA,NA,NA,NA,"Asteroidea","STARS, OTHER SEA",NA,156862,NA,NA,NA
+"Fissured Sea Cucumber","Astichopus multifidus",NA,NA,NA,NA,"Astichopus multifidus","CUCUMBER, FISSURED SEA",NA,158358,NA,NA,NA
+"Basket Star","Astrophyton muricatum",NA,NA,NA,NA,"Astrophyton muricatum","STAR, BASKET",NA,157366,NA,NA,NA
+"Northern Stargazer","Astroscopus guttatus","Astroscopus guttatus","northern stargazer",8840140101,171055,NA,NA,NA,NA,"Uranoscopidae","Astroscopus guttatus","Northern Stargazer"
+"Southern Stargazer","Astroscopus y-graecum","Astroscopus y-graecum","southern stargazer",8840140102,171056,"Astroscopus y-graecum","STARGAZER, SOUTHERN",NA,171056,"Uranoscopidae","Astroscopus y-graecum","Southern Stargazer"
+"Silverside Family","Atherinidae","Atherinidae","silverside family",8805020000,165984,NA,NA,NA,NA,NA,NA,NA
+"Hardhead Silverside","Atherinomorus stipes","Atherinomorus stipes","hardhead silverside",8805020501,166006,NA,NA,NA,NA,"Atherinidae","Atherinomorus stipes","Hardhead Silverside"
+"White Weakfish","Atractoscion nobilis","Atractoscion nobilis","white weakfish",8835440101,169387,NA,NA,NA,NA,"Sciaenidae","Atractoscion nobilis","White Seabass"
+"Alligator Gar","Atractosteus spatula","Atractosteus spatula","alligator gar",8732010104,201897,"Atractosteus spatula","GAR, ALLIGATOR",NA,201897,"Lepisosteidae","Atractosteus spatula","Alligator Gar"
+"Trumpetfish","Aulostomus maculatus","Aulostomus maculatus","trumpetfish",8819010101,166411,"Aulostomus maculatus","TRUMPETFISH",NA,166411,"Aulostomidae","Aulostomus maculatus","Atlantic Trumpetfish"
+"Bullet Mackerel","Auxis rochei","Auxis rochei","bullet mackerel",8850030701,172455,NA,NA,NA,NA,"Scombridae","Auxis rochei","Bullet Mackerel"
+"Frigate Mackerel","Auxis thazard","Auxis thazard","frigate mackerel",8850030702,172456,"Auxis thazard","MACKEREL, FRIGATE",1320,172456,"Scombridae","Auxis thazard","Frigate Mackerel"
+"Gafftopsail Catfish","Bagre marinus","Bagre marinus","gafftopsail catfish",8777180101,164159,"Bagre marinus","CATFISH, GAFFTOPSAIL",NA,164159,"Ariidae","Bagre marinus","Gafftopsail Catfish"
+"Blue Croaker","Bairdiella batabana","Bairdiella batabana","blue croaker",8835440304,169262,NA,NA,NA,NA,NA,NA,NA
+"Silver Perch","Bairdiella chrysoura","Bairdiella chrysoura","silver perch",8835440301,169259,NA,NA,NA,NA,"Sciaenidae","Bairdiella chrysoura","Silver Perch"
+"Striped Croaker","Bairdiella sanctaeluciae","Bairdiella sanctaeluciae","striped croaker",8835440305,169263,NA,NA,NA,NA,NA,NA,NA
+"Triggerfishes","Balistes",NA,NA,NA,NA,"Balistes","TRIGGERFISHES",4560,173137,NA,NA,NA
+"Gray Triggerfish","Balistes capriscus","Balistes capriscus","gray triggerfish",8860020201,173138,"Balistes capriscus","TRIGGERFISH, GRAY",NA,173138,"Balistidae","Balistes capriscus","Gray Triggerfish"
+"Queen Triggerfish","Balistes vetula","Balistes vetula","queen triggerfish",8860020202,173139,"Balistes vetula","TRIGGERFISH, QUEEN",NA,173139,"Balistidae","Balistes vetula","Queen Triggerfish"
+"Leatherjacket Family","Balistidae","Balistidae","leatherjacket family",8860020000,173128,"Balistidae","TRIGGERFISHES",NA,173128,NA,NA,NA
+"Ringed Anemone","Bartholomea annulata",NA,NA,NA,NA,"Bartholomea annulata","ANEMONE, RINGED",NA,52774,NA,NA,NA
+"Whip Eel","Bascanichthys scuticaris","Bascanichthys scuticaris","whip eel",8741130201,161423,NA,NA,NA,NA,"Ophichthidae","Bascanichthys scuticaris","Whip Eel"
+"Yellowtail Bass","Bathyanthias mexicanus","Bathyanthias mexicanus","yellowtail bass",8835021902,167868,NA,NA,NA,NA,"Epinephelidae","Bathyanthias mexicanus","Yellowtail Bass"
+"Frillfin Goby","Bathygobius soporator","Bathygobius soporator","frillfin goby",8847010903,171820,NA,NA,NA,NA,"Gobiidae","Bathygobius soporator","Frillfin Goby"
+"Toadfish Family","Batrachoididae","Batrachoididae","toadfish family",8783010000,164412,"Batrachoididae","TOADFISHES",NA,164412,NA,NA,NA
+"Shortfin Searobin","Bellator brachychir","Bellator brachychir","shortfin searobin",8826020201,166998,NA,NA,NA,NA,"Triglidae","Bellator brachychir","Shortfin Searobin"
+"Streamer Searobin","Bellator egretta","Bellator egretta","streamer searobin",8826020202,166999,NA,NA,NA,NA,"Triglidae","Bellator egretta","Streamer Searobin"
+"Horned Searobin","Bellator militaris","Bellator militaris","horned searobin",8826020203,167000,NA,NA,NA,NA,"Triglidae","Bellator militaris","Horned Searobin"
+"Needlefish Family","Belonidae","Belonidae","needlefish family",8803020000,165546,"Belonidae","NEEDLEFISHES",NA,165546,NA,NA,NA
+"Cutlassfish (Common?)","Benthoesmus elongatus","Benthoesmus elongatus","cutlassfish (common?)",8850020103,172382,NA,NA,NA,NA,NA,NA,NA
+"Red Bream","Beryx decadactylus",NA,NA,NA,NA,"Beryx decadactylus","BREAM, RED",NA,166155,"Berycidae","Beryx decadactylus","Red Bream"
+"Clams","Bivalvia",NA,NA,NA,NA,"Bivalvia","CLAMS",NA,79118,NA,NA,NA
+"Combtooth Blenny Family","Blenniidae","Blenniidae","combtooth blenny family",8842010000,171124,"Blenniidae","BLENNY, OTHER",NA,171124,NA,NA,NA
+"Spotfin Hogfish","Bodianus pulchellus","Bodianus pulchellus","spotfin hogfish",8839010301,170483,"Bodianus pulchellus","HOGFISH, SPOTFIN",NA,170483,"Labridae","Bodianus pulchellus","Spotfin Hogfish"
+"Spanish Hogfish","Bodianus rufus","Bodianus rufus","spanish hogfish",8839010302,170484,"Bodianus rufus","HOGFISH, SPANISH",NA,170484,"Labridae","Bodianus rufus","Spanish Hogfish"
+"Lefteye Flounder Family","Bothidae","Bothidae","lefteye flounder family",8857030000,172714,"Bothidae","FLOUNDERS, LEFTEYED",NA,172714,NA,NA,NA
+"Peacock Flounder","Bothus lunatus","Bothus lunatus","peacock flounder",8857030601,172759,NA,NA,NA,NA,"Bothidae","Bothus lunatus","Peacock Flounder"
+"Brachyura Crabs","Brachyura",NA,NA,NA,NA,"Brachyura","CRABS, BRACHYURA",NA,98276,NA,NA,NA
+"Atlantic Pomfret","Brama brama","Brama brama","atlantic pomfret",8835710102,170290,NA,NA,NA,NA,"Bramidae","Brama brama","Atlantic Pomfret"
+"Caribbean Pomfret","Brama caribbea","Brama caribbea","caribbean pomfret",8835710104,170292,NA,NA,NA,NA,"Bramidae","Brama caribbea","Caribbean Pomfret"
+"Pomfret Family","Bramidae","Bramidae","pomfret family",8835710000,170287,"Bramidae","POMFRETS",2710,170287,NA,NA,NA
+"Antenna Codlet","Bregmaceros atlanticus","Bregmaceros atlanticus","antenna codlet",8791020101,164696,NA,NA,NA,NA,"Bregmacerotidae","Bregmaceros atlanticus","Antenna Codlet"
+"Menhadens","Brevoortia",NA,NA,NA,NA,"Brevoortia","MENHADENS",2210,161731,NA,NA,NA
+"Finescale Menhaden","Brevoortia gunteri","Brevoortia gunteri","finescale menhaden",8747010402,161733,NA,NA,NA,NA,"Alosidae","Brevoortia gunteri","Finescale Menhaden"
+"Gulf Menhaden","Brevoortia patronus","Brevoortia patronus","gulf menhaden",8747010403,161734,NA,NA,NA,NA,"Alosidae","Brevoortia patronus","Gulf Menhaden"
+"Yellowfin Menhaden","Brevoortia smithi","Brevoortia smithi","yellowfin menhaden",8747010404,161735,NA,NA,NA,NA,"Alosidae","Brevoortia smithi","Yellowfin Menhaden"
+"Menhaden Genus","Brevoortia spp.","Brevoortia spp.","menhaden genus",8747010400,161731,NA,NA,NA,NA,NA,NA,NA
+"Atlantic Menhaden","Brevoortia tyrannus","Brevoortia tyrannus","atlantic menhaden",8747010401,161732,"Brevoortia tyrannus","MENHADEN, ATLANTIC",NA,161732,"Alosidae","Brevoortia tyrannus","Atlantic Menhaden"
+"Cusk","Brosme brosme","Brosme brosme","cusk",8791031101,164740,"Brosme brosme","CUSK",960,164740,"Gadidae","Brosme brosme","Cusk"
+"Bearded Brotula","Brotula barbata","Brotula barbata","bearded brotula",8792010401,164818,"Brotula barbata","BROTULA, BEARDED",1144,164818,"Ophidiidae","Brotula barbata","Atlantic Bearded Brotula"
+"Bryopsidales","Bryopsidales",NA,NA,NA,NA,"Bryopsidales","BRYOPSIDALES",NA,9309,NA,NA,NA
+"Ectoprocta Bryozoa","Bryozoa",NA,NA,NA,NA,"Bryozoa","BRYOZOA, ECTOPROCTA",NA,155469,NA,NA,NA
+"Frogsnail Snail","Bursidae",NA,NA,NA,NA,"Bursidae","SNAIL, FROGSNAIL",NA,73106,NA,NA,NA
+"Knobbed Whelk","Busycon carica",NA,NA,NA,NA,"Busycon carica","WHELK, KNOBBED",NA,74071,NA,NA,NA
+"Lightning Whelk","Busycon sinistrum",NA,NA,NA,NA,"Busycon sinistrum","WHELK, LIGHTNING",NA,74075,NA,NA,NA
+"Grass Porgy","Calamus arctifrons","Calamus arctifrons","grass porgy",8835430501,169196,"Calamus arctifrons","PORGY, GRASS",NA,169196,"Sparidae","Calamus arctifrons","Grass Porgy"
+"Jolthead Porgy","Calamus bajonado","Calamus bajonado","jolthead porgy",8835430502,169197,"Calamus bajonado","PORGY, JOLTHEAD",3312,169197,"Sparidae","Calamus bajonado","Jolthead Porgy"
+"Saucereye Porgy","Calamus calamus","Calamus calamus","saucereye porgy",8835430503,169198,NA,NA,NA,NA,"Sparidae","Calamus calamus","Saucereye Porgy"
+"Whitebone Porgy","Calamus leucosteus","Calamus leucosteus","whitebone porgy",8835430505,169200,"Calamus leucosteus","PORGY, WHITEBONE",3306,169200,"Sparidae","Calamus leucosteus","Whitebone Porgy"
+"Knobbed Porgy","Calamus nodosus","Calamus nodosus","knobbed porgy",8835430506,169201,"Calamus nodosus","PORGY, KNOBBED",NA,169201,"Sparidae","Calamus nodosus","Knobbed Porgy"
+"Sheepshead Porgy","Calamus penna","Calamus penna","sheepshead porgy",8835430507,169205,NA,NA,NA,NA,"Sparidae","Calamus penna","Sheepshead Porgy"
+"Pluma Porgy","Calamus pennatula","Calamus pennatula","pluma porgy",8835430515,169202,NA,NA,NA,NA,"Sparidae","Calamus pennatula","Pluma Porgy"
+"Littlehead Porgy","Calamus proridens","Calamus proridens","littlehead porgy",8835430508,169203,"Calamus proridens","PORGY, LITTLEHEAD",NA,169203,"Sparidae","Calamus proridens","Littlehead Porgy"
+"Porgy Genus","Calamus spp.","Calamus spp.","porgy genus",8835430500,169195,NA,NA,NA,NA,NA,NA,NA
+"Box Crabs","Calappidae",NA,NA,NA,NA,"Calappidae","CRABS, BOX",NA,98340,NA,NA,NA
+"Orangeclaw Hermit","Calcinus tibicen",NA,NA,NA,NA,"Calcinus tibicen","HERMIT, ORANGECLAW",NA,98205,NA,NA,NA
+"Shorttail Snake Eel","Callechelys guiniensis","Callechelys guiniensis","shorttail snake eel",8741130302,161428,NA,NA,NA,NA,NA,NA,NA
+"Blotched Snake Eel","Callechelys muraena","Callechelys muraena","blotched snake eel",8741130301,161427,NA,NA,NA,NA,"Ophichthidae","Callechelys muraena","Blotched Snake Eel"
+"Blue Crab","Callinectes sapidus",NA,NA,NA,NA,"Callinectes sapidus","CRAB, BLUE",7000,98696,NA,NA,NA
+"Dragonets","Callionymidae",NA,NA,NA,NA,"Callionymidae","DRAGONETS",NA,171691,NA,NA,NA
+"Jonah Crab","Cancer borealis",NA,NA,NA,NA,"Cancer borealis","CRAB, JONAH",NA,98678,NA,NA,NA
+"Whitespotted Filefish","Cantherhines macrocerus","Cantherhines macrocerus","whitespotted filefish",8860020401,173157,"Cantherhines macrocerus","FILEFISH, WHITESPOTTED",NA,173157,"Monacanthidae","Cantherhines macrocerus","Whitespotted Filefish"
+"Orangespotted Filefish","Cantherhines pullus","Cantherhines pullus","orangespotted filefish",8860020402,173158,"Cantherhines pullus","FILEFISH, ORANGESPOTTED",NA,173158,"Monacanthidae","Cantherhines pullus","Orangespotted Filefish"
+"Rough Triggerfish","Canthidermis maculata","Canthidermis maculata","rough triggerfish",8860020501,173169,NA,NA,NA,NA,"Balistidae","Canthidermis maculata","Rough Triggerfish"
+"Ocean Triggerfish","Canthidermis sufflamen","Canthidermis sufflamen","ocean triggerfish",8860020502,173170,"Canthidermis sufflamen","TRIGGERFISH, OCEAN",4562,173170,"Balistidae","Canthidermis sufflamen","Ocean Triggerfish"
+"Sharpnose Puffer","Canthigaster rostrata","Canthigaster rostrata","sharpnose puffer",8861010401,173320,"Canthigaster rostrata","PUFFER, SHARPNOSE",NA,173320,"Tetraodontidae","Canthigaster rostrata","Sharpnose Puffer"
+"Jack Family","Carangidae","Carangidae","jack family",8835280000,168584,"Carangidae","JACKS",NA,168584,NA,NA,NA
+"Yellow Jack","Carangoides bartholomaei",NA,NA,NA,NA,"Carangoides bartholomaei","JACK, YELLOW",NA,168607,NA,NA,NA
+"Bar Jack","Carangoides ruber",NA,NA,NA,NA,"Carangoides ruber","JACK, BAR",NA,168615,NA,NA,NA
+"Yellow Jack","Caranx bartholomaei","Caranx bartholomaei","yellow jack",8835280301,168606,NA,NA,NA,NA,"Carangidae","Caranx bartholomaei","Yellow Jack"
+"Blue Runner","Caranx crysos","Caranx crysos","blue runner",8835280306,168612,"Caranx crysos","RUNNER, BLUE",270,168612,"Carangidae","Caranx crysos","Blue Runner"
+"Crevalle Jack","Caranx hippos","Caranx hippos","crevalle jack",8835280303,168609,"Caranx hippos","JACK, CREVALLE",870,168609,"Carangidae","Caranx hippos","Crevalle Jack"
+"Horse-Eye Jack","Caranx latus","Caranx latus","horse-eye jack",8835280304,168610,"Caranx latus","JACK, HORSE-EYE",1800,168610,"Carangidae","Caranx latus","Horse-eye Jack"
+"Black Jack","Caranx lugubris","Caranx lugubris","black jack",8835280307,168613,"Caranx lugubris","JACK, BLACK",1805,168613,"Carangidae","Caranx lugubris","Black Jack"
+"Bar Jack","Caranx ruber","Caranx ruber","bar jack",8835280308,168615,NA,NA,NA,NA,"Carangidae","Caranx ruber","Bar Jack"
+"Jack Genus","Caranx spp.","Caranx spp.","jack genus",8835280300,168605,NA,NA,NA,NA,NA,NA,NA
+"Pearlfish","Carapus bermudensis","Carapus bermudensis","pearlfish",8792020101,165096,NA,NA,NA,NA,"Carapidae","Carapus bermudensis","Pearlfish"
+"Requiem Shark Family","Carcharhinidae","Carcharhinidae","requiem shark family",8708020000,160178,NA,NA,NA,NA,NA,NA,NA
+"Blacknose Shark","Carcharhinus acronotus","Carcharhinus acronotus","blacknose shark",8708020504,160304,"Carcharhinus acronotus","SHARK, BLACKNOSE",NA,160304,"Carcharhinidae","Carcharhinus acronotus","Blacknose Shark"
+"Bignose Shark","Carcharhinus altimus","Carcharhinus altimus","bignose shark",8708020505,160307,"Carcharhinus altimus","SHARK, BIGNOSE",NA,160307,"Carcharhinidae","Carcharhinus altimus","Bignose Shark"
+"Spinner Shark","Carcharhinus brevipinna","Carcharhinus brevipinna","spinner shark",8708020509,160401,"Carcharhinus brevipinna","SHARK, SPINNER",3496,160401,"Carcharhinidae","Carcharhinus brevipinna","Spinner Shark"
+"Silky Shark","Carcharhinus falciformis","Carcharhinus falciformis","silky shark",8708020506,160310,"Carcharhinus falciformis","SHARK, SILKY",NA,160310,"Carcharhinidae","Carcharhinus falciformis","Silky Shark"
+"Finetooth Shark","Carcharhinus isodon","Carcharhinus isodon","finetooth shark",8708021001,160409,"Carcharhinus isodon","SHARK, FINETOOTH",NA,160409,"Carcharhinidae","Carcharhinus isodon","Finetooth Shark"
+"Bull Shark","Carcharhinus leucas","Carcharhinus leucas","bull shark",8708020502,160275,"Carcharhinus leucas","SHARK, BULL",3497,160275,"Carcharhinidae","Carcharhinus leucas","Bull Shark"
+"Blacktip Shark","Carcharhinus limbatus","Carcharhinus limbatus","blacktip shark",8708020507,160318,"Carcharhinus limbatus","SHARK, BLACKTIP",3495,160318,"Carcharhinidae","Carcharhinus limbatus","Blacktip Shark"
+"Ocean Whitetip Shark","Carcharhinus longimanus","Carcharhinus longimanus","ocean whitetip shark",8708020508,160330,NA,NA,NA,NA,"Carcharhinidae","Carcharhinus longimanus","Oceanic Whitetip Shark"
+"Dusky Shark","Carcharhinus obscurus","Carcharhinus obscurus","dusky shark",8708020501,160268,"Carcharhinus obscurus","SHARK, DUSKY",NA,160268,"Carcharhinidae","Carcharhinus obscurus","Dusky Shark"
+"Reef Shark","Carcharhinus perezi","Carcharhinus perezi","reef shark",8708020514,160336,NA,NA,NA,NA,NA,NA,NA
+"Sandbar Shark","Carcharhinus plumbeus","Carcharhinus plumbeus","sandbar shark",8708020503,160289,"Carcharhinus plumbeus","SHARK, SANDBAR",3513,160289,"Carcharhinidae","Carcharhinus plumbeus","Sandbar Shark"
+"Smalltail Shark","Carcharhinus porosus","Carcharhinus porosus","smalltail shark",8708020512,160340,NA,NA,NA,NA,"Carcharhinidae","Carcharhinus porosus","Smalltail Shark"
+"Night Shark","Carcharhinus signatus","Carcharhinus signatus","night shark",8708020701,160413,"Carcharhinus signatus","SHARK, NIGHT",NA,160413,"Carcharhinidae","Carcharhinus signatus","Night Shark"
+"Requiem Shark Genus","Carcharhinus spp.","Carcharhinus spp.","requiem shark genus",8708020500,160267,NA,NA,NA,NA,NA,NA,NA
+"Sand Tiger Shark","Carcharias taurus",NA,NA,NA,NA,"Carcharias taurus","SHARK, SAND TIGER",3482,159888,"Carchariidae","Carcharias taurus","Sand Tiger"
+"White Shark","Carcharodon carcharias","Carcharodon carcharias","white shark",8707040101,159903,"Carcharodon carcharias","SHARK, WHITE",3512,159903,"Lamnidae","Carcharodon carcharias","White Shark"
+"Blue Land Crab","Cardisoma guanhumi",NA,NA,NA,NA,"Cardisoma guanhumi","CRAB, BLUE LAND",NA,99128,NA,NA,NA
+"Loggerhead Turtle","Caretta caretta",NA,NA,NA,NA,"Caretta caretta","TURTLE, LOGGERHEAD",8114,173830,NA,NA,NA
+"Jamaican Cassiopea","Cassiopea xanthochana",NA,NA,NA,NA,"Cassiopea xanthochana","CASSIOPEA, JAMAICAN",NA,51774,NA,NA,NA
+"Helmet Snail","Cassis",NA,NA,NA,NA,"Cassis","SNAIL, HELMET",NA,73001,NA,NA,NA
+"Suckers","Catostomidae",NA,NA,NA,NA,"Catostomidae","SUCKERS",4230,163892,NA,NA,NA
+"White Sucker","Catostomus commersoni","Catostomus commersoni","white sucker",8776040102,553273,NA,NA,NA,NA,NA,NA,NA
+"Caulerpa Plant","Caulerpaceae",NA,NA,NA,NA,"Caulerpaceae","PLANT, CAULERPA",NA,6962,NA,NA,NA
+"Goldface Tilefish","Caulolatilus chrysops","Caulolatilus chrysops","goldface tilefish",8835220105,168544,"Caulolatilus chrysops","TILEFISH, GOLDFACE",4472,168544,"Malacanthidae","Caulolatilus chrysops","Goldface Tilefish"
+"Blackline Tilefish","Caulolatilus cyanops","Caulolatilus cyanops","blackline tilefish",8835220102,168541,"Caulolatilus cyanops","TILEFISH, BLACKLINE",4476,168541,"Malacanthidae","Caulolatilus cyanops","Blackline Tilefish"
+"Anchor Tilefish","Caulolatilus intermedius","Caulolatilus intermedius","anchor tilefish",8835220103,168542,"Caulolatilus intermedius","TILEFISH, ANCHOR",NA,168542,"Malacanthidae","Caulolatilus intermedius","Anchor Tilefish"
+"Blueline Tilefish","Caulolatilus microps","Caulolatilus microps","blueline tilefish",8835220104,168543,"Caulolatilus microps","TILEFISH, BLUELINE",NA,168543,"Malacanthidae","Caulolatilus microps","Blueline Tilefish"
+"Sunfish Family","Centrarchidae","Centrarchidae","sunfish family",8835160000,168093,"Centrarchidae","SUNFISHES",4260,168093,NA,NA,NA
+"Rudderfishes","Centrolophidae","Centrolophidae","rudderfishes",8851010000,169504,NA,NA,NA,NA,NA,NA,NA
+"Snook, Unidentified","Centropomidae","Centropomidae","snook, unidentified",8835010000,167642,NA,NA,NA,NA,NA,NA,NA
+"Swordspine Snook","Centropomus ensiferus","Centropomus ensiferus","swordspine snook",8835010102,167645,NA,NA,NA,NA,"Centropomidae","Centropomus ensiferus","Swordspine Snook"
+"Fat Snook","Centropomus parallelus","Centropomus parallelus","fat snook",8835010103,167646,NA,NA,NA,NA,"Centropomidae","Centropomus parallelus","Smallscale Fat Snook"
+"Tarpon Snook","Centropomus pectinatus","Centropomus pectinatus","tarpon snook",8835010104,167647,NA,NA,NA,NA,"Centropomidae","Centropomus pectinatus","Tarpon Snook"
+"Snook Genus","Centropomus spp.","Centropomus spp.","snook genus",8835010100,167643,NA,NA,NA,NA,NA,NA,NA
+"Common Snook","Centropomus undecimalis","Centropomus undecimalis","common snook",8835010105,167648,"Centropomus undecimalis","SNOOK, COMMON",3790,167648,"Centropomidae","Centropomus undecimalis","Common Snook"
+"Mixed Sea Basses","Centropristis",NA,NA,NA,NA,"Centropristis","BASSES, MIXED SEA",NA,167686,NA,NA,NA
+"Bank Sea Bass","Centropristis ocyurus","Centropristis ocyurus","bank sea bass",8835020304,167690,"Centropristis ocyurus","BASS, BANK SEA",NA,167690,"Serranidae","Centropristis ocyurus","Bank Sea Bass"
+"Rock Sea Bass","Centropristis philadelphica","Centropristis philadelphica","rock sea bass",8835020305,167691,"Centropristis philadelphica","BASS, ROCK SEA",NA,167691,"Serranidae","Centropristis philadelphica","Rock Sea Bass"
+"Sea Bass Genus","Centropristis spp.","Centropristis spp.","sea bass genus",8835020300,167686,NA,NA,NA,NA,NA,NA,NA
+"Black Sea Bass","Centropristis striata","Centropristis striata","black sea bass",8835020301,167687,"Centropristis striata","BASS, BLACK SEA",3360,167687,"Serranidae","Centropristis striata","Black Sea Bass"
+"Cherubfish","Centropyge argi","Centropyge argi","cherubfish",8835550201,169611,"Centropyge argi","CHERUBFISH",NA,169611,"Pomacanthidae","Centropyge argi","Cherubfish"
+"Black Dogfish","Centroscyllium fabricii","Centroscyllium fabricii","black dogfish",8710010901,160703,NA,NA,NA,NA,"Etmopteridae","Centroscyllium fabricii","Combtooth Dogfish"
+"Graysby","Cephalopholis cruentata",NA,NA,NA,NA,"Cephalopholis cruentata","GRAYSBY",1428,181220,"Epinephelidae","Cephalopholis cruentata","Graysby"
+"Coney Grouper","Cephalopholis fulva",NA,NA,NA,NA,"Cephalopholis fulva","GROUPER, CONEY",NA,167740,"Epinephelidae","Cephalopholis fulva","Coney"
+"Cerithidea","Cerithidea",NA,NA,NA,NA,"Cerithidea","CERITHIDEA",NA,71935,NA,NA,NA
+"Basking Shark","Cetorhinus maximus","Cetorhinus maximus","basking shark",8707040201,159907,NA,NA,NA,NA,"Cetorhinidae","Cetorhinus maximus","Basking Shark"
+"Golden Deepsea Crab","Chaceon fenneri",NA,NA,NA,NA,"Chaceon fenneri","CRAB, GOLDEN DEEPSEA",NA,620991,NA,NA,NA
+"Red Deepsea Crab","Chaceon quinquedens",NA,NA,NA,NA,"Chaceon quinquedens","CRAB, RED DEEPSEA",NA,620992,NA,NA,NA
+"Warmouth","Chaenobryttus gulosus","Chaenobryttus gulosus","warmouth",8835160503,168138,NA,NA,NA,NA,NA,NA,NA
+"Atlantic Spadefish","Chaetodipterus faber","Chaetodipterus faber","atlantic spadefish",8835520101,169539,"Chaetodipterus faber","SPADEFISH, ATLANTIC",NA,169539,"Ephippidae","Chaetodipterus faber","Atlantic Spadefish"
+"Bank Butterflyfish","Chaetodon aya","Chaetodon aya","bank butterflyfish",8835550102,169557,NA,NA,NA,NA,NA,NA,NA
+"Foureye Butterflyfish","Chaetodon capistratus","Chaetodon capistratus","foureye butterflyfish",8835550103,169558,"Chaetodon capistratus","BUTTERFLYFISH, FOUREYE",NA,169558,"Chaetodontidae","Chaetodon capistratus","Foureye Butterflyfish"
+"Spotfin Butterflyfish","Chaetodon ocellatus","Chaetodon ocellatus","spotfin butterflyfish",8835550101,169556,"Chaetodon ocellatus","BUTTERFLYFISH, SPOTFIN",NA,169556,"Chaetodontidae","Chaetodon ocellatus","Spotfin Butterflyfish"
+"Reef Butterflyfish","Chaetodon sedentarius","Chaetodon sedentarius","reef butterflyfish",8835550107,169562,"Chaetodon sedentarius","BUTTERFLYFISH, REEF",NA,169562,"Chaetodontidae","Chaetodon sedentarius","Reef Butterflyfish"
+"Butterflyfish Genus","Chaetodon spp.","Chaetodon spp.","butterflyfish genus",8835550100,169555,NA,NA,NA,NA,NA,NA,NA
+"Banded Butterflyfish","Chaetodon striatus","Chaetodon striatus","banded butterflyfish",8835550108,169563,"Chaetodon striatus","BUTTERFLYFISH, BANDED",NA,169563,"Chaetodontidae","Chaetodon striatus","Banded Butterflyfish"
+"Angelfishes","Chaetodontidae",NA,NA,NA,NA,"Chaetodontidae","ANGELFISHES",NA,169554,NA,NA,NA
+"Jewel Box Clam","Chamidae",NA,NA,NA,NA,"Chamidae","CLAM, JEWEL BOX",NA,81649,NA,NA,NA
+"Northern Snakehead","Channa argus","Channa argus","northern snakehead",8821010109,166680,NA,NA,NA,NA,"Channidae","Channa argus","Northern Snakehead"
+"Pelican Flounder","Chascanopsetta lugubris","Chascanopsetta lugubris","pelican flounder",8857030701,172773,NA,NA,NA,NA,"Bothidae","Chascanopsetta lugubris","Pelican Flounder"
+"Striped Blenny","Chasmodes bosquianus","Chasmodes bosquianus","striped blenny",8842010301,171164,NA,NA,NA,NA,"Blenniidae","Chasmodes bosquianus","Striped Blenny"
+"Florida Blenny","Chasmodes saburrae","Chasmodes saburrae","florida blenny",8842010302,171165,"Chasmodes saburrae","BLENNY, FLORIDA",NA,171165,"Blenniidae","Chasmodes saburrae","Florida Blenny"
+"Green Turtle","Chelonia mydas",NA,NA,NA,NA,"Chelonia mydas","TURTLE, GREEN",8112,173833,NA,NA,NA
+"Snapping Turtles","Chelydra serpentina",NA,NA,NA,NA,"Chelydra serpentina","TURTLES, SNAPPING",8116,173752,NA,NA,NA
+"Spiny Boxfishes Burrfishes","Chilomycterus",NA,NA,NA,NA,"Chilomycterus","BURRFISHES, SPINY BOXFISHES",NA,173383,NA,NA,NA
+"Bridled Burrfish","Chilomycterus antennatus","Chilomycterus antennatus","bridled burrfish",8861030102,173385,NA,NA,NA,NA,"Diodontidae","Chilomycterus antennatus","Bridled Burrfish"
+"Web Burrfish","Chilomycterus antillarum","Chilomycterus antillarum","web burrfish",8861030103,173386,NA,NA,NA,NA,"Diodontidae","Chilomycterus antillarum","Web Burrfish"
+"Spotted Burrfish","Chilomycterus atinga","Chilomycterus atinga","spotted burrfish",8861030104,173387,NA,NA,NA,NA,NA,NA,NA
+"Striped Burrfish","Chilomycterus schoepfi","Chilomycterus schoepfi","striped burrfish",8861030101,173384,"Chilomycterus schoepfi","BURRFISH, STRIPED",NA,615846,NA,NA,NA
+"Burrfish Genus","Chilomycterus spp.","Chilomycterus spp.","burrfish genus",8861030100,173383,NA,NA,NA,NA,NA,NA,NA
+"Seagrass Eel","Chilorhinus suensoni","Chilorhinus suensoni","seagrass eel",8741040101,161149,NA,NA,NA,NA,NA,NA,NA
+"Chloeia Viridis","Chloeia viridis","Chloeia viridis","chloeia viridis",5001100102,65167,NA,NA,NA,NA,NA,NA,NA
+"False Moray Family","Chlopsidae","Chlopsidae","false moray family",8741040000,161147,NA,NA,NA,NA,NA,NA,NA
+"Green Algae","Chlorophyta",NA,NA,NA,NA,"Chlorophyta","ALGAE, GREEN",NA,5414,NA,NA,NA
+"Atlantic Bumper","Chloroscombrus chrysurus","Chloroscombrus chrysurus","atlantic bumper",8835280401,168670,"Chloroscombrus chrysurus","BUMPER, ATLANTIC",NA,168670,"Carangidae","Chloroscombrus chrysurus","Atlantic Bumper"
+"Cartilaginous Fishes","Chondrichthyes","Chondrichthyes","cartilaginous fishes",8.701e+09,159785,"Chondrichthyes","SHARKS",3508,159785,NA,NA,NA
+"Blue Chromis","Chromis cyanea","Chromis cyanea","blue chromis",8835620301,170080,"Chromis cyanea","CHROMIS, BLUE",NA,170080,NA,NA,NA
+"Yellowtail Reeffish","Chromis enchrysura",NA,NA,NA,NA,"Chromis enchrysura","REEFFISH,YELLOWTAIL",NA,613242,NA,NA,NA
+"Yellowtail Reeffish","Chromis enchrysurus","Chromis enchrysurus","yellowtail reeffish",8835620302,170081,NA,NA,NA,NA,"Pomacentridae","Chromis enchrysurus","Yellowtail Reeffish"
+"Sunshinefish","Chromis insolata","Chromis insolata","sunshinefish",8835620303,170082,"Chromis insolata","SUNSHINEFISH",NA,170082,"Pomacentridae","Chromis insolata","Sunshinefish"
+"Brown Chromis","Chromis multilineata","Chromis multilineata","brown chromis",8835620305,170084,"Chromis multilineata","CHROMIS, BROWN",NA,170084,NA,NA,NA
+"Purple Reeffish","Chromis scotti","Chromis scotti","purple reeffish",8835620307,170086,"Chromis scotti","REEFFISH, PURPLE",NA,170086,"Pomacentridae","Chromis scotti","Purple Reeffish"
+"Painted Turtles","Chrysemys",NA,NA,NA,NA,"Chrysemys","TURTLES, PAINTED",8111,173782,NA,NA,NA
+"Mayan Cichlid","Cichlasoma urophthalmus","Cichlasoma urophthalmus","mayan cichlid",8835610221,169802,NA,NA,NA,NA,NA,NA,NA
+"Cichlid Family","Cichlidae","Cichlidae","cichlid family",8835610000,169770,NA,NA,NA,NA,NA,NA,NA
+"Gulf Stream Flounder","Citharichthys arctifrons","Citharichthys arctifrons","gulf stream flounder",8857030104,172719,NA,NA,NA,NA,"Cyclopsettidae","Citharichthys arctifrons","Gulf Stream Flounder"
+"Spotted Whiff","Citharichthys macrops","Citharichthys macrops","spotted whiff",8857030109,172724,NA,NA,NA,NA,"Cyclopsettidae","Citharichthys macrops","Spotted Whiff"
+"Bay Whiff","Citharichthys spilopterus","Citharichthys spilopterus","bay whiff",8857030110,172725,NA,NA,NA,NA,"Cyclopsettidae","Citharichthys spilopterus","Bay Whiff"
+"Whiff Genus","Citharichthys spp.","Citharichthys spp.","whiff genus",8857030100,172715,NA,NA,NA,NA,NA,NA,NA
+"Creole Wrasse","Clepticus parrae","Clepticus parrae","creole wrasse",8839010401,170496,"Clepticus parrae","WRASSE, CREOLE",NA,170496,NA,NA,NA
+"Tricolor Hermit","Clibanarius tricolor",NA,NA,NA,NA,"Clibanarius tricolor","HERMIT, TRICOLOR",NA,98191,NA,NA,NA
+"Thinstripe Hermit","Clibanarius vittatus",NA,NA,NA,NA,"Clibanarius vittatus","HERMIT, THINSTRIPE",NA,98188,NA,NA,NA
+"Clinid Family","Clinidae","Clinidae","clinid family",8842090000,171396,NA,NA,NA,NA,NA,NA,NA
+"Atlantic Herring","Clupea harengus","Clupea harengus","atlantic herring",8747010201,161722,NA,NA,NA,NA,"Clupeidae","Clupea harengus","Atlantic Herring"
+"Herring Family","Clupeidae","Clupeidae","herring family",8747010000,161700,"Clupeidae","HERRINGS",NA,161700,NA,NA,NA
+"Sea Biscuits","Clypeaster",NA,NA,NA,NA,"Clypeaster","BISCUITS, SEA",NA,157987,NA,NA,NA
+"Inflated Sea Biscuit","Clypeaster prostratus",NA,NA,NA,NA,"Clypeaster prostratus","BISCUIT, INFLATED SEA",NA,157988,NA,NA,NA
+"Sand Dollar","Clypeaster subdepressus",NA,NA,NA,NA,"Clypeaster subdepressus","DOLLAR, SAND",NA,157989,NA,NA,NA
+"Land Hermit Crabs","Coenobitidae",NA,NA,NA,NA,"Coenobitidae","CRABS, LAND HERMIT",NA,97916,NA,NA,NA
+"Giant Caribbean Anemone","Condylactis gigantea",NA,NA,NA,NA,"Condylactis gigantea","ANEMONE, GIANT CARIBBEAN",NA,52627,NA,NA,NA
+"Conger Eel","Conger oceanicus","Conger oceanicus","conger eel",8741120101,161326,"Conger oceanicus","EEL, CONGER",1142,161326,"Congridae","Conger oceanicus","Conger Eel"
+"Conger Eel Family","Congridae","Congridae","conger eel family",8741120000,161324,"Congridae","EELS, CONGER",NA,161324,NA,NA,NA
+"Barred Grunt","Conodon nobilis","Conodon nobilis","barred grunt",8835400401,169090,"Conodon nobilis","GRUNT, BARRED",NA,169090,"Haemulidae","Conodon nobilis","Barred Grunt"
+"Cone Snail","Conus",NA,NA,NA,NA,"Conus","SNAIL, CONE",NA,75281,NA,NA,NA
+"Bulleye","Cookeolus japonicus","Cookeolus japonicus","bulleye",8835170301,168195,"Cookeolus japonicus","BULLEYE",NA,168195,"Priacanthidae","Cookeolus japonicus","Bulleye"
+"Corallimorpharia","Corallimorpharia",NA,NA,NA,NA,"Corallimorpharia","CORALLIMORPHARIA",NA,52460,NA,NA,NA
+"Corallinaceae","Corallinaceae",NA,NA,NA,NA,"Corallinaceae","CORALLINACEAE",NA,12303,NA,NA,NA
+"Whitefishes","Coregonus",NA,NA,NA,NA,"Coregonus","WHITEFISHES",720,161932,NA,NA,NA
+"Dolphinfish","Coryphaena",NA,NA,NA,NA,"Coryphaena","DOLPHINFISH",1050,168790,NA,NA,NA
+"Pompano Dolphin","Coryphaena equisetis","Coryphaena equisetis","pompano dolphin",8835290102,168792,NA,NA,NA,NA,NA,NA,NA
+"Dolphin","Coryphaena hippurus","Coryphaena hippurus","dolphin",8835290101,168791,"Coryphaena hippurus","DOLPHIN",NA,168791,"Coryphaenidae","Coryphaena hippurus","Dolphinfish"
+"Dolphin Genus","Coryphaena spp.","Coryphaena spp.","dolphin genus",8835290100,168790,NA,NA,NA,NA,NA,NA,NA
+"Dolphin Family","Coryphaenidae","Coryphaenidae","dolphin family",8835290000,168789,NA,NA,NA,NA,NA,NA,NA
+"Sculpin Family","Cottidae","Cottidae","sculpin family",8831020000,167196,"Cottidae","SCULPINS",3260,167196,NA,NA,NA
+"Eastern Oyster","Crassostrea virginica",NA,NA,NA,NA,"Crassostrea virginica","OYSTER, EASTERN",7891,79872,NA,NA,NA
+"Feather Stars","Crinoidea",NA,NA,NA,NA,"Crinoidea","STARS, FEATHER",NA,158541,NA,NA,NA
+"Crustaceans","Crustacea",NA,NA,NA,NA,"Crustacea","CRUSTACEANS",NA,83677,NA,NA,NA
+"Wrymouth","Cryptacanthodes maculatus","Cryptacanthodes maculatus","wrymouth",8842122001,171609,NA,NA,NA,NA,"Cryptacanthodidae","Cryptacanthodes maculatus","Wrymouth"
+"Bluelip Parrotfish","Cryptotomus roseus","Cryptotomus roseus","bluelip parrotfish",8839030201,170857,NA,NA,NA,NA,"Labridae","Cryptotomus roseus","Bluelip Parrotfish"
+"Grass Carp","Ctenopharyngodon idella","Ctenopharyngodon idella","grass carp",8776012301,163537,"Ctenopharyngodon idella","CARP, GRASS",4800,163537,"Xenocyprididae","Ctenopharyngodon idella","Grass Carp"
+"Bigeye Cigarfish","Cubiceps pauciradiatus","Cubiceps pauciradiatus","bigeye cigarfish",8851020201,172546,NA,NA,NA,NA,"Nomeidae","Cubiceps pauciradiatus","Bigeye Cigarfish"
+"Mexican Flounder","Cyclopsetta chittendeni","Cyclopsetta chittendeni","mexican flounder",8857030801,172776,NA,NA,NA,NA,"Cyclopsettidae","Cyclopsetta chittendeni","Mexican Flounder"
+"Spotfin Flounder","Cyclopsetta fimbriata","Cyclopsetta fimbriata","spotfin flounder",8857030802,172777,NA,NA,NA,NA,"Cyclopsettidae","Cyclopsetta fimbriata","Spotfin Flounder"
+"Snailfish Family","Cyclopteridae","Cyclopteridae","snailfish family",8831090000,167483,NA,NA,NA,NA,NA,NA,NA
+"Lumpfish","Cyclopterus lumpus","Cyclopterus lumpus","lumpfish",8831091501,167612,NA,NA,NA,NA,"Cyclopteridae","Cyclopterus lumpus","Lumpfish"
+"Angular Triton","Cymatium femorale",NA,NA,NA,NA,"Cymatium femorale","TRITON, ANGULAR",NA,73048,NA,NA,NA
+"Seatrouts","Cynoscion",NA,NA,NA,NA,"Cynoscion","SEATROUTS",NA,169238,NA,NA,NA
+"Sand Seatrout","Cynoscion arenarius","Cynoscion arenarius","sand seatrout",8835440106,169243,"Cynoscion arenarius","SEATROUT, SAND",3455,169243,"Sciaenidae","Cynoscion arenarius","Sand Seatrout"
+"Spotted Seatrout","Cynoscion nebulosus","Cynoscion nebulosus","spotted seatrout",8835440102,169239,"Cynoscion nebulosus","SEATROUT, SPOTTED",3447,169239,"Sciaenidae","Cynoscion nebulosus","Spotted Seatrout"
+"Silver Seatrout","Cynoscion nothus","Cynoscion nothus","silver seatrout",8835440103,169240,"Cynoscion nothus","SEATROUT, SILVER",NA,169240,"Sciaenidae","Cynoscion nothus","Silver Seatrout"
+"Weakfish","Cynoscion regalis","Cynoscion regalis","weakfish",8835440104,169241,"Cynoscion regalis","WEAKFISH",3446,169241,"Sciaenidae","Cynoscion regalis","Weakfish"
+"Seatrout Genus","Cynoscion spp.","Cynoscion spp.","seatrout genus",8835440100,169238,NA,NA,NA,NA,NA,NA,NA
+"Flamingo Tongue","Cyphoma gibbosum",NA,NA,NA,NA,"Cyphoma gibbosum","TONGUE, FLAMINGO",NA,72774,NA,NA,NA
+"Atlantic Deer Cowrie","Cypraea cervus",NA,NA,NA,NA,"Cypraea cervus","COWRIE, ATLANTIC DEER",NA,72743,NA,NA,NA
+"Measled Cowrie","Cypraea zebra",NA,NA,NA,NA,"Cypraea zebra","COWRIE, MEASLED",NA,72767,NA,NA,NA
+"Carp Family","Cyprinidae","Cyprinidae","carp family",8776010000,163342,"Cyprinidae","MINNOWS",2230,163342,NA,NA,NA
+"Sheepshead Minnow","Cyprinodon variegatus","Cyprinodon variegatus","sheepshead minnow",8804040101,165631,NA,NA,NA,NA,"Cyprinodontidae","Cyprinodon variegatus","Sheepshead Minnow"
+"Killifish Family","Cyprinodontidae","Cyprinodontidae","killifish family",8804040000,165629,"Cyprinodontidae","KILLIFISHES",2231,165629,NA,NA,NA
+"Common Carp","Cyprinus carpio","Cyprinus carpio","common carp",8776010101,163344,"Cyprinus carpio","CARP, COMMON",630,163344,"Cyprinidae","Cyprinus carpio","Common Carp"
+"Clearwing Flyingfish","Cypselurus comatus","Cypselurus comatus","clearwing flyingfish",8803010102,165435,NA,NA,NA,NA,"Exocoetidae","Cypselurus comatus","Clearwing Flyingfish"
+"Atlantic Flyingfish","Cypselurus melanurus","Cypselurus melanurus","atlantic flyingfish",8803010101,165434,NA,NA,NA,NA,NA,NA,NA
+"Angelwing","Cyrtopleura costata",NA,NA,NA,NA,"Cyrtopleura costata","ANGELWING",NA,81796,NA,NA,NA
+"Flying Gurnard Family","Dactylopteridae","Dactylopteridae","flying gurnard family",8831010000,167186,NA,NA,NA,NA,NA,NA,NA
+"Flying Gurnard","Dactylopterus volitans","Dactylopterus volitans","flying gurnard",8832010101,167624,NA,NA,NA,NA,"Dactylopteridae","Dactylopterus volitans","Flying Gurnard"
+"Sand Stargazer Family","Dactyloscopidae","Dactyloscopidae","sand stargazer family",8840130000,171036,NA,NA,NA,NA,NA,NA,NA
+"Sand Stargazer","Dactyloscopus tridigitatus","Dactyloscopus tridigitatus","sand stargazer",8840130201,171042,NA,NA,NA,NA,"Dactyloscopidae","Dactyloscopus tridigitatus","Sand Stargazer"
+"Kitefin Shark","Dalatias licha","Dalatias licha","kitefin shark",8710010401,160651,NA,NA,NA,NA,"Dalatiidae","Dalatias licha","Kitefin Shark"
+"Stareye Hermit","Dardanus venosus",NA,NA,NA,NA,"Dardanus venosus","HERMIT, STAREYE",NA,98194,NA,NA,NA
+"Stingray Family","Dasyatidae","Dasyatidae","stingray family",8713050000,160946,"Dasyatidae","STINGRAYS",NA,160946,NA,NA,NA
+"Southern Stingray","Dasyatis americana","Dasyatis americana","southern stingray",8713050103,160951,"Dasyatis americana","STINGRAY, SOUTHERN",NA,160951,NA,NA,NA
+"Roughtail Stingray","Dasyatis centroura","Dasyatis centroura","roughtail stingray",8713050104,160952,NA,NA,NA,NA,NA,NA,NA
+"Atlantic Stingray","Dasyatis sabina","Dasyatis sabina","atlantic stingray",8713050105,160953,NA,NA,NA,NA,NA,NA,NA
+"Bluntnose Stingray","Dasyatis say","Dasyatis say","bluntnose stingray",8713050106,160954,NA,NA,NA,NA,NA,NA,NA
+"Stingray Genus","Dasyatis spp.","Dasyatis spp.","stingray genus",8713050100,160947,NA,NA,NA,NA,NA,NA,NA
+"Crab","Decapoda",NA,NA,NA,NA,"Decapoda","CRAB",7190,95599,NA,NA,NA
+"Lobsters Shrimps Crabs","Decapoda",NA,NA,NA,NA,"Decapoda","CRABS, SHRIMPS, LOBSTERS",7381,95599,NA,NA,NA
+"Scads","Decapterus",NA,NA,NA,NA,"Decapterus","SCADS",750,168723,NA,NA,NA
+"Mackerel Scad","Decapterus macarellus","Decapterus macarellus","mackerel scad",8835281201,168724,NA,NA,NA,NA,"Carangidae","Decapterus macarellus","Mackerel Scad"
+"Round Scad","Decapterus punctatus","Decapterus punctatus","round scad",8835281202,168725,"Decapterus punctatus","SCAD, ROUND",NA,168725,"Carangidae","Decapterus punctatus","Round Scad"
+"Redtail Scad","Decapterus tabl","Decapterus tabl","redtail scad",8835281203,168726,NA,NA,NA,NA,"Carangidae","Decapterus tabl","Redtail Scad"
+"Red Hogfish","Decodon puellaris","Decodon puellaris","red hogfish",8839010501,170498,NA,NA,NA,NA,"Labridae","Decodon puellaris","Red Hogfish"
+"Demospongiae Sponges","Demospongiae",NA,NA,NA,NA,"Demospongiae","SPONGES, DEMOSPONGIAE",NA,47528,NA,NA,NA
+"Marine Shrimp","Dendrobranchiata",NA,NA,NA,NA,"Dendrobranchiata","SHRIMP, MARINE",NA,95600,NA,NA,NA
+"Marbled Grouper","Dermatolepis inermis",NA,NA,NA,NA,"Dermatolepis inermis","GROUPER, MARBLED",1417,167744,"Epinephelidae","Dermatolepis inermis","Marbled Grouper"
+"Polka-Dot Ribbonfish","Desmodema polystictum","Desmodema polystictum","polka-dot ribbonfish",8815020201,166350,NA,NA,NA,NA,"Trachipteridae","Desmodema polystictum","Polka-dot Ribbonfish"
+"Long-Spined Sea Urchin","Diadema antillarum",NA,NA,NA,NA,"Diadema antillarum","URCHIN, LONG-SPINED SEA",NA,157877,NA,NA,NA
+"Irish Pompano","Diapterus auratus","Diapterus auratus","irish pompano",8835390201,169029,"Diapterus auratus","POMPANO, IRISH",NA,169029,"Gerreidae","Diapterus auratus","Irish Pompano"
+"Striped Mojarra","Diapterus plumieri","Diapterus plumieri","striped mojarra",8835390203,169028,NA,NA,NA,NA,NA,NA,NA
+"Balloonfish","Diodon holocanthus","Diodon holocanthus","balloonfish",8861030202,173392,"Diodon holocanthus","BALLOONFISH",NA,173392,"Diodontidae","Diodon holocanthus","Balloonfish"
+"Porcupinefish","Diodon hystrix","Diodon hystrix","porcupinefish",8861030201,173391,"Diodon hystrix","PORCUPINEFISH",NA,173391,"Diodontidae","Diodon hystrix","Porcupinefish"
+"Porcupinefish Family","Diodontidae","Diodontidae","porcupinefish family",8861030000,173382,NA,NA,NA,NA,NA,NA,NA
+"Dwarf Sand Perch","Diplectrum bivittatum","Diplectrum bivittatum","dwarf sand perch",8835021005,167796,"Diplectrum bivittatum","PERCH, DWARF SAND",NA,167796,"Serranidae","Diplectrum bivittatum","Dwarf Sand Perch"
+"Sand Perch","Diplectrum formosum","Diplectrum formosum","sand perch",8835021002,167793,"Diplectrum formosum","PERCH, SAND",NA,167793,"Serranidae","Diplectrum formosum","Sand Perch"
+"Sand Perch Genus","Diplectrum spp.","Diplectrum spp.","sand perch genus",8835021000,167791,NA,NA,NA,NA,NA,NA,NA
+"Silver Porgy","Diplodus argenteus","Diplodus argenteus","silver porgy",8835430402,169193,NA,NA,NA,NA,NA,NA,NA
+"Spottail Pinfish","Diplodus holbrooki","Diplodus holbrooki","spottail pinfish",8835430401,169192,"Diplodus holbrooki","PINFISH, SPOTTAIL",NA,169192,NA,NA,NA
+"Discosoma Corallimorph","Discosoma ruppell and leuckart,",NA,NA,NA,NA,"Discosoma Ruppell and Leuckart,","CORALLIMORPH, DISCOSOMA",NA,719026,NA,NA,NA
+"Fat Sleeper","Dormitator maculatus","Dormitator maculatus","fat sleeper",8847013302,171919,NA,NA,NA,NA,"Eleotridae","Dormitator maculatus","Fat Sleeper"
+"Gizzard Shad","Dorosoma cepedianum","Dorosoma cepedianum","gizzard shad",8747010501,161737,"Dorosoma cepedianum","SHAD, GIZZARD",1340,161737,"Dorosomatidae","Dorosoma cepedianum","Gizzard Shad"
+"Threadfin Shad","Dorosoma petenense","Dorosoma petenense","threadfin shad",8747010502,161738,"Dorosoma petenense","SHAD, THREADFIN",3470,161738,"Dorosomatidae","Dorosoma petenense","Threadfin Shad"
+"Green Treefrog","Dryophytes cinereus",NA,NA,NA,NA,"Dryophytes cinereus","TREEFROG, GREEN",NA,1095381,NA,NA,NA
+"Gray Treefrog","Dryophytes versicolor",NA,NA,NA,NA,"Dryophytes versicolor","TREEFROG, GRAY",NA,1095495,NA,NA,NA
+"Remora Family","Echeneidae","Echeneidae","remora family",8835270000,168567,"Echeneidae","REMORAS, OTHER",NA,168567,NA,NA,NA
+"Sharksucker","Echeneis naucrates","Echeneis naucrates","sharksucker",8835270201,168575,"Echeneis naucrates","SHARKSUCKER",NA,168575,"Echeneidae","Echeneis naucrates","Sharksucker"
+"Whitefin Sharksucker","Echeneis neucratoides","Echeneis neucratoides","whitefin sharksucker",8835270202,168576,NA,NA,NA,NA,"Echeneidae","Echeneis neucratoides","Whitefin Sharksucker"
+"Sharksucker Genus","Echeneis spp.","Echeneis spp.","sharksucker genus",8835270200,168574,NA,NA,NA,NA,NA,NA,NA
+"Chain Moray","Echidna catenata","Echidna catenata","chain moray",8741050201,161171,NA,NA,NA,NA,"Muraenidae","Echidna catenata","Chain Moray"
+"Banded Moray","Echidna polyzona","Echidna polyzona","banded moray",8741050205,161177,NA,NA,NA,NA,NA,NA,NA
+"Spiny Starfish","Echinaster sentus",NA,NA,NA,NA,"Echinaster sentus","STARFISH, SPINY",NA,157187,NA,NA,NA
+"Sea Urchins","Echinoidea",NA,NA,NA,NA,"Echinoidea","URCHINS, SEA",NA,157821,NA,NA,NA
+"Rock Boring Urchin","Echinometra lucunter",NA,NA,NA,NA,"Echinometra lucunter","URCHIN, ROCK BORING",NA,157958,NA,NA,NA
+"Spotted Spoon-Nose Eel","Echiophis intertinctus","Echiophis intertinctus","spotted spoon-nose eel",8741130901,161551,NA,NA,NA,NA,"Ophichthidae","Echiophis intertinctus","Spotted Spoon-nose Eel"
+"Snapper Eel","Echiophis punctifer","Echiophis punctifer","snapper eel",8741130902,161553,NA,NA,NA,NA,"Ophichthidae","Echiophis punctifer","Snapper Eel"
+"Yellowline Goby","Elacatinus horsti",NA,NA,NA,NA,"Elacatinus horsti","GOBY, YELLOWLINE",NA,636776,NA,NA,NA
+"Neon Goby","Elacatinus oceanops",NA,NA,NA,NA,"Elacatinus oceanops","GOBY,NEON",NA,636786,"Gobiidae","Elacatinus oceanops","Neon Goby"
+"Rainbow Runner","Elagatis bipinnulata","Elagatis bipinnulata","rainbow runner",8835281301,168738,"Elagatis bipinnulata","RUNNER, RAINBOW",1814,168738,"Carangidae","Elagatis bipinnulata","Rainbow Runner"
+"Shark, Small Coastal Species","Elasmobranchii","Elasmobranchii","shark, small coastal species",8702,159786,"Elasmobranchii","SHARKS, SMALL COASTAL",NA,159786,NA,NA,NA
+"Sleeper Family","Eleotridae","Eleotridae","sleeper family",8847011800,172171,"Eleotridae","SLEEPERS",NA,172171,NA,NA,NA
+"Tarpon Family","Elopidae","Elopidae","tarpon family",8738010000,161109,NA,NA,NA,NA,NA,NA,NA
+"Ladyfish","Elops saurus","Elops saurus","ladyfish",8738010101,161111,"Elops saurus","LADYFISH",4410,161111,"Elopidae","Elops saurus","Ladyfish"
+"Lettuce Slug","Elysia crispata",NA,NA,NA,NA,"Elysia crispata","SLUG, LETTUCE",NA,567533,NA,NA,NA
+"Sailfin Blenny","Emblemaria pandionis",NA,NA,NA,NA,"Emblemaria pandionis","BLENNY, SAILFIN",NA,171405,"Chaenopsidae","Emblemaria pandionis","Sailfin Blenny"
+"Glass Blenny","Emblemariopsis diaphanus",NA,NA,NA,NA,"Emblemariopsis diaphanus","BLENNY, GLASS",NA,638337,NA,NA,NA
+"Bonnetmouth","Emmelichthyops atlanticus","Emmelichthyops atlanticus","bonnetmouth",8835350101,168830,NA,NA,NA,NA,"Haemulidae","Emmelichthyops atlanticus","Bonnetmouth"
+"Viper Moray","Enchelycore nigricans","Enchelycore nigricans","viper moray",8741050301,161180,NA,NA,NA,NA,"Muraenidae","Enchelycore nigricans","Viper Moray"
+"Notched Sand Dollar","Encope emarginata",NA,NA,NA,NA,"Encope emarginata","DOLLAR, NOTCHED SAND",NA,158028,NA,NA,NA
+"Anchovy Family","Engraulidae","Engraulidae","anchovy family",8747020000,553173,"Engraulidae","ANCHOVIES",NA,553173,NA,NA,NA
+"Silver Anchovy","Engraulis eurystole","Engraulis eurystole","silver anchovy",8747020103,161830,NA,NA,NA,NA,"Engraulidae","Engraulis eurystole","Silver Anchovy"
+"Spadefish","Ephippidae",NA,NA,NA,NA,"Ephippidae","SPADEFISH",3810,553178,NA,NA,NA
+"Rock Hind","Epinephelus adscensionis","Epinephelus adscensionis","rock hind",8835020402,167696,"Epinephelus adscensionis","HIND, ROCK",1412,167696,"Epinephelidae","Epinephelus adscensionis","Rock Hind"
+"Mutton Hamlet","Epinephelus afer","Epinephelus afer","mutton hamlet",8835020601,167746,NA,NA,NA,NA,NA,NA,NA
+"Graysby","Epinephelus cruentatus","Epinephelus cruentatus","graysby",8835021801,167741,NA,NA,NA,NA,NA,NA,NA
+"Speckled Hind","Epinephelus drummondhayi","Epinephelus drummondhayi","speckled hind",8835020404,167698,"Epinephelus drummondhayi","HIND, SPECKLED",1411,167698,NA,NA,NA
+"Yellowedge Grouper","Epinephelus flavolimbatus","Epinephelus flavolimbatus","yellowedge grouper",8835020405,167699,"Epinephelus flavolimbatus","GROUPER, YELLOWEDGE",1415,167699,NA,NA,NA
+"Coney","Epinephelus fulvus","Epinephelus fulvus","coney",8835020802,167740,NA,NA,NA,NA,NA,NA,NA
+"Red Hind","Epinephelus guttatus","Epinephelus guttatus","red hind",8835020406,167700,"Epinephelus guttatus","HIND, RED",1413,167700,"Epinephelidae","Epinephelus guttatus","Red Hind"
+"Marbled Grouper","Epinephelus inermis","Epinephelus inermis","marbled grouper",8835020901,167743,NA,NA,NA,NA,NA,NA,NA
+"Goliath Grouper","Epinephelus itajara","Epinephelus itajara","goliath grouper",8835020401,167695,"Epinephelus itajara","GROUPER, GOLIATH",1850,167695,"Epinephelidae","Epinephelus itajara","Atlantic Goliath Grouper"
+"Red Grouper","Epinephelus morio","Epinephelus morio","red grouper",8835020408,167702,"Epinephelus morio","GROUPER, RED",NA,167702,"Epinephelidae","Epinephelus morio","Red Grouper"
+"Misty Grouper","Epinephelus mystacinus","Epinephelus mystacinus","misty grouper",8835020409,167703,"Epinephelus mystacinus","GROUPER, MISTY",1420,167703,NA,NA,NA
+"Warsaw Grouper","Epinephelus nigritus","Epinephelus nigritus","warsaw grouper",8835020410,167704,"Epinephelus nigritus","GROUPER, WARSAW",4740,167704,NA,NA,NA
+"Snowy Grouper","Epinephelus niveatus","Epinephelus niveatus","snowy grouper",8835020411,167705,"Epinephelus niveatus","GROUPER, SNOWY",1414,167705,NA,NA,NA
+"Grouper Genus Epinephelus","Epinephelus spp.","Epinephelus spp.","grouper genus Epinephelus",8835020400,167694,NA,NA,NA,NA,NA,NA,NA
+"Nassau Grouper","Epinephelus striatus","Epinephelus striatus","nassau grouper",8835020412,167706,"Epinephelus striatus","GROUPER, NASSAU",NA,167706,"Epinephelidae","Epinephelus striatus","Nassau Grouper"
+"Unidentified Grouper","Epinephelus/mycteroperca spp.","Epinephelus/Mycteroperca spp.","unidentified grouper",8835025000,167972,NA,NA,NA,NA,NA,NA,NA
+"Wentletrap Snail","Epitoniidae",NA,NA,NA,NA,"Epitoniidae","SNAIL, WENTLETRAP",NA,72232,NA,NA,NA
+"High-Hat","Equetus acuminatus","Equetus acuminatus","high-hat",8835441201,646513,NA,NA,NA,NA,NA,NA,NA
+"Blackbar Drum","Equetus iwamotoi","Equetus iwamotoi","blackbar drum",8835441208,169322,NA,NA,NA,NA,NA,NA,NA
+"Jackknife-Fish","Equetus lanceolatus","Equetus lanceolatus","jackknife-fish",8835441202,169314,"Equetus lanceolatus","JACKKNIFE-FISH",NA,169314,NA,NA,NA
+"Spotted Drum","Equetus punctatus","Equetus punctatus","spotted drum",8835441205,169317,"Equetus punctatus","DRUM, SPOTTED",NA,169317,NA,NA,NA
+"Cubbyu","Equetus umbrosus","Equetus umbrosus","cubbyu",8835441206,169318,NA,NA,NA,NA,NA,NA,NA
+"Redfinger Rubble Crab","Eriphia gonagra",NA,NA,NA,NA,"Eriphia gonagra","CRAB, REDFINGER RUBBLE",NA,98888,NA,NA,NA
+"Crimson Rover","Erythrocles monodi",NA,NA,NA,NA,"Erythrocles monodi","ROVER, CRIMSON",2525,168840,"Emmelichthyidae","Erythrocles monodi","Crimson Rover"
+"Chain Pickerel","Esox niger","Esox niger","chain pickerel",8758010103,162143,NA,NA,NA,NA,"Esocidae","Esox niger","Chain Pickerel"
+"Queen Snapper","Etelis oculatus","Etelis oculatus","queen snapper",8835360301,168902,"Etelis oculatus","SNAPPER, QUEEN",3770,168902,"Lutjanidae","Etelis oculatus","Queen Snapper"
+"Fringed Flounder","Etropus crossotus","Etropus crossotus","fringed flounder",8857030201,172729,NA,NA,NA,NA,"Cyclopsettidae","Etropus crossotus","Fringed Flounder"
+"Smallmouth Flounder","Etropus microstomus","Etropus microstomus","smallmouth flounder",8857030202,172730,NA,NA,NA,NA,"Cyclopsettidae","Etropus microstomus","Smallmouth Flounder"
+"Gray Flounder","Etropus rimosus","Etropus rimosus","gray flounder",8857030204,172732,NA,NA,NA,NA,"Cyclopsettidae","Etropus rimosus","Gray Flounder"
+"Round Herring","Etrumeus teres","Etrumeus teres","round herring",8747010601,161743,"Etrumeus teres","HERRING, ROUND",NA,161743,NA,NA,NA
+"Slate Pencil Urchin","Eucidaris tribuloides",NA,NA,NA,NA,"Eucidaris tribuloides","URCHIN, SLATE PENCIL",NA,157826,NA,NA,NA
+"Spotfin Mojarra","Eucinostomus argenteus","Eucinostomus argenteus","spotfin mojarra",8835390101,169015,NA,NA,NA,NA,"Gerreidae","Eucinostomus argenteus","Spotfin Mojarra"
+"Silver Jenny","Eucinostomus gula","Eucinostomus gula","silver jenny",8835390102,169016,NA,NA,NA,NA,"Gerreidae","Eucinostomus gula","Silver Jenny"
+"Bigeye Mojarra","Eucinostomus havana","Eucinostomus havana","bigeye mojarra",8835390108,169022,NA,NA,NA,NA,"Gerreidae","Eucinostomus havana","Bigeye Mojarra"
+"Slender Mojarra","Eucinostomus jonesi","Eucinostomus jonesi","slender mojarra",8835390106,169020,NA,NA,NA,NA,NA,NA,NA
+"Mottled Mojarra","Eucinostomus lefroyi","Eucinostomus lefroyi","mottled mojarra",8835390104,169018,NA,NA,NA,NA,"Gerreidae","Eucinostomus lefroyi","Mottled Mojarra"
+"Flagfin Mojarra","Eucinostomus melanopterus","Eucinostomus melanopterus","flagfin mojarra",8835390105,169019,NA,NA,NA,NA,"Gerreidae","Eucinostomus melanopterus","Flagfin Mojarra"
+"Unicornfish","Eumecichthys fiski","Eumecichthys fiski","unicornfish",8815010201,166338,NA,NA,NA,NA,"Lophotidae","Eumecichthys fiski","Unicornfish"
+"Tropical Pomfret","Eumegistus brevorti","Eumegistus brevorti","tropical pomfret",8835710502,645446,NA,NA,NA,NA,"Bramidae","Eumegistus brevorti","Tropical Pomfret"
+"Large Pelagic Species Shark","Euselachii",NA,NA,NA,NA,"Euselachii","SHARK, LARGE PELAGIC SPECIES",NA,563987,NA,NA,NA
+"Little Tunny","Euthynnus alletteratus","Euthynnus alletteratus","little tunny",8850030102,172402,"Euthynnus alletteratus","TUNA, LITTLE TUNNY",4653,172402,"Scombridae","Euthynnus alletteratus","Little Tunny"
+"Black Skipjack","Euthynnus lineatus",NA,NA,NA,NA,"Euthynnus lineatus","SKIPJACK, BLACK",3690,172405,"Scombridae","Euthynnus lineatus","Black Skipjack"
+"Euthynnus Genus","Euthynnus spp.","Euthynnus spp.","Euthynnus genus",8850030100,172399,NA,NA,NA,NA,NA,NA,NA
+"Sponge Goby","Evermannichthys spongicola","Evermannichthys spongicola","sponge goby",8847011002,171826,NA,NA,NA,NA,"Gobiidae","Evermannichthys spongicola","Sponge Goby"
+"Lyre Goby","Evorthodus lyricus","Evorthodus lyricus","lyre goby",8847010401,171764,NA,NA,NA,NA,"Gobiidae","Evorthodus lyricus","Lyre Goby"
+"Flyingfish Family","Exocoetidae","Exocoetidae","flyingfish family",8803010000,165431,"Exocoetidae","FLYINGFISHES",NA,165431,NA,NA,NA
+"Farfantepenaeus Shrimp","Farfantepenaeus",NA,NA,NA,NA,"Farfantepenaeus","SHRIMP,FARFANTEPENAEUS",7309,684690,NA,NA,NA
+"Northern Brown Shrimp","Farfantepenaeus aztecus",NA,NA,NA,NA,"Farfantepenaeus aztecus","SHRIMP, NORTHERN BROWN",7310,551570,NA,NA,NA
+"Northern Pink Shrimp","Farfantepenaeus duorarum",NA,NA,NA,NA,"Farfantepenaeus duorarum","SHRIMP, NORTHERN PINK",7320,551574,NA,NA,NA
+"True Tulip","Fasciolaria tulipa",NA,NA,NA,NA,"Fasciolaria tulipa","TULIP, TRUE",NA,74182,NA,NA,NA
+"Fig Snail","Ficus",NA,NA,NA,NA,"Ficus","SNAIL, FIG",NA,19081,NA,NA,NA
+"Red Cornetfish","Fistularia petimba","Fistularia petimba","red cornetfish",8819020103,166417,"Fistularia petimba","CORNETFISH, RED",NA,166417,"Fistulariidae","Fistularia petimba","Red Cornetfish"
+"Cornetfish Genus","Fistularia spp.","Fistularia spp.","cornetfish genus",8819020100,166415,NA,NA,NA,NA,NA,NA,NA
+"Bluespotted Cornetfish","Fistularia tabacaria","Fistularia tabacaria","bluespotted cornetfish",8819020101,166416,"Fistularia tabacaria","CORNETFISH, BLUESPOTTED",NA,166416,"Fistulariidae","Fistularia tabacaria","Bluespotted Cornetfish"
+"Goldspotted Killifish","Floridichthys carpio","Floridichthys carpio","goldspotted killifish",8804040501,165685,NA,NA,NA,NA,"Cyprinodontidae","Floridichthys carpio","Goldspotted Killifish"
+"Forams","Foraminiferida",NA,NA,NA,NA,"Foraminiferida","FORAMS",NA,44030,NA,NA,NA
+"Killifish Family","Fundulidae","Fundulidae","killifish family",8804040000,165629,NA,NA,NA,NA,NA,NA,NA
+"Marsh Killifish","Fundulus confluentus","Fundulus confluentus","marsh killifish",8804040201,165645,NA,NA,NA,NA,"Fundulidae","Fundulus confluentus","Marsh Killifish"
+"Gulf Killifish","Fundulus grandis","Fundulus grandis","gulf killifish",8804040207,165651,"Fundulus grandis","KILLIFISH, GULF",NA,165651,"Fundulidae","Fundulus grandis","Gulf Killifish"
+"Mummichog","Fundulus heteroclitus","Fundulus heteroclitus","mummichog",8804040203,165647,NA,NA,NA,NA,"Fundulidae","Fundulus heteroclitus","Mummichog"
+"Saltmarsh Topminnow","Fundulus jenkinsi","Fundulus jenkinsi","saltmarsh topminnow",8804040209,165653,NA,NA,NA,NA,"Fundulidae","Fundulus jenkinsi","Saltmarsh Topminnow"
+"Spotfin Killifish","Fundulus luciae","Fundulus luciae","spotfin killifish",8804040204,165648,NA,NA,NA,NA,"Fundulidae","Fundulus luciae","Spotfin Killifish"
+"Striped Killifish","Fundulus majalis","Fundulus majalis","striped killifish",8804040205,165649,NA,NA,NA,NA,"Fundulidae","Fundulus majalis","Striped Killifish"
+"Bayou Killifish","Fundulus pulvereus","Fundulus pulvereus","bayou killifish",8804040212,165656,NA,NA,NA,NA,"Fundulidae","Fundulus pulvereus","Bayou Killifish"
+"Longnose Killifish","Fundulus similis","Fundulus similis","longnose killifish",8804040213,165657,NA,NA,NA,NA,"Fundulidae","Fundulus similis","Longnose Killifish"
+"Cod Family","Gadidae","Gadidae","cod family",8791030000,164701,"Gadidae","CODFISHES",809,164701,NA,NA,NA
+"Atlantic Cod","Gadus morhua","Gadus morhua","atlantic cod",8791030402,164712,NA,NA,NA,NA,"Gadidae","Gadus morhua","Atlantic Cod"
+"Tiger Shark","Galeocerdo cuvier","Galeocerdo cuvier","tiger shark",8708020201,160189,"Galeocerdo cuvier","SHARK, TIGER",3515,160189,"Carcharhinidae","Galeocerdo cuvier","Tiger Shark"
+"Tope Shark","Galeorhinus galeus",NA,NA,NA,NA,"Galeorhinus galeus","SHARK, TOPE",3506,160181,"Triakidae","Galeorhinus galeus","Tope"
+"Western Mosquitofish","Gambusia affinis","Gambusia affinis","western mosquitofish",8804080101,165878,NA,NA,NA,NA,"Poeciliidae","Gambusia affinis","Western Mosquitofish"
+"Eastern Mosquitofish","Gambusia holbrooki","Gambusia holbrooki","eastern mosquitofish",8804080116,165896,NA,NA,NA,NA,"Poeciliidae","Gambusia holbrooki","Eastern Mosquitofish"
+"Mangrove Gambusia","Gambusia rhizophorae",NA,NA,NA,NA,"Gambusia rhizophorae","GAMBUSIA, MANGROVE",NA,165882,"Poeciliidae","Gambusia rhizophorae","Mangrove Gambusia"
+"Stickleback Family","Gasterosteidae","Gasterosteidae","stickleback family",8818010000,166363,NA,NA,NA,NA,NA,NA,NA
+"Other Snail","Gastropoda",NA,NA,NA,NA,"Gastropoda","SNAIL, OTHER",NA,69459,NA,NA,NA
+"Snake Mackerel","Gempylus serpens","Gempylus serpens","snake mackerel",8850010201,172360,NA,NA,NA,NA,"Gempylidae","Gempylus serpens","Snake Mackerel"
+"Darwins Slimehead","Gephyroberyx darwinii","Gephyroberyx darwinii","Darwins slimehead",8810020102,615855,NA,NA,NA,NA,"Trachichthyidae","Gephyroberyx darwinii","Big Roughy"
+"Mojarra Family","Gerreidae","Gerreidae","mojarra family",8835390000,169013,"Gerreidae","MOJARRAS",2250,169013,NA,NA,NA
+"Yellowfin Mojarra","Gerres cinereus","Gerres cinereus","yellowfin mojarra",8835390301,169032,NA,NA,NA,NA,"Gerreidae","Gerres cinereus","Yellowfin Mojarra"
+"Arrow Stargazer","Gillellus greyae","Gillellus greyae","arrow stargazer",8840130101,171038,NA,NA,NA,NA,"Dactyloscopidae","Gillellus greyae","Arrow Stargazer"
+"Nurse Shark","Ginglymostoma cirratum","Ginglymostoma cirratum","nurse shark",8707020101,159977,"Ginglymostoma cirratum","SHARK, NURSE",3480,159977,"Ginglymostomatidae","Ginglymostoma cirratum","Nurse Shark"
+"Osteichthyes","Gnathostomata",NA,NA,NA,NA,"Gnathostomata","OSTEICHTHYES",5290,914179,NA,NA,NA
+"Clingfish Family","Gobiesocidae","Gobiesocidae","clingfish family",8784010000,164457,"Gobiesocidae","CLINGFISHES",NA,164457,NA,NA,NA
+"Skilletfish","Gobiesox strumosus","Gobiesox strumosus","skilletfish",8784010102,164460,NA,NA,NA,NA,"Gobiesocidae","Gobiesox strumosus","Skilletfish"
+"Goby Family","Gobiidae","Gobiidae","goby family",8847010000,171746,"Gobiidae","GOBIES",NA,171746,NA,NA,NA
+"Violet Goby","Gobioides broussonneti","Gobioides broussonneti","violet goby",8847011201,171832,NA,NA,NA,NA,NA,NA,NA
+"Bigmouth Sleeper","Gobiomorus dormitor","Gobiomorus dormitor","bigmouth sleeper",8847013401,171921,NA,NA,NA,NA,"Eleotridae","Gobiomorus dormitor","Bigmouth Sleeper"
+"Highfin Goby","Gobionellus oceanicus","Gobionellus oceanicus","highfin goby",8847010503,171769,NA,NA,NA,NA,"Gobiidae","Gobionellus oceanicus","Highfin Goby"
+"Naked Goby","Gobiosoma bosc",NA,NA,NA,NA,"Gobiosoma bosc","GOBY, NAKED",NA,171789,"Gobiidae","Gobiosoma bosc","Naked Goby"
+"Tiger Goby","Gobiosoma macrodon",NA,NA,NA,NA,"Gobiosoma macrodon","GOBY, TIGER",NA,636783,NA,NA,NA
+"Neon Goby","Gobiosoma oceanops","Gobiosoma oceanops","neon goby",8847010608,171796,NA,NA,NA,NA,NA,NA,NA
+"Code Goby","Gobiosoma robustum","Gobiosoma robustum","code goby",8847010603,171791,NA,NA,NA,NA,"Gobiidae","Gobiosoma robustum","Code Goby"
+"Spanish Flag","Gonioplectrus hispanus","Gonioplectrus hispanus","spanish flag",8835021101,167798,"Gonioplectrus hispanus","FLAG, SPANISH",3371,167798,"Epinephelidae","Gonioplectrus hispanus","Spanish Flag"
+"Thread Eel","Gordiichthys springeri","Gordiichthys springeri","thread eel",8741130502,161432,NA,NA,NA,NA,NA,NA,NA
+"Naked And Fringed Soles","Gymnachirus",NA,NA,NA,NA,"Gymnachirus","SOLES, NAKED AND FRINGED",NA,172990,NA,NA,NA
+"Naked Sole","Gymnachirus melas","Gymnachirus melas","naked sole",8858010301,172991,NA,NA,NA,NA,"Achiridae","Gymnachirus melas","Naked Sole"
+"Fringed Sole","Gymnachirus texae","Gymnachirus texae","fringed sole",8858010302,172993,NA,NA,NA,NA,"Achiridae","Gymnachirus texae","Fringed Sole"
+"Green Moray","Gymnothorax funebris","Gymnothorax funebris","green moray",8741050401,161186,"Gymnothorax funebris","MORAY, GREEN",NA,161186,"Muraenidae","Gymnothorax funebris","Green Moray"
+"Goldentail Moray","Gymnothorax miliaris","Gymnothorax miliaris","goldentail moray",8741050501,161237,"Gymnothorax miliaris","MORAY, GOLDENTAIL",NA,161237,"Muraenidae","Gymnothorax miliaris","Goldentail Moray"
+"Spotted Moray","Gymnothorax moringa","Gymnothorax moringa","spotted moray",8741050403,161188,"Gymnothorax moringa","MORAY, SPOTTED",NA,161188,"Muraenidae","Gymnothorax moringa","Spotted Moray"
+"Blackedge Moray","Gymnothorax nigromarginatus","Gymnothorax nigromarginatus","blackedge moray",8741050404,161189,"Gymnothorax nigromarginatus","MORAY, BLACKEDGE",NA,161189,"Muraenidae","Gymnothorax nigromarginatus","Blackedge Moray"
+"Ocellated Moray","Gymnothorax saxicola","Gymnothorax saxicola","ocellated moray",8741050407,161192,NA,NA,NA,NA,"Muraenidae","Gymnothorax saxicola","Honeycomb Moray"
+"Moray Genus","Gymnothorax spp.","Gymnothorax spp.","moray genus",8741050400,161185,NA,NA,NA,NA,NA,NA,NA
+"Purplemouth Moray","Gymnothorax vicinus","Gymnothorax vicinus","purplemouth moray",8741050408,161193,NA,NA,NA,NA,"Muraenidae","Gymnothorax vicinus","Purplemouth Moray"
+"Butterfly Rays","Gymnura",NA,NA,NA,NA,"Gymnura","RAYS, BUTTERFLY",NA,160960,NA,NA,NA
+"Spiny Butterfly Ray","Gymnura altavela","Gymnura altavela","spiny butterfly ray",8713050201,160961,NA,NA,NA,NA,"Gymnuridae","Gymnura altavela","Spiny Butterfly Ray"
+"Smooth Butterfly Ray","Gymnura micrura","Gymnura micrura","smooth butterfly ray",8713050202,160962,NA,NA,NA,NA,NA,NA,NA
+"Butterfly Ray Genus","Gymnura spp.","Gymnura spp.","butterfly ray genus",8713050200,160960,NA,NA,NA,NA,NA,NA,NA
+"Grunt Family","Haemulidae","Haemulidae","grunt family",8835400000,169055,"Haemulidae","GRUNTS",1440,169055,NA,NA,NA
+"Margate","Haemulon album","Haemulon album","margate",8835400103,169060,"Haemulon album","MARGATE",1442,169060,"Haemulidae","Haemulon album","Margate"
+"Tomtate","Haemulon aurolineatum","Haemulon aurolineatum","tomtate",8835400101,169058,"Haemulon aurolineatum","TOMTATE",NA,169058,"Haemulidae","Haemulon aurolineatum","Tomtate"
+"Black Grunt","Haemulon bonariense","Haemulon bonariense","black grunt",8835400104,169061,NA,NA,NA,NA,"Haemulidae","Haemulon bonariense","Black Grunt"
+"Caesar Grunt","Haemulon carbonarium","Haemulon carbonarium","caesar grunt",8835400106,169063,NA,NA,NA,NA,"Haemulidae","Haemulon carbonarium","Caesar Grunt"
+"Smallmouth Grunt","Haemulon chrysargyreum","Haemulon chrysargyreum","smallmouth grunt",8835400107,169064,NA,NA,NA,NA,NA,NA,NA
+"French Grunt","Haemulon flavolineatum","Haemulon flavolineatum","french grunt",8835400108,169065,"Haemulon flavolineatum","GRUNT, FRENCH",NA,169065,"Haemulidae","Haemulon flavolineatum","French Grunt"
+"Spanish Grunt","Haemulon macrostomum","Haemulon macrostomum","spanish grunt",8835400110,169066,NA,NA,NA,NA,NA,NA,NA
+"Cottonwick","Haemulon melanurum","Haemulon melanurum","cottonwick",8835400111,169067,"Haemulon melanurum","COTTONWICK",NA,169067,"Haemulidae","Haemulon melanurum","Cottonwick"
+"Sailors Choice","Haemulon parra","Haemulon parra","sailors choice",8835400117,169074,NA,NA,NA,NA,"Haemulidae","Haemulon parra","Sailors Choice"
+"White Grunt","Haemulon plumieri","Haemulon plumieri","white grunt",8835400102,169059,NA,NA,NA,NA,NA,NA,NA
+"White Grunt","Haemulon plumierii",NA,NA,NA,NA,"Haemulon plumierii","GRUNT, WHITE",NA,613026,"Haemulidae","Haemulon plumierii","White Grunt"
+"Bluestriped Grunt","Haemulon sciurus","Haemulon sciurus","bluestriped grunt",8835400113,169069,NA,NA,NA,NA,"Haemulidae","Haemulon sciurus","Bluestriped Grunt"
+"Grunt Genus","Haemulon spp.","Haemulon spp.","grunt genus",8835400100,169057,NA,NA,NA,NA,NA,NA,NA
+"Striped Grunt","Haemulon striatum","Haemulon striatum","striped grunt",8835400116,169073,NA,NA,NA,NA,"Haemulidae","Haemulon striatum","Striped Grunt"
+"Greenband Wrasse","Halichoeres bathyphilus","Halichoeres bathyphilus","greenband wrasse",8839010701,170502,NA,NA,NA,NA,"Labridae","Halichoeres bathyphilus","Greenband Wrasse"
+"Slippery Dick","Halichoeres bivittatus","Halichoeres bivittatus","slippery dick",8839010702,170503,"Halichoeres bivittatus","DICK, SLIPPERY",NA,170503,"Labridae","Halichoeres bivittatus","Slippery Dick"
+"Painted Wrasse","Halichoeres caudalis","Halichoeres caudalis","painted wrasse",8839010703,170504,NA,NA,NA,NA,"Labridae","Halichoeres caudalis","Painted Wrasse"
+"Yellowcheek Wrasse","Halichoeres cyanocephalus","Halichoeres cyanocephalus","yellowcheek wrasse",8839010704,170505,NA,NA,NA,NA,"Labridae","Halichoeres cyanocephalus","Yellowcheek Wrasse"
+"Yellowhead Wrasse","Halichoeres garnoti","Halichoeres garnoti","yellowhead wrasse",8839010705,170506,"Halichoeres garnoti","WRASSE, YELLOWHEAD",NA,170506,"Labridae","Halichoeres garnoti","Yellowhead Wrasse"
+"Clown Wrasse","Halichoeres maculipinna","Halichoeres maculipinna","clown wrasse",8839010706,170507,"Halichoeres maculipinna","WRASSE, CLOWN",NA,170507,"Labridae","Halichoeres maculipinna","Clown Wrasse"
+"Rainbow Wrasse","Halichoeres pictus","Halichoeres pictus","rainbow wrasse",8839010707,170508,NA,NA,NA,NA,"Labridae","Halichoeres pictus","Rainbow Wrasse"
+"Blackear Wrasse","Halichoeres poeyi","Halichoeres poeyi","blackear wrasse",8839010708,170509,"Halichoeres poeyi","WRASSE, BLACKEAR",NA,170509,"Labridae","Halichoeres poeyi","Blackear Wrasse"
+"Puddingwife","Halichoeres radiatus","Halichoeres radiatus","puddingwife",8839010709,170510,"Halichoeres radiatus","PUDDINGWIFE",NA,170510,"Labridae","Halichoeres radiatus","Puddingwife"
+"Red Ball Sponge","Haliclona compressa",NA,NA,NA,NA,"Haliclona compressa","SPONGE, RED BALL",NA,47782,NA,NA,NA
+"Other Batfish","Halieutichthys",NA,NA,NA,NA,"Halieutichthys","BATFISH, OTHER",NA,164593,NA,NA,NA
+"Halimeda Plant","Halimeda",NA,NA,NA,NA,"Halimeda","PLANT, HALIMEDA",NA,6922,NA,NA,NA
+"False Pilchard","Harengula clupeola","Harengula clupeola","false pilchard",8747010801,161753,"Harengula clupeola","PILCHARD, FALSE",NA,161753,"Dorosomatidae","Harengula clupeola","False Pilchard"
+"Redear Sardine","Harengula humeralis","Harengula humeralis","redear sardine",8747010802,161754,NA,NA,NA,NA,"Dorosomatidae","Harengula humeralis","Redear Sardine"
+"Scaled Sardine","Harengula jaguana","Harengula jaguana","scaled sardine",8747010804,161755,"Harengula jaguana","SARDINE, SCALED",NA,161755,"Dorosomatidae","Harengula jaguana","Scaled Sardine"
+"Blackbelly Rosefish","Helicolenus dactylopterus","Helicolenus dactylopterus","blackbelly rosefish",8826010301,166787,"Helicolenus dactylopterus","ROSEFISH, BLACKBELLY",2420,166787,"Scorpaenidae","Helicolenus dactylopterus","Blackbelly Rosefish"
+"Longtail Bass","Hemanthias leptus","Hemanthias leptus","longtail bass",8835021201,167800,"Hemanthias leptus","BASS, LONGTAIL",3374,167800,"Anthiadidae","Hemanthias leptus","Longtail Bass"
+"Red Barbier","Hemanthias vivanus","Hemanthias vivanus","red barbier",8835021202,167801,"Hemanthias vivanus","BARBIER, RED",NA,167801,NA,NA,NA
+"Bluntnose Jack","Hemicaranx amblyrhynchus","Hemicaranx amblyrhynchus","bluntnose jack",8835281401,168740,"Hemicaranx amblyrhynchus","JACK, BLUNTNOSE",NA,168740,"Carangidae","Hemicaranx amblyrhynchus","Bluntnose Jack"
+"Wrasse Blenny","Hemiemblemaria simulus",NA,NA,NA,NA,"Hemiemblemaria simulus","BLENNY, WRASSE",NA,171474,NA,NA,NA
+"Rosy Razorfish","Hemipteronotus martinicensis","Hemipteronotus martinicensis","rosy razorfish",8839010801,170536,NA,NA,NA,NA,NA,NA,NA
+"Pearly Razorfish","Hemipteronotus novacula","Hemipteronotus novacula","pearly razorfish",8839010802,170537,NA,NA,NA,NA,NA,NA,NA
+"Green Razorfish","Hemipteronotus splendens","Hemipteronotus splendens","green razorfish",8839010804,170539,NA,NA,NA,NA,NA,NA,NA
+"Ballyhoos","Hemiramphus",NA,NA,NA,NA,"Hemiramphus","BALLYHOOS",NA,165459,NA,NA,NA
+"Balao","Hemiramphus balao","Hemiramphus balao","balao",8803010202,165461,NA,NA,NA,NA,"Hemiramphidae","Hemiramphus balao","Balao"
+"Ballyhoo","Hemiramphus brasiliensis","Hemiramphus brasiliensis","ballyhoo",8803010201,165460,"Hemiramphus brasiliensis","BALLYHOO",150,165460,"Hemiramphidae","Hemiramphus brasiliensis","Ballyhoo"
+"Hemiramphus Spp.","Hemiramphus spp.","Hemiramphus spp.","Hemiramphus spp.",8803010200,165459,NA,NA,NA,NA,NA,NA,NA
+"Sea Raven","Hemitripterus americanus","Hemitripterus americanus","sea raven",8831021503,167289,"Hemitripterus americanus","RAVEN, SEA",NA,167289,"Agonidae","Hemitripterus americanus","Sea Raven"
+"Calico Box Crab","Hepatus epheliticus",NA,NA,NA,NA,"Hepatus epheliticus","CRAB, CALICO BOX",NA,98348,NA,NA,NA
+"Glasseye Snapper","Heteropriacanthus cruentatus",NA,NA,NA,NA,"Heteropriacanthus cruentatus","SNAPPER, GLASSEYE",NA,168181,"Priacanthidae","Heteropriacanthus cruentatus","Glasseye Snapper"
+"Shark, Unidentified","Hexanchiformes","Hexanchiformes","shark, unidentified",8.705e+09,159810,NA,NA,NA,NA,NA,NA,NA
+"Six Gill Shark","Hexanchus griseus","Hexanchus griseus","six gill shark",8705020101,159819,NA,NA,NA,NA,"Hexanchidae","Hexanchus griseus","Bluntnose Sixgill Shark"
+"Yellow Conger","Hildebrandia flava","Hildebrandia flava","yellow conger",8741120302,161355,NA,NA,NA,NA,NA,NA,NA
+"Mooneyes","Hiodontidae",NA,NA,NA,NA,"Hiodontidae","MOONEYES",2280,161903,NA,NA,NA
+"Sand Crabs","Hippidae",NA,NA,NA,NA,"Hippidae","CRABS, SAND",NA,98131,NA,NA,NA
+"Seahorses","Hippocampus",NA,NA,NA,NA,"Hippocampus","SEAHORSES",NA,166487,NA,NA,NA
+"Lined Seahorse","Hippocampus erectus","Hippocampus erectus","lined seahorse",8820020201,166488,"Hippocampus erectus","SEAHORSE, LINED",NA,166488,"Syngnathidae","Hippocampus erectus","Lined Seahorse"
+"Seahorse Genus","Hippocampus spp.","Hippocampus spp.","seahorse genus",8820020200,166487,NA,NA,NA,NA,NA,NA,NA
+"Dwarf Seahorse","Hippocampus zosterae","Hippocampus zosterae","dwarf seahorse",8820020205,166493,"Hippocampus zosterae","SEAHORSE, DWARF",NA,166493,"Syngnathidae","Hippocampus zosterae","Dwarf Seahorse"
+"American Plaice","Hippoglossoides platessoides","Hippoglossoides platessoides","american plaice",8857040603,172877,NA,NA,NA,NA,"Pleuronectidae","Hippoglossoides platessoides","American Plaice"
+"Atlantic Halibut","Hippoglossus hippoglossus","Hippoglossus hippoglossus","atlantic halibut",8857041902,172933,NA,NA,NA,NA,"Pleuronectidae","Hippoglossus hippoglossus","Atlantic Halibut"
+"Hippospongia","Hippospongia",NA,NA,NA,NA,"Hippospongia","HIPPOSPONGIA",NA,47614,NA,NA,NA
+"Sheepswool Sponges","Hippospongia lachne",NA,NA,NA,NA,"Hippospongia lachne","SPONGES,SHEEPSWOOL",8203,47618,NA,NA,NA
+"Sargassumfish","Histrio histrio","Histrio histrio","sargassumfish",8787020101,164520,"Histrio histrio","SARGASSUMFISH",NA,164520,"Antennariidae","Histrio histrio","Sargassumfish"
+"Blue Angelfish","Holacanthus bermudensis","Holacanthus bermudensis","blue angelfish",8835550304,169626,"Holacanthus bermudensis","ANGELFISH, BLUE",NA,169626,"Pomacanthidae","Holacanthus bermudensis","Blue Angelfish"
+"Queen Angelfish","Holacanthus ciliaris","Holacanthus ciliaris","queen angelfish",8835550301,169623,"Holacanthus ciliaris","ANGELFISH, QUEEN",NA,169623,"Pomacanthidae","Holacanthus ciliaris","Queen Angelfish"
+"Rock Beauty","Holacanthus tricolor","Holacanthus tricolor","rock beauty",8835550303,169625,"Holacanthus tricolor","BEAUTY, ROCK",NA,169625,"Pomacanthidae","Holacanthus tricolor","Rock Beauty"
+"Roughtongue Bass","Holanthias martinicensis",NA,NA,NA,NA,"Holanthias martinicensis","BASS, ROUGHTONGUE",NA,643155,NA,NA,NA
+"Squirrelfish Family","Holocentridae","Holocentridae","squirrelfish family",8810080000,166170,"Holocentridae","SQUIRRELFISHES",4120,166170,NA,NA,NA
+"Squirrelfish","Holocentrus adscensionis","Holocentrus adscensionis","squirrelfish",8810080101,166172,NA,NA,NA,NA,"Holocentridae","Holocentrus adscensionis","Squirrelfish"
+"Deepwater Squirrelfish","Holocentrus bullisi","Holocentrus bullisi","deepwater squirrelfish",8810080102,166178,NA,NA,NA,NA,NA,NA,NA
+"Reef Squirrelfish","Holocentrus coruscus","Holocentrus coruscus","reef squirrelfish",8810080104,166180,NA,NA,NA,NA,NA,NA,NA
+"Longjaw Squirrelfish","Holocentrus marianus","Holocentrus marianus","longjaw squirrelfish",8810080105,166175,NA,NA,NA,NA,NA,NA,NA
+"Longspine Squirrelfish","Holocentrus rufus","Holocentrus rufus","longspine squirrelfish",8810080103,166173,NA,NA,NA,NA,"Holocentridae","Holocentrus rufus","Longspine Squirrelfish"
+"Squirrelfish Genus","Holocentrus spp.","Holocentrus spp.","squirrelfish genus",8810080100,166171,NA,NA,NA,NA,NA,NA,NA
+"Dusky Squirrelfish","Holocentrus vexillarius","Holocentrus vexillarius","dusky squirrelfish",8810080106,166184,NA,NA,NA,NA,NA,NA,NA
+"Florida Sea Cucumber","Holothuria floridana",NA,NA,NA,NA,"Holothuria floridana","CUCUMBER, FLORIDA SEA",NA,158323,NA,NA,NA
+"Donkey Dung Sea Cucumber","Holothuria mexicana",NA,NA,NA,NA,"Holothuria mexicana","CUCUMBER, DONKEY DUNG SEA",NA,158330,NA,NA,NA
+"Other Sea Cucumbers","Holothuriidae",NA,NA,NA,NA,"Holothuriidae","CUCUMBERS, OTHER SEA",NA,158309,NA,NA,NA
+"Sea Cucumbers","Holothuroidea",NA,NA,NA,NA,"Holothuroidea","CUCUMBERS, SEA",NA,158140,NA,NA,NA
+"American Lobster","Homarus americanus",NA,NA,NA,NA,"Homarus americanus","LOBSTER, AMERICAN",7270,97314,NA,NA,NA
+"Freckled Pike-Conger","Hoplunnis macrurus","Hoplunnis macrurus","freckled pike-conger",8741080102,161291,NA,NA,NA,NA,NA,NA,NA
+"Hydralike Animals","Hydrozoa",NA,NA,NA,NA,"Hydrozoa","ANIMALS, HYDRALIKE",NA,48739,NA,NA,NA
+"Black Driftfish","Hyperoglyphe bythites","Hyperoglyphe bythites","black driftfish",8851010202,172513,"Hyperoglyphe bythites","DRIFTFISH, BLACK",192,172513,"Centrolophidae","Hyperoglyphe bythites","Black Driftfish"
+"Barrelfish","Hyperoglyphe perciformis","Hyperoglyphe perciformis","barrelfish",8851010201,172512,"Hyperoglyphe perciformis","BARRELFISH",193,172512,"Centrolophidae","Hyperoglyphe perciformis","Barrelfish"
+"Oyster Blenny","Hypleurochilus aequipinnis","Hypleurochilus aequipinnis","oyster blenny",8842010502,171199,NA,NA,NA,NA,NA,NA,NA
+"Barred Blenny","Hypleurochilus bermudensis",NA,NA,NA,NA,"Hypleurochilus bermudensis","BLENNY, BARRED",NA,171200,"Blenniidae","Hypleurochilus bermudensis","Barred Blenny"
+"Crested Blenny","Hypleurochilus geminatus","Hypleurochilus geminatus","crested blenny",8842010501,171198,NA,NA,NA,NA,"Blenniidae","Hypleurochilus geminatus","Crested Blenny"
+"Hypogastrura Glancei","Hypogastrura glancei","Hypogastrura glancei","hypogastrura glancei",6209060148,100000,NA,NA,NA,NA,NA,NA,NA
+"Silver Carp","Hypophthalmichthys molitrix","Hypophthalmichthys molitrix","Silver Carp",8776015601,163691,"Hypophthalmichthys molitrix","CARP, SILVER",NA,163691,"Xenocyprididae","Hypophthalmichthys molitrix","Silver Carp"
+"Bighead Carp","Hypophthalmichthys nobilis",NA,NA,NA,NA,"Hypophthalmichthys nobilis","CARP, BIGHEAD",NA,163692,"Xenocyprididae","Hypophthalmichthys nobilis","Bighead Carp"
+"Blue Hamlet","Hypoplectrus gemma","Hypoplectrus gemma","blue hamlet",8835021304,167809,NA,NA,NA,NA,"Serranidae","Hypoplectrus gemma","Blue Hamlet"
+"Barred Hamlet","Hypoplectrus puella",NA,NA,NA,NA,"Hypoplectrus puella","HAMLET, BARRED",NA,167813,"Serranidae","Hypoplectrus puella","Barred Hamlet"
+"Butter Hamlet","Hypoplectrus unicolor","Hypoplectrus unicolor","butter hamlet",8835021301,167806,"Hypoplectrus unicolor","HAMLET, BUTTER",NA,167806,"Serranidae","Hypoplectrus unicolor","Butter Hamlet"
+"Silverstripe Halfbeak","Hyporhamphus unifasciatus","Hyporhamphus unifasciatus","silverstripe halfbeak",8803010301,165474,NA,NA,NA,NA,"Hemiramphidae","Hyporhamphus unifasciatus","Atlantic Silverstripe Halfbeak . pajarito blanco del Atlántico"
+"Florida Regal Doris","Hypselodoris edenticulata",NA,NA,NA,NA,"Hypselodoris edenticulata","DORIS, FLORIDA REGAL",NA,78255,NA,NA,NA
+"Feather Blenny","Hypsoblennius hentz","Hypsoblennius hentz","feather blenny",8842010201,171156,NA,NA,NA,NA,"Blenniidae","Hypsoblennius hentz","Feather Blenny"
+"Twohorn Sculpin","Icelus bicornis","Icelus bicornis","twohorn sculpin",8831010101,167188,NA,NA,NA,NA,"Psychrolutidae","Icelus bicornis","Twohorn Sculpin"
+"Freshwater Catfish Family","Ictaluridae","Ictaluridae","freshwater catfish family",8777020000,163995,NA,NA,NA,NA,NA,NA,NA
+"Channel Catfishes","Ictalurus",NA,NA,NA,NA,"Ictalurus","CATFISHES, CHANNEL",661,163996,NA,NA,NA
+"Forktail Catfishes","Ictalurus",NA,NA,NA,NA,"Ictalurus","CATFISHES, FORKTAIL",660,163996,NA,NA,NA
+"Blue Catfish","Ictalurus furcatus","Ictalurus furcatus","blue catfish",8777020102,163997,"Ictalurus furcatus","CATFISH, BLUE",662,163997,"Ictaluridae","Ictalurus furcatus","Blue Catfish"
+"Channel Catfish","Ictalurus punctatus","Ictalurus punctatus","channel catfish",8777020105,163998,"Ictalurus punctatus","CATFISH, CHANNEL",663,163998,"Ictaluridae","Ictalurus punctatus","Channel Catfish"
+"Freshwater Catfish Genus","Ictalurus spp.","Ictalurus spp.","freshwater catfish genus",8777020100,163996,NA,NA,NA,NA,NA,NA,NA
+"Buffalo Fishes","Ictiobus",NA,NA,NA,NA,"Ictiobus","FISHES, BUFFALO",420,163954,NA,NA,NA
+"Smallmouth Buffalo","Ictiobus bubalus","Ictiobus bubalus","smallmouth buffalo",8776040701,163955,"Ictiobus bubalus","BUFFALO, SMALLMOUTH",NA,163955,"Catostomidae","Ictiobus bubalus","Smallmouth Buffalo"
+"Bigmouth Buffalo","Ictiobus cyprinellus","Ictiobus cyprinellus","bigmouth buffalo",8776040702,163956,NA,NA,NA,NA,"Catostomidae","Ictiobus cyprinellus","Bigmouth Buffalo"
+"Cookiecutter Shark","Isistius brasiliensis",NA,NA,NA,NA,"Isistius brasiliensis","SHARK, COOKIECUTTER",3572,160683,"Dalatiidae","Isistius brasiliensis","Cookiecutter Shark"
+"Four-Sided Sea Cucumber","Isostichopus badionotus",NA,NA,NA,NA,"Isostichopus badionotus","CUCUMBER, FOUR-SIDED SEA",NA,107921,NA,NA,NA
+"Black Marlin","Istiompax indica",NA,NA,NA,NA,"Istiompax indica","MARLIN, BLACK",2174,768125,"Istiophoridae","Istiompax indica","Black Marlin"
+"Billfish Family","Istiophoridae","Istiophoridae","billfish family",8850060000,172486,"Istiophoridae","MARLINS",2180,172486,NA,NA,NA
+"Sailfish","Istiophorus platypterus","Istiophorus platypterus","sailfish",8850060101,172488,"Istiophorus platypterus","SAILFISH",3026,172488,"Istiophoridae","Istiophorus platypterus","Sailfish"
+"Shortfin Mako","Isurus oxyrinchus","Isurus oxyrinchus","shortfin mako",8707040501,159924,"Isurus oxyrinchus","SHARK, MAKO, SHORTFIN",3505,159924,"Lamnidae","Isurus oxyrinchus","Shortfin Mako"
+"Longfin Mako Shark","Isurus paucus",NA,NA,NA,NA,"Isurus paucus","SHARK, MAKO, LONGFIN",3502,159926,"Lamnidae","Isurus paucus","Longfin Mako"
+"Mako Shark","Isurus sp.","Isurus sp.","mako shark",8707040500,159923,NA,NA,NA,NA,NA,NA,NA
+"Purple Sea Snail","Janthinidae",NA,NA,NA,NA,"Janthinidae","SNAIL, PURPLE SEA",NA,72386,NA,NA,NA
+"White Marlin","Kajikia albida",NA,NA,NA,NA,"Kajikia albida","MARLIN, WHITE",2177,768126,"Istiophoridae","Kajikia albida","White Marlin"
+"Lancer Stargazer","Kathetostoma albigutta","Kathetostoma albigutta","lancer stargazer",8840140301,171061,NA,NA,NA,NA,"Uranoscopidae","Kathetostoma albigutta","Lancer Stargazer"
+"Skipjack Tuna","Katsuwonus pelamis","Katsuwonus pelamis","skipjack tuna",8850030101,172401,"Katsuwonus pelamis","TUNA, SKIPJACK",4654,172401,"Scombridae","Katsuwonus pelamis","Skipjack Tuna"
+"False Moray","Kaupichthys hyoproroides","Kaupichthys hyoproroides","false moray",8741040201,161152,NA,NA,NA,NA,"Chlopsidae","Kaupichthys hyoproroides","False Moray"
+"Mud Turtle","Kinosternon",NA,NA,NA,NA,"Kinosternon","TURTLE, MUD",NA,173762,NA,NA,NA
+"Sea Chub Family","Kyphosidae","Kyphosidae","sea chub family",8835510000,169503,"Kyphosidae","RUDDERFISH",2990,169503,NA,NA,NA
+"Sea Chubs","Kyphosus",NA,NA,NA,NA,"Kyphosus","CHUBS, SEA",NA,169504,NA,NA,NA
+"Yellow Chub","Kyphosus incisor","Kyphosus incisor","yellow chub",8835510101,169505,NA,NA,NA,NA,NA,NA,NA
+"Bermuda Chub","Kyphosus sectator",NA,NA,NA,NA,"Kyphosus sectator","CHUB, BERMUDA",NA,645471,NA,NA,NA
+"Bermuda Chub","Kyphosus sectatrix","Kyphosus sectatrix","bermuda chub",8835510102,645471,NA,NA,NA,NA,"Kyphosidae","Kyphosus sectatrix","Bermuda Chub"
+"Sea Chub Genus","Kyphosus spp.","Kyphosus spp.","sea chub genus",8835510100,169504,NA,NA,NA,NA,NA,NA,NA
+"Wrasse Family","Labridae","Labridae","wrasse family",8839010000,170477,"Labridae","WRASSE, OTHER",NA,170477,NA,NA,NA
+"Mimic Blenny","Labrisomus guppyi","Labrisomus guppyi","mimic blenny",8842090304,171412,NA,NA,NA,NA,NA,NA,NA
+"Downy Blenny","Labrisomus kalisherae","Labrisomus kalisherae","downy blenny",8842090308,171416,NA,NA,NA,NA,NA,NA,NA
+"Hairy Blenny","Labrisomus nuchipinnis","Labrisomus nuchipinnis","hairy blenny",8842090307,171415,"Labrisomus nuchipinnis","BLENNY, HAIRY",NA,171415,"Labrisomidae","Labrisomus nuchipinnis","Hairy Blenny"
+"Hogfish","Lachnolaimus maximus","Lachnolaimus maximus","hogfish",8839010901,170566,"Lachnolaimus maximus","HOGFISH",1790,170566,"Labridae","Lachnolaimus maximus","Hogfish"
+"Three-Angled Trunkfishes","Lactophrys",NA,NA,NA,NA,"Lactophrys","TRUNKFISHES, THREE-ANGLED",NA,173236,NA,NA,NA
+"Spotted Trunkfish","Lactophrys bicaudalis","Lactophrys bicaudalis","spotted trunkfish",8860030102,173238,"Lactophrys bicaudalis","TRUNKFISH, SPOTTED",NA,173238,"Ostraciidae","Lactophrys bicaudalis","Spotted Trunkfish"
+"Honeycomb Cowfish","Lactophrys polygonia","Lactophrys polygonia","honeycomb cowfish",8860030202,173241,NA,NA,NA,NA,NA,NA,NA
+"Scrawled Cowfish","Lactophrys quadricornis","Lactophrys quadricornis","scrawled cowfish",8860030201,173240,NA,NA,NA,NA,NA,NA,NA
+"Boxfish Genus","Lactophrys spp.","Lactophrys spp.","boxfish genus",8860030100,173236,NA,NA,NA,NA,NA,NA,NA
+"Trunkfish","Lactophrys trigonus","Lactophrys trigonus","trunkfish",8860030101,173237,NA,NA,NA,NA,"Ostraciidae","Lactophrys trigonus","Trunkfish"
+"Smooth Trunkfish","Lactophrys triqueter","Lactophrys triqueter","smooth trunkfish",8860030103,173239,NA,NA,NA,NA,"Ostraciidae","Lactophrys triqueter","Smooth Trunkfish"
+"Smooth Puffer","Lagocephalus laevigatus","Lagocephalus laevigatus","smooth puffer",8861010101,173285,NA,NA,NA,NA,"Tetraodontidae","Lagocephalus laevigatus","Smooth Puffer"
+"Oceanic Puffer","Lagocephalus lagocephalus","Lagocephalus lagocephalus","oceanic puffer",8861010102,173286,NA,NA,NA,NA,"Tetraodontidae","Lagocephalus lagocephalus","Oceanic Puffer"
+"Puffer Genus Lagocephalus","Lagocephalus spp.","Lagocephalus spp.","puffer genus lagocephalus",8861010100,173284,NA,NA,NA,NA,NA,NA,NA
+"Pinfish","Lagodon rhomboides","Lagodon rhomboides","pinfish",8835430201,169187,"Lagodon rhomboides","PINFISH",2670,169187,"Sparidae","Lagodon rhomboides","Pinfish"
+"Porbeagle","Lamna nasus","Lamna nasus","porbeagle",8707040302,159911,"Lamna nasus","SHARK, PORBEAGLE",3501,159911,"Lamnidae","Lamna nasus","Porbeagle"
+"Mackerel Shark Family","Lamnidae","Lamnidae","mackerel shark family",8707040000,159901,NA,NA,NA,NA,NA,NA,NA
+"Pelagic Sharks","Lamniformes",NA,NA,NA,NA,"Lamniformes","SHARKS, PELAGIC",NA,159851,NA,NA,NA
+"Opah","Lampris guttatus",NA,NA,NA,NA,"Lampris guttatus","OPAH",2503,166326,"Lampridae","Lampris guttatus","Opah"
+"Banded Drum","Larimus fasciatus","Larimus fasciatus","banded drum",8835440501,169269,NA,NA,NA,NA,"Sciaenidae","Larimus fasciatus","Banded Drum"
+"Spot","Leiostomus xanthurus","Leiostomus xanthurus","spot",8835440401,169267,"Leiostomus xanthurus","SPOT",4060,169267,"Sciaenidae","Leiostomus xanthurus","Spot"
+"Six-Holed Keyhole Sand Dollars","Leodia",NA,NA,NA,NA,"Leodia","DOLLARS, SIX-HOLED KEYHOLE SAND",NA,158031,NA,NA,NA
+"Escolar","Lepidocybium flavobrunneum","Lepidocybium flavobrunneum","escolar",8850010301,172362,"Lepidocybium flavobrunneum","ESCOLAR",2501,172362,"Gempylidae","Lepidocybium flavobrunneum","Escolar"
+"Gar Family","Lepisosteidae","Lepisosteidae","gar family",8732010000,NA,"Lepisosteidae","GARFISHES",1330,161092,NA,NA,NA
+"Slender Gars","Lepisosteus",NA,NA,NA,NA,"Lepisosteus","GARS, SLENDER",NA,161093,NA,NA,NA
+"Spotted Gar","Lepisosteus oculatus","Lepisosteus oculatus","spotted gar",8732010102,161095,"Lepisosteus oculatus","GAR, SPOTTED",NA,161095,"Lepisosteidae","Lepisosteus oculatus","Spotted Gar"
+"Longnose Gar","Lepisosteus osseus","Lepisosteus osseus","longnose gar",8732010101,161094,"Lepisosteus osseus","GAR, LONGNOSE",NA,161094,"Lepisosteidae","Lepisosteus osseus","Longnose Gar"
+"Shortnose Gar","Lepisosteus platostomus","Lepisosteus platostomus","shortnose gar",8732010103,161096,"Lepisosteus platostomus","GAR, SHORTNOSE",NA,161096,"Lepisosteidae","Lepisosteus platostomus","Shortnose Gar"
+"Florida Gar","Lepisosteus platyrhincus","Lepisosteus platyrhincus","florida gar",8732010105,161098,NA,NA,NA,NA,"Lepisosteidae","Lepisosteus platyrhincus","Florida Gar"
+"Gar Genus","Lepisosteus spp.","Lepisosteus spp.","gar genus",8732010100,161093,NA,NA,NA,NA,NA,NA,NA
+"Redbreast Sunfish","Lepomis auritus","Lepomis auritus","redbreast sunfish",8835160501,168131,NA,NA,NA,NA,"Centrarchidae","Lepomis auritus","Redbreast Sunfish"
+"Green Sunfish","Lepomis cyanellus","Lepomis cyanellus","green sunfish",8835160502,168132,NA,NA,NA,NA,"Centrarchidae","Lepomis cyanellus","Green Sunfish"
+"Pumpkinseed","Lepomis gibbosus","Lepomis gibbosus","pumpkinseed",8835160505,168144,NA,NA,NA,NA,"Centrarchidae","Lepomis gibbosus","Pumpkinseed"
+"Bluegill","Lepomis macrochirus","Lepomis macrochirus","bluegill",8835160504,168141,"Lepomis macrochirus","BLUEGILL",NA,168141,"Centrarchidae","Lepomis macrochirus","Bluegill"
+"Redear Sunfish","Lepomis microlophus","Lepomis microlophus","redear sunfish",8835160509,168154,NA,NA,NA,NA,"Centrarchidae","Lepomis microlophus","Redear Sunfish"
+"Spotted Sunfish","Lepomis punctatus","Lepomis punctatus","spotted sunfish",8835160510,168155,NA,NA,NA,NA,"Centrarchidae","Lepomis punctatus","Spotted Sunfish"
+"Sunfish Genus","Lepomis spp.","Lepomis spp.","sunfish genus",8835160500,168130,NA,NA,NA,NA,NA,NA,NA
+"Fawn Cusk-Eel","Lepophidium profundorum","Lepophidium profundorum","fawn cusk-eel",8792010503,164831,NA,NA,NA,NA,"Ophidiidae","Lepophidium profundorum","Fawn Cusk-eel"
+"Libinia","Libinia",NA,NA,NA,NA,"Libinia","LIBINIA",NA,98453,NA,NA,NA
+"Spiny Fileclam","Lima lima",NA,NA,NA,NA,"Lima lima","FILECLAM, SPINY",NA,79820,NA,NA,NA
+"Horseshoe Crabs","Limulus",NA,NA,NA,NA,"Limulus","CRABS, HORSESHOE",NA,82702,NA,NA,NA
+"Horseshoe Crab","Limulus polyphemus",NA,NA,NA,NA,"Limulus polyphemus","CRAB, HORSESHOE",NA,82703,NA,NA,NA
+"Candy Basslet","Liopropoma carmabi",NA,NA,NA,NA,"Liopropoma carmabi","BASSLET, CANDY",NA,167827,"Epinephelidae","Liopropoma carmabi","Candy Basslet"
+"Wrasse Bass","Liopropoma eukrines","Liopropoma eukrines","wrasse bass",8835021402,167818,"Liopropoma eukrines","BASS, WRASSE",NA,167818,"Epinephelidae","Liopropoma eukrines","Wrasse Basslet"
+"Peppermint Bass","Liopropoma rubre",NA,NA,NA,NA,"Liopropoma rubre","BASS, PEPPERMINT",NA,167820,"Epinephelidae","Liopropoma rubre","Peppermint Basslet"
+"Flounders, Eelback","Liopsetta","Liopsetta","flounders, eelback",8857041000,172883,NA,NA,NA,NA,NA,NA,NA
+"Threeline Basslet","Lipogramma trilineata",NA,NA,NA,NA,"Lipogramma trilineata","BASSLET, THREELINE",NA,168014,"Grammatidae","Lipogramma trilineata","Threeline Basslet"
+"American Bullfrog","Lithobates catesbeianus",NA,NA,NA,NA,"Lithobates catesbeianus","AMERICAN BULLFROG",NA,775084,NA,NA,NA
+"Green Frog","Lithobates clamitans",NA,NA,NA,NA,"Lithobates clamitans","GREEN FROG",NA,775087,NA,NA,NA
+"Pig Frog","Lithobates grylio",NA,NA,NA,NA,"Lithobates grylio","PIG FROG",NA,775091,NA,NA,NA
+"Northern White Shrimp","Litopenaeus setiferus",NA,NA,NA,NA,"Litopenaeus setiferus","SHRIMP, NORTHERN WHITE",7340,551680,NA,NA,NA
+"Atlantic Periwinkles","Littorinidae",NA,NA,NA,NA,"Littorinidae","PERIWINKLES, ATLANTIC",NA,70394,NA,NA,NA
+"Tripletail","Lobotes surinamensis","Lobotes surinamensis","tripletail",8835380101,169007,"Lobotes surinamensis","TRIPLETAIL",4590,169007,"Lobotidae","Lobotes surinamensis","Atlantic Tripletail"
+"Loliginidae Squids","Loliginidae",NA,NA,NA,NA,"Loliginidae","SQUIDS, LOLIGINIDAE",8030,82369,NA,NA,NA
+"Longfin Loligo Squid","Loligo pealeii",NA,NA,NA,NA,"Loligo pealeii","SQUID, LONGFIN LOLIGO",8032,82372,NA,NA,NA
+"Atlantic Brief Squid","Lolliguncula brevis",NA,NA,NA,NA,"Lolliguncula brevis","SQUID, ATLANTIC BRIEF",8037,82379,NA,NA,NA
+"Goosefish, Unidentified","Lophidae","Lophidae","goosefish, unidentified",8786010000,164497,NA,NA,NA,NA,NA,NA,NA
+"Goosefish","Lophius americanus","Lophius americanus","goosefish",8786010101,164499,"Lophius americanus","GOOSEFISH",120,164499,"Lophiidae","Lophius americanus","Goosefish"
+"Tilefish","Lopholatilus chamaeleonticeps","Lopholatilus chamaeleonticeps","tilefish",8835220201,168546,"Lopholatilus chamaeleonticeps","TILEFISH, GOLDEN",4470,168546,"Malacanthidae","Lopholatilus chamaeleonticeps","Tilefish"
+"Rough Fileclam","Loxorhynchus",NA,NA,NA,NA,"Loxorhynchus","FILECLAM, ROUGH",NA,98477,NA,NA,NA
+"Rainwater Killifish","Lucania parva","Lucania parva","rainwater killifish",8804040301,165679,NA,NA,NA,NA,"Fundulidae","Lucania parva","Rainwater Killifish"
+"Star, Lined Sea","Luidia clathrata","Luidia clathrata","star, lined sea",8105010102,156868,NA,NA,NA,NA,NA,NA,NA
+"Snapper Family","Lutjanidae","Lutjanidae","snapper family",8835360000,168845,"Lutjanidae","SNAPPERS",3768,168845,NA,NA,NA
+"Mutton Snapper","Lutjanus analis","Lutjanus analis","mutton snapper",8835360103,168849,"Lutjanus analis","SNAPPER, MUTTON",3763,168849,"Lutjanidae","Lutjanus analis","Mutton Snapper"
+"Schoolmaster","Lutjanus apodus","Lutjanus apodus","schoolmaster",8835360104,168850,"Lutjanus apodus","SCHOOLMASTER",NA,168850,"Lutjanidae","Lutjanus apodus","Schoolmaster"
+"Blackfin Snapper","Lutjanus buccanella","Lutjanus buccanella","blackfin snapper",8835360106,168852,"Lutjanus buccanella","SNAPPER, BLACKFIN",3757,168852,"Lutjanidae","Lutjanus buccanella","Blackfin Snapper"
+"Red Snapper","Lutjanus campechanus","Lutjanus campechanus","red snapper",8835360107,168853,"Lutjanus campechanus","SNAPPER, RED",3764,168853,"Lutjanidae","Lutjanus campechanus","Red Snapper"
+"Cubera Snapper","Lutjanus cyanopterus","Lutjanus cyanopterus","cubera snapper",8835360101,168847,"Lutjanus cyanopterus","SNAPPER, CUBERA",NA,168847,"Lutjanidae","Lutjanus cyanopterus","Cubera Snapper"
+"Gray Snapper","Lutjanus griseus","Lutjanus griseus","gray snapper",8835360102,168848,"Lutjanus griseus","SNAPPER, GRAY",3762,168848,"Lutjanidae","Lutjanus griseus","Gray Snapper"
+"Dog Snapper","Lutjanus jocu","Lutjanus jocu","dog snapper",8835360109,168857,"Lutjanus jocu","SNAPPER, DOG",NA,168857,"Lutjanidae","Lutjanus jocu","Dog Snapper"
+"Mahogany Snapper","Lutjanus mahogoni","Lutjanus mahogoni","mahogany snapper",8835360110,168858,"Lutjanus mahogoni","SNAPPER, MAHOGANY",3772,168858,"Lutjanidae","Lutjanus mahogoni","Mahogany Snapper"
+"Caribbean Red Snapper","Lutjanus purpureus","Lutjanus purpureus","Caribbean red snapper",8835360111,168859,"Lutjanus purpureus","SNAPPER, CARIBBEAN RED",NA,168859,"Lutjanidae","Lutjanus purpureus","Caribbean Red Snapper"
+"Snapper Genus","Lutjanus spp.","Lutjanus spp.","snapper genus",8835360100,168846,NA,NA,NA,NA,NA,NA,NA
+"Lane Snapper","Lutjanus synagris","Lutjanus synagris","lane snapper",8835360112,168860,"Lutjanus synagris","SNAPPER, LANE",3761,168860,"Lutjanidae","Lutjanus synagris","Lane Snapper"
+"Silk Snapper","Lutjanus vivanus","Lutjanus vivanus","silk snapper",8835360113,168861,"Lutjanus vivanus","SNAPPER, SILK",3758,168861,"Lutjanidae","Lutjanus vivanus","Silk Snapper"
+"Cleaner Shrimp","Lysmata grabhami",NA,NA,NA,NA,"Lysmata grabhami","SHRIMP, CLEANER",NA,96896,NA,NA,NA
+"Peppermint Shrimp","Lysmata wurdemanni",NA,NA,NA,NA,"Lysmata wurdemanni","SHRIMP, PEPPERMINT",NA,96893,NA,NA,NA
+"Green Sea Urchin","Lytechinus variegatus",NA,NA,NA,NA,"Lytechinus variegatus","URCHIN, GREEN SEA",NA,157921,NA,NA,NA
+"Fw Shrimp","Macrobrachium",NA,NA,NA,NA,"Macrobrachium","SHRIMP, FW",7305,96220,NA,NA,NA
+"Sunray Venus","Macrocallista nimbosa",NA,NA,NA,NA,"Macrocallista nimbosa","VENUS, SUNRAY",7520,81579,NA,NA,NA
+"Alligator Snapping Turtle","Macroclemys temminckii",NA,NA,NA,NA,"Macroclemys temminckii","TURTLE, ALLIGATOR SNAPPING",NA,668671,NA,NA,NA
+"Ocean Pout","Macrozoarces americanus","Macrozoarces americanus","ocean pout",8793011601,630979,NA,NA,NA,NA,NA,NA,NA
+"Dicotyledons","Magnoliopsida",NA,NA,NA,NA,"Magnoliopsida","DICOTYLEDONS",NA,18063,NA,NA,NA
+"Majoidea","Majoidea",NA,NA,NA,NA,"Majoidea","MAJOIDEA",NA,206956,NA,NA,NA
+"Blue Marlin","Makaira nigricans","Makaira nigricans","blue marlin",8850060201,172491,"Makaira nigricans","MARLIN, BLUE",2179,172491,"Istiophoridae","Makaira nigricans","Blue Marlin"
+"Tilefish Family","Malacanthidae","Malacanthidae","tilefish family",8835220000,168537,"Malacanthidae","TILEFISHES",4480,168537,NA,NA,NA
+"Sand Tilefish","Malacanthus plumieri","Malacanthus plumieri","sand tilefish",8835220301,168548,"Malacanthus plumieri","TILEFISH, SAND",4478,168548,"Malacanthidae","Malacanthus plumieri","Sand Tilefish"
+"Diamondback Terrapin","Malaclemys terrapin",NA,NA,NA,NA,"Malaclemys terrapin","TERRAPIN, DIAMONDBACK",8081,173780,NA,NA,NA
+"Goldline Blenny","Malacoctenus aurolineatus","Malacoctenus aurolineatus","goldline blenny",8842090401,171420,NA,NA,NA,NA,"Labrisomidae","Malacoctenus aurolineatus","Goldline Blenny"
+"Saddled Blenny","Malacoctenus triangulatus","Malacoctenus triangulatus","saddled blenny",8842090404,171423,"Malacoctenus triangulatus","BLENNY, SADDLED",NA,171423,"Labrisomidae","Malacoctenus triangulatus","Saddled Blenny"
+"Manta","Manta birostris","Manta birostris","manta",8713080101,160992,NA,NA,NA,NA,NA,NA,NA
+"Marginella Snail","Marginellidae",NA,NA,NA,NA,"Marginellidae","SNAIL, MARGINELLA",NA,74378,NA,NA,NA
+"Washboard","Megalonaias nervosa",NA,NA,NA,NA,"Megalonaias nervosa","WASHBOARD",NA,80279,NA,NA,NA
+"Atlantic Tarpon","Megalops atlanticus","Megalops atlanticus","atlantic tarpon",8738020201,161116,NA,NA,NA,NA,"Megalopidae","Megalops atlanticus","Tarpon"
+"Melampus Snail","Melampus",NA,NA,NA,NA,"Melampus","SNAIL, MELAMPUS",NA,76456,NA,NA,NA
+"Haddock","Melanogrammus aeglefinus","Melanogrammus aeglefinus","haddock",8791031301,164744,"Melanogrammus aeglefinus","HADDOCK",1470,164744,"Gadidae","Melanogrammus aeglefinus","Haddock"
+"Black Durgon","Melichthys niger","Melichthys niger","black durgon",8860020601,173174,"Melichthys niger","DURGON, BLACK",NA,173174,"Balistidae","Melichthys niger","Black Durgon"
+"Keyhole Sand Dollars","Mellita",NA,NA,NA,NA,"Mellita","DOLLARS, KEYHOLE SAND",NA,158019,NA,NA,NA
+"Other Sand Dollars","Mellitidae",NA,NA,NA,NA,"Mellitidae","DOLLARS, OTHER SAND",NA,158018,NA,NA,NA
+"Crown Conch","Melongena corona",NA,NA,NA,NA,"Melongena corona","CONCH, CROWN",NA,74101,NA,NA,NA
+"Rough Silverside","Membras martinica","Membras martinica","rough silverside",8805020201,165989,NA,NA,NA,NA,"Atherinopsidae","Membras martinica","Rough Silverside"
+"Inland Silverside","Menidia beryllina","Menidia beryllina","inland silverside",8805020301,165993,NA,NA,NA,NA,"Atherinopsidae","Menidia beryllina","Inland Silverside"
+"Atlantic Silverside","Menidia menidia","Menidia menidia","atlantic silverside",8805020302,165994,NA,NA,NA,NA,"Atherinopsidae","Menidia menidia","Atlantic Silverside"
+"Silverside Genus","Menidia spp.","Menidia spp.","silverside genus",8805020300,165992,NA,NA,NA,NA,NA,NA,NA
+"Stone Crab","Menippe",NA,NA,NA,NA,"Menippe","CRAB, STONE",NA,98810,NA,NA,NA
+"Florida Stone Crab","Menippe mercenaria",NA,NA,NA,NA,"Menippe mercenaria","CRAB, FLORIDA STONE",7180,98811,NA,NA,NA
+"Kingfishes","Menticirrhus",NA,NA,NA,NA,"Menticirrhus","KINGFISHES",1970,169273,NA,NA,NA
+"Southern Kingfish","Menticirrhus americanus","Menticirrhus americanus","southern kingfish",8835440601,169274,"Menticirrhus americanus","KINGFISH, SOUTHERN",1961,169274,"Sciaenidae","Menticirrhus americanus","Southern Kingfish"
+"Gulf Kingfish","Menticirrhus littoralis","Menticirrhus littoralis","gulf kingfish",8835440602,169275,"Menticirrhus littoralis","KINGFISH, GULF",NA,169275,"Sciaenidae","Menticirrhus littoralis","Gulf Kingfish"
+"Northern Kingfish","Menticirrhus saxatilis","Menticirrhus saxatilis","northern kingfish",8835440603,169276,NA,NA,NA,NA,"Sciaenidae","Menticirrhus saxatilis","Northern Kingfish"
+"Kingfish Genus","Menticirrhus spp.","Menticirrhus spp.","kingfish genus",8835440600,169273,NA,NA,NA,NA,NA,NA,NA
+"Mercenaria Quahog Clams","Mercenaria",NA,NA,NA,NA,"Mercenaria","CLAMS, MERCENARIA QUAHOG",7480,81495,NA,NA,NA
+"Southern Quahog Clam","Mercenaria campechiensis",NA,NA,NA,NA,"Mercenaria campechiensis","CLAM, SOUTHERN QUAHOG",NA,81499,NA,NA,NA
+"Northern Quahog Clam","Mercenaria mercenaria",NA,NA,NA,NA,"Mercenaria mercenaria","CLAM, NORTHERN QUAHOG",NA,81496,NA,NA,NA
+"Offshore Hake","Merluccius albidus",NA,NA,NA,NA,"Merluccius albidus","HAKE, OFFSHORE",5080,164793,"Merlucciidae","Merluccius albidus","Offshore Hake"
+"Silver Hake","Merluccius bilinearis","Merluccius bilinearis","silver hake",8791040101,164791,NA,NA,NA,NA,"Merlucciidae","Merluccius bilinearis","Silver Hake"
+"Other Conch","Mesogastropoda",NA,NA,NA,NA,"Mesogastropoda","CONCH, OTHER",NA,70298,NA,NA,NA
+"False Arrow Crab","Metoporhaphis calcarata",NA,NA,NA,NA,"Metoporhaphis calcarata","CRAB, FALSE ARROW",NA,98485,NA,NA,NA
+"Atlantic Tomcod","Microgadus tomcod","Microgadus tomcod","atlantic tomcod",8791030602,164720,NA,NA,NA,NA,"Gadidae","Microgadus tomcod","Atlantic Tomcod"
+"Banded Pipefish","Micrognathus crinitus","Micrognathus crinitus","banded pipefish",8820020502,166525,NA,NA,NA,NA,NA,NA,NA
+"Clown Goby","Microgobius gulosus","Microgobius gulosus","clown goby",8847010701,171808,NA,NA,NA,NA,"Gobiidae","Microgobius gulosus","Clown Goby"
+"Whitemouth Croaker","Micropogonias furnieri","Micropogonias furnieri","whitemouth croaker",8835440704,169285,NA,NA,NA,NA,"Sciaenidae","Micropogonias furnieri","Whitemouth Croaker"
+"Atlantic Croaker","Micropogonias undulatus","Micropogonias undulatus","atlantic croaker",8835440702,169283,"Micropogonias undulatus","CROAKER, ATLANTIC",925,169283,"Sciaenidae","Micropogonias undulatus","Atlantic Croaker"
+"Smallmouth Bass","Micropterus dolomieu","Micropterus dolomieu","smallmouth bass",8835160601,168159,NA,NA,NA,NA,"Centrarchidae","Micropterus dolomieu","Smallmouth Bass"
+"Spotted Bass","Micropterus punctulatus","Micropterus punctulatus","spotted bass",8835160603,168161,NA,NA,NA,NA,"Centrarchidae","Micropterus punctulatus","Spotted Bass"
+"Largemouth Bass","Micropterus salmoides","Micropterus salmoides","largemouth bass",8835160602,168160,NA,NA,NA,NA,"Centrarchidae","Micropterus salmoides","Florida Bass"
+"Bass Genus","Micropterus spp.","Micropterus spp.","bass genus",8835160600,168158,NA,NA,NA,NA,NA,NA,NA
+"Yellowtail Damselfish","Microspathodon chrysurus","Microspathodon chrysurus","yellowtail damselfish",8835620401,170116,"Microspathodon chrysurus","DAMSELFISH, YELLOWTAIL",NA,170116,"Pomacentridae","Microspathodon chrysurus","Yellowtail Damselfish"
+"Mithraculus","Mithraculus",NA,NA,NA,NA,"Mithraculus","MITHRACULUS",NA,98605,NA,NA,NA
+"Red-Ridged Clinging Crab","Mithraculus forceps",NA,NA,NA,NA,"Mithraculus forceps","CRAB, RED-RIDGED CLINGING",NA,98610,NA,NA,NA
+"Mithraculus Ruber","Mithraculus ruber",NA,NA,NA,NA,"Mithraculus ruber","MITHRACULUS RUBER",NA,98614,NA,NA,NA
+"Green Clinging Crab","Mithraculus sculptus",NA,NA,NA,NA,"Mithraculus sculptus","CRAB, GREEN CLINGING",NA,98612,NA,NA,NA
+"Coral Spider Crabs","Mithrax",NA,NA,NA,NA,"Mithrax","CRABS, CORAL SPIDER",NA,98519,NA,NA,NA
+"Florida Miter","Mitra florida",NA,NA,NA,NA,"Mitra florida","MITER, FLORIDA",NA,74544,NA,NA,NA
+"Devil Ray","Mobula hypostoma","Mobula hypostoma","devil ray",8713080202,160997,NA,NA,NA,NA,"Mobulidae","Mobula hypostoma","Devil Ray"
+"Manta Family","Mobulidae","Mobulidae","manta family",8713080000,160990,NA,NA,NA,NA,NA,NA,NA
+"Ocean Sunfish","Mola mola","Mola mola","ocean sunfish",8861040101,173414,NA,NA,NA,NA,"Molidae","Mola mola","Ocean Sunfish"
+"Mola Family","Molidae","Molidae","mola family",8861040000,173412,NA,NA,NA,NA,NA,NA,NA
+"Filefishes","Monacanthidae",NA,NA,NA,NA,"Monacanthidae","FILEFISHES",NA,203428,NA,NA,NA
+"Filefishes","Monacanthus",NA,NA,NA,NA,"Monacanthus","FILEFISHES",NA,173178,NA,NA,NA
+"Fringed Filefish","Monacanthus ciliatus","Monacanthus ciliatus","fringed filefish",8860020701,173179,NA,NA,NA,NA,"Monacanthidae","Monacanthus ciliatus","Fringed Filefish"
+"Planehead Filefish","Monacanthus hispidus","Monacanthus hispidus","planehead filefish",8860020301,173182,NA,NA,NA,NA,NA,NA,NA
+"Slender Filefish","Monacanthus tuckeri","Monacanthus tuckeri","slender filefish",8860020702,173180,NA,NA,NA,NA,"Monacanthidae","Monacanthus tuckeri","Slender Filefish"
+"Deepwater Flounder","Monolene sessilicauda","Monolene sessilicauda","deepwater flounder",8857031204,172789,NA,NA,NA,NA,"Bothidae","Monolene sessilicauda","Deepwater Flounder"
+"White Perch","Morone americana","Morone americana","white perch",8835020101,167678,NA,NA,NA,NA,"Moronidae","Morone americana","White Perch"
+"White Bass","Morone chrysops","Morone chrysops","white bass",8835020104,167682,NA,NA,NA,NA,"Moronidae","Morone chrysops","White Bass"
+"Yellow Bass","Morone mississippiensis","Morone mississippiensis","yellow bass",8835020105,167683,NA,NA,NA,NA,"Moronidae","Morone mississippiensis","Yellow Bass"
+"Striped Bass","Morone saxatilis","Morone saxatilis","striped bass",8835020102,167680,"Morone saxatilis","BASS, STRIPED",4180,167680,"Moronidae","Morone saxatilis","Striped Bass"
+"Hybrid Striped Bass","Morone saxatilis x chrysops","Morone saxatilis x chrysops","hybrid striped bass",8835020103,167681,NA,NA,NA,NA,NA,NA,NA
+"Temperate Bass Genus","Morone spp.","Morone spp.","temperate bass genus",8835020100,167676,NA,NA,NA,NA,NA,NA,NA
+"Striped Mullet","Mugil cephalus","Mugil cephalus","striped mullet",8836010101,170335,"Mugil cephalus","MULLET, STRIPED",2341,170335,"Mugilidae","Mugil cephalus","Striped Mullet"
+"White Mullet","Mugil curema","Mugil curema","white mullet",8836010102,170336,"Mugil curema","MULLET, WHITE",2346,170336,"Mugilidae","Mugil curema","White Mullet"
+"Redeye Mullet","Mugil gaimardianus","Mugil gaimardianus","redeye mullet",8836010103,170337,NA,NA,NA,NA,NA,NA,NA
+"Fantail Mullet","Mugil gyrans","Mugil gyrans","fantail mullet",8836010105,170339,NA,NA,NA,NA,NA,NA,NA
+"Liza","Mugil liza","Mugil liza","liza",8836010104,170338,NA,NA,NA,NA,"Mugilidae","Mugil liza","Liza"
+"Mullet Genus","Mugil spp.","Mugil spp.","mullet genus",8836010100,170334,NA,NA,NA,NA,NA,NA,NA
+"Mullet Family","Mugilidae","Mugilidae","mullet family",8836010000,170333,"Mugilidae","MULLETS",2347,170333,NA,NA,NA
+"Goatfish Family","Mullidae","Mullidae","goatfish family",8835450000,169406,"Mullidae","GOATFISHES",1350,169406,NA,NA,NA
+"Yellow Goatfish","Mulloidichthys martinicus","Mulloidichthys martinicus","yellow goatfish",8835450101,169408,"Mulloidichthys martinicus","GOATFISH, YELLOW",NA,169408,"Mullidae","Mulloidichthys martinicus","Yellow Goatfish"
+"Red Goatfish","Mullus auratus","Mullus auratus","red goatfish",8835450201,169417,NA,NA,NA,NA,"Mullidae","Mullus auratus","Red Goatfish"
+"Reticulate Moray","Muraena retifera","Muraena retifera","reticulate moray",8741050502,161240,NA,NA,NA,NA,"Muraenidae","Muraena retifera","Reticulate Moray"
+"Moray Family","Muraenidae","Muraenidae","moray family",8741050000,161160,"Muraenidae","EEL, MORAYS",1143,161160,NA,NA,NA
+"Murex Snail","Muricidae",NA,NA,NA,NA,"Muricidae","SNAIL, MUREX",NA,73236,NA,NA,NA
+"Smooth Dogfish","Mustelus canis","Mustelus canis","smooth dogfish",8708020401,160230,"Mustelus canis","DOGFISH, SMOOTH",3511,160230,"Triakidae","Mustelus canis","Smooth Dogfish"
+"Florida Smoothhound","Mustelus norrisi","Mustelus norrisi","florida smoothhound",8708020403,160234,"Mustelus norrisi","SHARK, SMOOTHHOUND, FLORIDA",NA,160234,"Triakidae","Mustelus norrisi","Florida Smoothhound"
+"Smoothhound Genus","Mustelus spp.","Mustelus spp.","smoothhound genus",8708020400,160226,NA,NA,NA,NA,NA,NA,NA
+"Black Grouper","Mycteroperca bonaci","Mycteroperca bonaci","black grouper",8835020502,167760,"Mycteroperca bonaci","GROUPER, BLACK",1422,167760,"Epinephelidae","Mycteroperca bonaci","Black Grouper"
+"Yellowmouth Grouper","Mycteroperca interstitialis","Mycteroperca interstitialis","yellowmouth grouper",8835020504,167762,"Mycteroperca interstitialis","GROUPER, YELLOWMOUTH",1425,167762,"Epinephelidae","Mycteroperca interstitialis","Yellowmouth Grouper"
+"Gag","Mycteroperca microlepis","Mycteroperca microlepis","gag",8835020501,167759,"Mycteroperca microlepis","GROUPER, GAG",1423,167759,"Epinephelidae","Mycteroperca microlepis","Gag"
+"Scamp","Mycteroperca phenax","Mycteroperca phenax","scamp",8835020505,167763,"Mycteroperca phenax","SCAMP",1424,167763,"Epinephelidae","Mycteroperca phenax","Scamp"
+"Comb Grouper","Mycteroperca rubra","Mycteroperca rubra","comb grouper",8835020510,167768,NA,NA,NA,NA,NA,NA,NA
+"Grouper Genus Mycteroperca","Mycteroperca spp.","Mycteroperca spp.","grouper genus Mycteroperca",8835020500,167758,NA,NA,NA,NA,NA,NA,NA
+"Tiger Grouper","Mycteroperca tigris","Mycteroperca tigris","tiger grouper",8835020550,167767,"Mycteroperca tigris","GROUPER, TIGER",NA,167767,"Epinephelidae","Mycteroperca tigris","Tiger Grouper"
+"Yellowfin Grouper","Mycteroperca venenosa","Mycteroperca venenosa","yellowfin grouper",8835020506,167764,"Mycteroperca venenosa","GROUPER, YELLOWFIN",NA,167764,"Epinephelidae","Mycteroperca venenosa","Yellowfin Grouper"
+"Eagle Ray Family","Myliobatidae","Myliobatidae","eagle ray family",8713070000,160976,"Myliobatidae","RAYS, EAGLE",NA,160976,NA,NA,NA
+"Bat Ray","Myliobatis californica",NA,NA,NA,NA,"Myliobatis californica","RAY, BAT",NA,160981,"Myliobatidae","Myliobatis californica","Bat Ray"
+"Bullnose Ray","Myliobatis freminvillei","Myliobatis freminvillei","bullnose ray",8713070201,160980,NA,NA,NA,NA,"Myliobatidae","Myliobatis freminvillei","Bullnose Ray"
+"Southern Eagle Ray","Myliobatis goodei","Myliobatis goodei","southern eagle ray",8713070203,160982,NA,NA,NA,NA,"Myliobatidae","Myliobatis goodei","Southern Eagle Ray"
+"Grubby","Myoxocephalus aenaeus","Myoxocephalus aenaeus","grubby",8831022210,167321,NA,NA,NA,NA,"Psychrolutidae","Myoxocephalus aenaeus","Grubby"
+"Longhorn Sculpin","Myoxocephalus octodecemspinosu","Myoxocephalus octodecemspinosu","longhorn sculpin",8831022209,167320,NA,NA,NA,NA,NA,NA,NA
+"Shorthorn Sculpin","Myoxocephalus scorpius","Myoxocephalus scorpius","shorthorn sculpin",8831022207,167318,NA,NA,NA,NA,"Psychrolutidae","Myoxocephalus scorpius","Shorthorn Sculpin"
+"Sharptail Eel","Myrichthys breviceps","Myrichthys breviceps","sharptail eel",8741130703,161449,"Myrichthys breviceps","EEL, SHARPTAIL",NA,161449,"Ophichthidae","Myrichthys breviceps","Sharptail Eel"
+"Goldspotted Eel","Myrichthys ocellatus","Myrichthys ocellatus","goldspotted eel",8741130701,161450,"Myrichthys ocellatus","EEL, GOLDSPOTTED",NA,161450,"Ophichthidae","Myrichthys ocellatus","Goldspotted Eel"
+"Blackbar Soldierfish","Myripristis jacobus","Myripristis jacobus","blackbar soldierfish",8810080201,166211,"Myripristis jacobus","SOLDIERFISH, BLACKBAR",NA,166211,"Holocentridae","Myripristis jacobus","Blackbar Soldierfish"
+"Speckled Worm Eel","Myrophis punctatus","Myrophis punctatus","speckled worm eel",8741130802,161453,"Myrophis punctatus","EEL, SPECKLED WORM",NA,161453,"Ophichthidae","Myrophis punctatus","Speckled Worm Eel"
+"Mytilidae","Mytilidae",NA,NA,NA,NA,"Mytilidae","MYTILIDAE",NA,79451,NA,NA,NA
+"Hagfishes","Myxinidae",NA,NA,NA,NA,"Myxinidae","HAGFISHES",1500,159753,NA,NA,NA
+"Lesser Electric Ray","Narcine brasiliensis","Narcine brasiliensis","lesser electric ray",8713030401,160844,"Narcine brasiliensis","RAY, LESSER ELECTRIC",NA,160844,NA,NA,NA
+"Nassarius","Nassarius",NA,NA,NA,NA,"Nassarius","NASSARIUS",NA,74103,NA,NA,NA
+"Eastern Mudsnail","Nassarius obsoletus",NA,NA,NA,NA,"Nassarius obsoletus","MUDSNAIL, EASTERN",NA,74111,NA,NA,NA
+"Bruised Nassa","Nassarius vibex",NA,NA,NA,NA,"Nassarius vibex","NASSA, BRUISED",NA,74107,NA,NA,NA
+"Moon Snail","Naticidae",NA,NA,NA,NA,"Naticidae","SNAIL, MOON",NA,72878,NA,NA,NA
+"Pilotfish","Naucrates ductor","Naucrates ductor","pilotfish",8835281501,168742,"Naucrates ductor","PILOTFISH",NA,168742,"Carangidae","Naucrates ductor","Pilotfish"
+"Lemon Shark","Negaprion brevirostris","Negaprion brevirostris","lemon shark",8708020801,160433,"Negaprion brevirostris","SHARK, LEMON",3517,160433,"Carcharhinidae","Negaprion brevirostris","Lemon Shark"
+"Ridged Eel","Neoconger mucronatus","Neoconger mucronatus","ridged eel",8741020201,161143,NA,NA,NA,NA,"Moringuidae","Neoconger mucronatus","Ridged Eel"
+"Spinycheek Scorpionfish","Neomerinthe hemingwayi","Neomerinthe hemingwayi","spinycheek scorpionfish",8826010402,166794,"Neomerinthe hemingwayi","SCORPIONFISH, SPINYCHEEK",3263,166794,"Scorpaenidae","Neomerinthe hemingwayi","Spinycheek Scorpionfish"
+"Nerites Snail","Neritidae",NA,NA,NA,NA,"Neritidae","SNAIL, NERITES",NA,70159,NA,NA,NA
+"Redbelly Water Snake","Nerodia erythrogaster",NA,NA,NA,NA,"Nerodia erythrogaster","REDBELLY WATER SNAKE",NA,174244,NA,NA,NA
+"Southern Water Snake","Nerodia fasciata",NA,NA,NA,NA,"Nerodia fasciata","SOUTHERN WATER SNAKE",NA,174248,NA,NA,NA
+"Diamondback Water Snake","Nerodia rhombifer",NA,NA,NA,NA,"Nerodia rhombifer","DIAMONDBACK WATER SNAKE",NA,563904,NA,NA,NA
+"Shark Eye","Neverita duplicata",NA,NA,NA,NA,"Neverita duplicata","EYE, SHARK",NA,72961,NA,NA,NA
+"Emerald Parrotfish","Nicholsina usta","Nicholsina usta","emerald parrotfish",8839030301,170860,NA,NA,NA,NA,"Labridae","Nicholsina usta","Emerald Parrotfish"
+"Lions-Paw Scallop","Nodipecten nodosus",NA,NA,NA,NA,"Nodipecten nodosus","SCALLOP, LIONS-PAW",NA,79771,NA,NA,NA
+"Driftfishes","Nomeidae","Nomeidae","driftfishes",8851020000,172535,NA,NA,NA,NA,NA,NA,NA
+"Spiny Eel","Notacanthus chemnitzi","Notacanthus chemnitzi","spiny eel",8743030301,161690,NA,NA,NA,NA,NA,NA,NA
+"Golden Shiner","Notemigonus crysoleucas","Notemigonus crysoleucas","golden shiner",8776010601,163368,NA,NA,NA,NA,"Leuciscidae","Notemigonus crysoleucas","Golden Shiner"
+"Nudibranchs","Nudibranchia",NA,NA,NA,NA,"Nudibranchia","NUDIBRANCHS",NA,78156,NA,NA,NA
+"Octopuses","Octopodidae",NA,NA,NA,NA,"Octopodidae","OCTOPUSES",7860,82590,NA,NA,NA
+"Caribbean Reef Octopus","Octopus briareus",NA,NA,NA,NA,"Octopus briareus","OCTOPUS, CARIBBEAN REEF",NA,82610,NA,NA,NA
+"Atlantic Pygmy Octopus","Octopus joubini",NA,NA,NA,NA,"Octopus joubini","OCTOPUS, ATLANTIC PYGMY",NA,82607,NA,NA,NA
+"Atlantic White-Spotted Octopus","Octopus macropus",NA,NA,NA,NA,"Octopus macropus","OCTOPUS, ATLANTIC WHITE-SPOTTED",NA,82611,NA,NA,NA
+"Common Octopus","Octopus vulgaris",NA,NA,NA,NA,"Octopus vulgaris","OCTOPUS, COMMON",NA,82603,NA,NA,NA
+"Yellowtail Snapper","Ocyurus chrysurus","Ocyurus chrysurus","yellowtail snapper",8835360401,168907,"Ocyurus chrysurus","SNAPPER, YELLOWTAIL",3767,168907,"Lutjanidae","Ocyurus chrysurus","Yellowtail Snapper"
+"Sand Tiger Family","Odontaspididae","Odontaspididae","sand tiger family",8707030000,159875,NA,NA,NA,NA,NA,NA,NA
+"Sand Tiger","Odontaspis taurus","Odontaspis taurus","sand tiger",8707030101,159888,NA,NA,NA,NA,NA,NA,NA
+"Reef Croaker","Odontoscion dentex","Odontoscion dentex","reef croaker",8835441301,169325,NA,NA,NA,NA,"Sciaenidae","Odontoscion dentex","Reef Croaker"
+"Batfish Family","Ogcocephalidae","Ogcocephalidae","batfish family",8787040000,164573,NA,NA,NA,NA,NA,NA,NA
+"Longnose Batfish","Ogcocephalus corniger","Ogcocephalus corniger","longnose batfish",8787040101,164575,NA,NA,NA,NA,"Ogcocephalidae","Ogcocephalus corniger","Longnose Batfish"
+"Polka-Dot Batfish","Ogcocephalus radiatus","Ogcocephalus radiatus","polka-dot batfish",8787040106,164579,NA,NA,NA,NA,NA,NA,NA
+"Key Brotula","Ogilbia cayorum",NA,NA,NA,NA,"Ogilbia cayorum","BROTULA, KEY",NA,164966,"Dinematichthyidae","Ogilbia cayorum","Key Brotula"
+"Leatherjack","Oligoplites saurus","Oligoplites saurus","leatherjack",8835280501,168673,"Oligoplites saurus","LEATHERJACK",NA,168673,"Carangidae","Oligoplites saurus","Leatherjack"
+"Olive Snail","Olividae",NA,NA,NA,NA,"Olividae","SNAIL, OLIVE",NA,74222,NA,NA,NA
+"Rainbow Trout","Oncorhynchus mykiss","Oncorhynchus mykiss","rainbow trout",8755010302,161989,NA,NA,NA,NA,"Salmonidae","Oncorhynchus mykiss","Rainbow Trout"
+"Rough Green Snake","Opheodrys aestivus",NA,NA,NA,NA,"Opheodrys aestivus","ROUGH GREEN SNAKE",NA,174172,NA,NA,NA
+"Snake Eel Family","Ophichthidae","Ophichthidae","snake eel family",8741130000,161419,"Ophichthidae","EELS, SNAKE",1137,161419,NA,NA,NA
+"Shrimp Eel","Ophichthus gomesi","Ophichthus gomesi","shrimp eel",8741131001,161462,NA,NA,NA,NA,NA,NA,NA
+"Spotted Snake Eel","Ophichthus ophis","Ophichthus ophis","spotted snake eel",8741131004,161465,NA,NA,NA,NA,"Ophichthidae","Ophichthus ophis","Spotted Snake Eel"
+"Palespotted Eel","Ophichthus puncticeps","Ophichthus puncticeps","palespotted eel",8741131003,161464,NA,NA,NA,NA,"Ophichthidae","Ophichthus puncticeps","Palespotted Eel"
+"King Snake Eel","Ophichthus rex","Ophichthus rex","king snake eel",8741131009,161472,NA,NA,NA,NA,"Ophichthidae","Ophichthus rex","King Snake Eel"
+"Banded Shrimp Eel","Ophichthus spp.","Ophichthus spp.","banded shrimp eel",8741131000,161458,NA,NA,NA,NA,NA,NA,NA
+"Cusk-Eel Family","Ophidiidae","Ophidiidae","cusk-eel family",8792010000,164807,"Ophidiidae","EELS, CUSK",NA,164807,NA,NA,NA
+"Ophidiiformes","Ophidiiformes",NA,NA,NA,NA,"Ophidiiformes","OPHIDIIFORMES",NA,553139,NA,NA,NA
+"Blotched Cusk-Eel","Ophidion grayi","Ophidion grayi","blotched cusk-eel",8792010602,164841,NA,NA,NA,NA,"Ophidiidae","Ophidion grayi","Blotched Cusk-eel"
+"Bank Cusk-Eel","Ophidion holbrooki","Ophidion holbrooki","bank cusk-eel",8792010603,164842,NA,NA,NA,NA,NA,NA,NA
+"Striped Cusk-Eel","Ophidion marginatum","Ophidion marginatum","striped cusk-eel",8792010901,164883,NA,NA,NA,NA,"Ophidiidae","Ophidion marginatum","Striped Cusk-eel"
+"Redlip Blenny","Ophioblennius atlanticus",NA,NA,NA,NA,"Ophioblennius atlanticus","BLENNY, REDLIP",NA,171203,NA,NA,NA
+"Black Brittle Star","Ophiocoma echinata",NA,NA,NA,NA,"Ophiocoma echinata","STAR, BLACK BRITTLE",NA,157486,NA,NA,NA
+"Serpent Brittle Star","Ophioderma brevispinum",NA,NA,NA,NA,"Ophioderma brevispinum","STAR, SERPENT BRITTLE",NA,157520,NA,NA,NA
+"Scaly Brittle Star","Ophioderma squamosissimum",NA,NA,NA,NA,"Ophioderma squamosissimum","STAR, SCALY BRITTLE",NA,157518,NA,NA,NA
+"Brittle Stars","Ophiuroidea",NA,NA,NA,NA,"Ophiuroidea","STARS, BRITTLE",NA,157325,NA,NA,NA
+"Atlantic Thread Herring","Opisthonema oglinum","Opisthonema oglinum","atlantic thread herring",8747010701,161748,"Opisthonema oglinum","HERRING, ATLANTIC THREAD",1687,161748,"Dorosomatidae","Opisthonema oglinum","Atlantic Thread Herring"
+"Jawfish Family","Opistognathidae","Opistognathidae","jawfish family",8840020000,170920,"Opistognathidae","JAWFISHES",NA,170920,NA,NA,NA
+"Spotfin Jawfishes","Opistognathus",NA,NA,NA,NA,"Opistognathus","JAWFISHES, SPOTFIN",NA,170925,NA,NA,NA
+"Yellowhead Jawfish","Opistognathus aurifrons",NA,NA,NA,NA,"Opistognathus aurifrons","JAWFISH, YELLOWHEAD",NA,170928,"Opistognathidae","Opistognathus aurifrons","Yellowhead Jawfish"
+"Spotfin Jawfish","Opistognathus macrognathus","Opistognathus macrognathus","spotfin jawfish",8840020206,170931,NA,NA,NA,NA,"Opistognathidae","Opistognathus macrognathus","Banded Jawfish"
+"Mottled Jawfish","Opistognathus maxillosus","Opistognathus maxillosus","mottled jawfish",8840020202,170927,NA,NA,NA,NA,"Opistognathidae","Opistognathus maxillosus","Mottled Jawfish"
+"Dusky Jawfish","Opistognathus whitehursti",NA,NA,NA,NA,"Opistognathus whitehursti","JAWFISH, DUSKY",NA,170932,"Opistognathidae","Opistognathus whitehursti","Dusky Jawfish"
+"Gulf Toadfish","Opsanus beta","Opsanus beta","gulf toadfish",8783010202,164424,NA,NA,NA,NA,"Batrachoididae","Opsanus beta","Gulf Toadfish"
+"Leopard Toadfish","Opsanus pardus","Opsanus pardus","leopard toadfish",8783010203,164425,NA,NA,NA,NA,"Batrachoididae","Opsanus pardus","Leopard Toadfish"
+"Toadfish Genus","Opsanus spp.","Opsanus spp.","toadfish genus",8783010200,164422,NA,NA,NA,NA,NA,NA,NA
+"Oyster Toadfish","Opsanus tau","Opsanus tau","oyster toadfish",8783010201,164423,NA,NA,NA,NA,"Batrachoididae","Opsanus tau","Oyster Toadfish"
+"Cushioned Star","Oreaster reticulatus",NA,NA,NA,NA,"Oreaster reticulatus","STAR, CUSHIONED",NA,157043,NA,NA,NA
+"Orectoderus Montanus","Orectoderus montanus",NA,NA,NA,NA,"Orectoderus montanus","ORECTODERUS MONTANUS",NA,106318,NA,NA,NA
+"Orectolobidae Shark Family","Orectolobidae","Orectolobidae","Orectolobidae shark family",8707020000,159859,NA,NA,NA,NA,NA,NA,NA
+"Blue Tilapia","Oreochromis aureus","Oreochromis aureus","blue tilapia",8835610401,169810,NA,NA,NA,NA,"Cichlidae","Oreochromis aureus","Blue Tilapia"
+"Blue Tilapia Genus","Oreochromis spp.","Oreochromis spp.","blue tilapia genus",8835614000,170014,NA,NA,NA,NA,NA,NA,NA
+"Sacramento Blackfish","Orthodon microlepidotus",NA,NA,NA,NA,"Orthodon microlepidotus","BLACKFISH, SACRAMENTO",194,163589,"Leuciscidae","Orthodon microlepidotus","Sacramento Blackfish"
+"Pigfish","Orthopristis chrysoptera","Orthopristis chrysoptera","pigfish",8835400201,169077,"Orthopristis chrysoptera","PIGFISH",2580,169077,"Haemulidae","Orthopristis chrysoptera","Pigfish"
+"Smelt Family","Osmeridae","Osmeridae","smelt family",8755030000,162028,NA,NA,NA,NA,NA,NA,NA
+"Rainbow Smelt","Osmerus mordax","Osmerus mordax","rainbow smelt",8755030302,162041,NA,NA,NA,NA,"Osmeridae","Osmerus mordax","Rainbow Smelt"
+"Bigeye Soldierfish","Ostichthys trachypoma","Ostichthys trachypoma","bigeye soldierfish",8810080301,166240,NA,NA,NA,NA,"Holocentridae","Ostichthys trachypoma","Bigeye Soldierfish"
+"Boxfishes","Ostraciidae",NA,NA,NA,NA,"Ostraciidae","BOXFISHES",NA,173235,NA,NA,NA
+"Sleeper Cusk-Eel","Otophidium dormitator","Otophidium dormitator","sleeper cusk-eel",8792010703,164862,NA,NA,NA,NA,"Ophidiidae","Otophidium dormitator","Sleeper Cusk-eel"
+"Red Porgy","Pagrus pagrus","Pagrus pagrus","red porgy",8835430602,169207,"Pagrus pagrus","PORGY, RED",3302,169207,"Sparidae","Pagrus pagrus","Red Porgy"
+"Red Reef Hermit","Paguristes cadenati",NA,NA,NA,NA,"Paguristes cadenati","HERMIT, RED REEF",NA,98178,NA,NA,NA
+"Paguristes Erythrops","Paguristes erythrops",NA,NA,NA,NA,"Paguristes erythrops","PAGURISTES ERYTHROPS",NA,98170,NA,NA,NA
+"Paguristes Puncticeps","Paguristes puncticeps",NA,NA,NA,NA,"Paguristes puncticeps","PAGURISTES PUNCTICEPS",NA,98168,NA,NA,NA
+"Hermit Crabs","Paguroidea",NA,NA,NA,NA,"Paguroidea","CRABS, HERMIT",NA,206947,NA,NA,NA
+"Palaemonetes Shrimps","Palaemonetes",NA,NA,NA,NA,"Palaemonetes","SHRIMPS, PALAEMONETES",NA,96383,NA,NA,NA
+"Sun Zoanthid Anemone","Palythoa",NA,NA,NA,NA,"Palythoa","ANEMONE, SUN ZOANTHID",NA,52433,NA,NA,NA
+"Caribbean Spiny Lobster","Panulirus argus",NA,NA,NA,NA,"Panulirus argus","LOBSTER, CARIBBEAN SPINY",7300,97648,NA,NA,NA
+"Spotted Spiny Lobster","Panulirus guttatus",NA,NA,NA,NA,"Panulirus guttatus","LOBSTER, SPOTTED SPINY",NA,97651,NA,NA,NA
+"Banded Blenny","Paraclinus fasciatus",NA,NA,NA,NA,"Paraclinus fasciatus","BLENNY, BANDED",NA,171430,"Labrisomidae","Paraclinus fasciatus","Banded Blenny"
+"Marbled Blenny","Paraclinus marmoratus",NA,NA,NA,NA,"Paraclinus marmoratus","BLENNY, MARBLED",NA,171433,"Labrisomidae","Paraclinus marmoratus","Marbled Blenny"
+"Margintail Conger","Paraconger caudilimbatus","Paraconger caudilimbatus","margintail conger",8741120501,161369,NA,NA,NA,NA,"Congridae","Paraconger caudilimbatus","Margintail Conger"
+"Paralichthys Flounders","Paralichthys",NA,NA,NA,NA,"Paralichthys","FLOUNDERS, PARALICHTHYS",NA,172734,NA,NA,NA
+"Gulf Flounder","Paralichthys albigutta","Paralichthys albigutta","gulf flounder",8857030302,172736,"Paralichthys albigutta","FLOUNDER, GULF",NA,172736,"Paralichthyidae","Paralichthys albigutta","Gulf Flounder"
+"Summer Flounder","Paralichthys dentatus","Paralichthys dentatus","summer flounder",8857030301,172735,"Paralichthys dentatus","FLOUNDER, SUMMER",NA,172735,"Paralichthyidae","Paralichthys dentatus","Summer Flounder"
+"Southern Flounder","Paralichthys lethostigma","Paralichthys lethostigma","southern flounder",8857030304,172738,"Paralichthys lethostigma","FLOUNDER, SOUTHERN",NA,172738,"Paralichthyidae","Paralichthys lethostigma","Southern Flounder"
+"Fourspot Flounder","Paralichthys oblongus","Paralichthys oblongus","fourspot flounder",8857030305,172739,"Paralichthys oblongus","FLOUNDER, FOURSPOT",1234,172739,"Paralichthyidae","Paralichthys oblongus","Fourspot Flounder"
+"Lefteye Flounder Genus","Paralichthys spp.","Paralichthys spp.","lefteye flounder genus",8857030300,172734,NA,NA,NA,NA,NA,NA,NA
+"Broad Flounder","Paralichthys squamilentus","Paralichthys squamilentus","broad flounder",8857030306,172740,NA,NA,NA,NA,"Paralichthyidae","Paralichthys squamilentus","Broad Flounder"
+"Creole-Fish","Paranthias furcifer","Paranthias furcifer","creole-fish",8835021701,167838,"Paranthias furcifer","CREOLE-FISH",NA,167838,NA,NA,NA
+"High-Hat","Pareques acuminatus",NA,NA,NA,NA,"Pareques acuminatus","HIGH-HAT",NA,646513,"Sciaenidae","Pareques acuminatus","High-hat"
+"Blackbar Drum","Pareques iwamotoi",NA,NA,NA,NA,"Pareques iwamotoi","DRUM, BLACKBAR",NA,169323,"Sciaenidae","Pareques iwamotoi","Blackbar Drum"
+"Cubbyu","Pareques umbrosus",NA,NA,NA,NA,"Pareques umbrosus","CUBBYU",NA,169319,"Sciaenidae","Pareques umbrosus","Cubbyu"
+"Scallops","Pectinidae",NA,NA,NA,NA,"Pectinidae","SCALLOPS",NA,79611,NA,NA,NA
+"European Spadefoot Toads","Pelodytidae",NA,NA,NA,NA,"Pelodytidae","EUROPEAN SPADEFOOT TOADS",NA,208070,NA,NA,NA
+"Glassy Sweeper","Pempheris schomburgki",NA,NA,NA,NA,"Pempheris schomburgki","SWEEPER, GLASSY",NA,169472,NA,NA,NA
+"Glassy Sweeper","Pempheris schomburgkii","Pempheris schomburgkii","glassy sweeper",8835470101,169472,NA,NA,NA,NA,"Pempheridae","Pempheris schomburgkii","Glassy Sweeper"
+"Penaeoid Shrimps","Penaeoidea",NA,NA,NA,NA,"Penaeoidea","SHRIMPS, PENAEOID",7360,95601,NA,NA,NA
+"Pink-Speckled Shrimp","Penaeopsis serrata",NA,NA,NA,NA,"Penaeopsis serrata","SHRIMP, PINK-SPECKLED",7350,95759,NA,NA,NA
+"Bait Shrimps","Penaeus",NA,NA,NA,NA,"Penaeus","SHRIMPS, BAIT",NA,95603,NA,NA,NA
+"Giant Tiger Prawn","Penaeus monodon",NA,NA,NA,NA,"Penaeus monodon","PRAWN, GIANT TIGER",NA,95638,NA,NA,NA
+"Mermaid's Shaving Brush Plant","Penicillus",NA,NA,NA,NA,"Penicillus","PLANT, MERMAID'S SHAVING BRUSH",NA,6949,NA,NA,NA
+"Sea Pens/Pansies","Pennatulacea",NA,NA,NA,NA,"Pennatulacea","PENS/PANSIES, SEA",NA,52348,NA,NA,NA
+"Harvestfishes","Peprilus",NA,NA,NA,NA,"Peprilus","HARVESTFISHES",521,172564,NA,NA,NA
+"Harvestfish","Peprilus alepidotus","Peprilus alepidotus","harvestfish",8851030106,172566,NA,NA,NA,NA,NA,NA,NA
+"Gulf Butterfish","Peprilus burti","Peprilus burti","gulf butterfish",8851030104,172568,"Peprilus burti","BUTTERFISH,GULF",NA,172568,"Stromateidae","Peprilus burti","Gulf Butterfish"
+"Northern Harvestfish","Peprilus paru",NA,NA,NA,NA,"Peprilus paru","HARVESTFISH, NORTHERN",1656,172566,"Stromateidae","Peprilus paru","Harvestfish"
+"Butterfish","Peprilus triacanthus","Peprilus triacanthus","butterfish",8851030103,172567,"Peprilus triacanthus","BUTTERFISH",NA,172567,"Stromateidae","Peprilus triacanthus","Butterfish"
+"Yellow Perch","Perca flavescens","Perca flavescens","yellow perch",8835200201,168469,NA,NA,NA,NA,"Percidae","Perca flavescens","Yellow Perch"
+"Perch/Tilefish Family","Perciae","Perciae","perch/tilefish family",8835200000,168356,NA,NA,NA,NA,NA,NA,NA
+"Nimble Spray Crab","Percnon gibbesi",NA,NA,NA,NA,"Percnon gibbesi","CRAB, NIMBLE SPRAY",NA,99074,NA,NA,NA
+"Pederson Cleaner Shrimp","Periclimenes pedersoni",NA,NA,NA,NA,"Periclimenes pedersoni","SHRIMP, PEDERSON CLEANER",NA,96421,NA,NA,NA
+"Spotted Cleaner Shrimp","Periclimenes yucatanicus",NA,NA,NA,NA,"Periclimenes yucatanicus","SHRIMP, SPOTTED CLEANER",NA,96424,NA,NA,NA
+"Armored Searobin","Peristedion miniatum","Peristedion miniatum","armored searobin",8826020307,167010,NA,NA,NA,NA,"Triglidae","Peristedion miniatum","Armored Searobin"
+"Peritrechus Tristis","Peritrechus tristis",NA,NA,NA,NA,"Peritrechus tristis","Peritrechus tristis",NA,108182,NA,NA,NA
+"Perna Mussels","Perna philipsson",NA,NA,NA,NA,"Perna Philipsson","MUSSELS, PERNA",NA,567088,NA,NA,NA
+"Giant Hermit","Petrochirus diogenes",NA,NA,NA,NA,"Petrochirus diogenes","HERMIT, GIANT",NA,98200,NA,NA,NA
+"Sea Lamprey","Petromyzon marinus","Petromyzon marinus","sea lamprey",8603010301,159722,NA,NA,NA,NA,"Petromyzontidae","Petromyzon marinus","Sea Lamprey"
+"Polkadotted Hermit","Phimochirus operculatus",NA,NA,NA,NA,"Phimochirus operculatus","HERMIT, POLKADOTTED",NA,97863,NA,NA,NA
+"Red Beaded Anemone","Phymanthus crucifer",NA,NA,NA,NA,"Phymanthus crucifer","ANEMONE, RED BEADED",NA,52794,NA,NA,NA
+"Penshells","Pinnidae",NA,NA,NA,NA,"Pinnidae","PENSHELLS",NA,79578,NA,NA,NA
+"Keeltail Needlefish","Platybelone argalus","Platybelone argalus","keeltail needlefish",8803020401,165585,NA,NA,NA,NA,"Belonidae","Platybelone argalus","Keeltail Needlefish"
+"Saddle Stargazer","Platygillellus rubrocinctus","Platygillellus rubrocinctus","saddle stargazer",8840130102,171051,NA,NA,NA,NA,"Dactyloscopidae","Platygillellus rubrocinctus","Saddle Stargazer"
+"Royal Red Shrimp","Pleoticus robustus",NA,NA,NA,NA,"Pleoticus robustus","SHRIMP, ROYAL RED",7330,95966,NA,NA,NA
+"Winter Flounder","Pleuronectes americanus","Pleuronectes americanus","winter flounder",8857042001,172904,NA,NA,NA,NA,NA,NA,NA
+"Yellowtail Flounder","Pleuronectes ferrugineus","Pleuronectes ferrugineus","yellowtail flounder",8857040903,172908,NA,NA,NA,NA,NA,NA,NA
+"Smooth Flounder","Pleuronectes putnami","Pleuronectes putnami","smooth flounder",8857041003,172914,NA,NA,NA,NA,NA,NA,NA
+"Righteye Flounder Genus","Pleuronectes spp.","Pleuronectes spp.","righteye flounder genus",8857040900,172880,NA,NA,NA,NA,NA,NA,NA
+"Righteye Flounder Family","Pleuronectidae","Pleuronectidae","righteye flounder family",8857040000,172859,NA,NA,NA,NA,NA,NA,NA
+"Unidentified Flounder Or Sole","Pleuronectiformes","Pleuronectiformes","unidentified flounder or sole",8.857e+09,172707,"Pleuronectiformes","FLATFISHES",1235,172702,NA,NA,NA
+"Horse Conch","Pleuroploca gigantea",NA,NA,NA,NA,"Pleuroploca gigantea","CONCH, HORSE",NA,74187,NA,NA,NA
+"Sailfin Molly","Poecilia latipinna","Poecilia latipinna","sailfin molly",8804080201,165898,NA,NA,NA,NA,"Poeciliidae","Poecilia latipinna","Sailfin Molly"
+"Livebearer Family","Poeciliidae","Poeciliidae","livebearer family",8804080000,165876,NA,NA,NA,NA,NA,NA,NA
+"Black Drum","Pogonias cromis","Pogonias cromis","black drum",8835440801,169288,"Pogonias cromis","DRUM, BLACK",1081,169288,"Sciaenidae","Pogonias cromis","Black Drum"
+"Splittail","Pogonichthys macrolepidotus",NA,NA,NA,NA,"Pogonichthys macrolepidotus","SPLITTAIL",4030,163603,"Leuciscidae","Pogonichthys macrolepidotus","Splittail"
+"Pollock","Pollachius virens","Pollachius virens","pollock",8791030901,164727,NA,NA,NA,NA,"Gadidae","Pollachius virens","Pollock"
+"African Leaffish","Polycentropsis abbreviata",NA,NA,NA,NA,"Polycentropsis abbreviata","LEAFFISH, AFRICAN",NA,169725,NA,NA,NA
+"Marine Worm","Polychaeta",NA,NA,NA,NA,"Polychaeta","WORM, MARINE",NA,64358,NA,NA,NA
+"Atlantic Threadfin","Polydactylus octonemus","Polydactylus octonemus","atlantic threadfin",8838010101,170447,NA,NA,NA,NA,"Polynemidae","Polydactylus octonemus","Atlantic Threadfin"
+"Littlescale Threadfin","Polydactylus oligodon","Polydactylus oligodon","littlescale threadfin",8838010104,170450,NA,NA,NA,NA,"Polynemidae","Polydactylus oligodon","Littlescale Threadfin"
+"Threadfin Genus","Polydactylus spp.","Polydactylus spp.","threadfin genus",8838010100,170446,NA,NA,NA,NA,NA,NA,NA
+"Barbu","Polydactylus virginicus","Polydactylus virginicus","barbu",8838010102,170448,NA,NA,NA,NA,"Polynemidae","Polydactylus virginicus","Barbu"
+"Stout Beardfish","Polymixia nobilis","Polymixia nobilis","stout beardfish",8809010102,166127,NA,NA,NA,NA,"Polymixiidae","Polymixia nobilis","Stout Beardfish"
+"Paddlefish","Polyodon spathula",NA,NA,NA,NA,"Polyodon spathula","PADDLEFISH",2510,161088,"Polyodontidae","Polyodon spathula","Paddlefish"
+"Chitons","Polyplacophora",NA,NA,NA,NA,"Polyplacophora","CHITONS",NA,78807,NA,NA,NA
+"Wreckfish","Polyprion americanus","Polyprion americanus","wreckfish",8835022801,167914,NA,NA,NA,NA,"Polyprionidae","Polyprion americanus","Wreckfish"
+"Angelfish Family","Pomacanthidae","Pomacanthidae","angelfish family",8835550200,553237,"Pomacanthidae","ANGELFISHES",90,553237,NA,NA,NA
+"Gray Angelfish","Pomacanthus arcuatus","Pomacanthus arcuatus","gray angelfish",8835550401,169632,"Pomacanthus arcuatus","ANGELFISH, GRAY",NA,169632,"Pomacanthidae","Pomacanthus arcuatus","Gray Angelfish"
+"French Angelfish","Pomacanthus paru","Pomacanthus paru","french angelfish",8835550402,169633,"Pomacanthus paru","ANGELFISH, FRENCH",NA,169633,"Pomacanthidae","Pomacanthus paru","French Angelfish"
+"Damselfish Family","Pomacentridae","Pomacentridae","damselfish family",8835620000,170044,"Pomacentridae","DAMSELFISHES",NA,170044,NA,NA,NA
+"Dusky Damselfish","Pomacentrus fuscus","Pomacentrus fuscus","dusky damselfish",8835620501,170178,NA,NA,NA,NA,NA,NA,NA
+"Beaugregory","Pomacentrus leucostictus","Pomacentrus leucostictus","beaugregory",8835620502,615345,"Pomacentrus leucostictus","BEAUGREGORY",NA,615345,NA,NA,NA
+"Bicolor Damselfish","Pomacentrus partitus","Pomacentrus partitus","bicolor damselfish",8835620506,170188,NA,NA,NA,NA,NA,NA,NA
+"Threespot Damselfish","Pomacentrus planifrons","Pomacentrus planifrons","threespot damselfish",8835620504,170184,NA,NA,NA,NA,NA,NA,NA
+"Cocoa Damselfish","Pomacentrus variabilis","Pomacentrus variabilis","cocoa damselfish",8835620505,170186,NA,NA,NA,NA,NA,NA,NA
+"Burro Grunt","Pomadasys crocro","Pomadasys crocro","burro grunt",8835400502,169093,NA,NA,NA,NA,NA,NA,NA
+"Bluefish","Pomatomus saltatrix","Pomatomus saltatrix","bluefish",8835250101,168559,"Pomatomus saltatrix","BLUEFISH",230,168559,"Pomatomidae","Pomatomus saltatrix","Bluefish"
+"White Crappie","Pomoxis annularis","Pomoxis annularis","white crappie",8835160701,168166,NA,NA,NA,NA,"Centrarchidae","Pomoxis annularis","White Crappie"
+"Black Crappie","Pomoxis nigromaculatus","Pomoxis nigromaculatus","black crappie",8835160702,168167,NA,NA,NA,NA,"Centrarchidae","Pomoxis nigromaculatus","Black Crappie"
+"Crappie Genus","Pomoxis spp.","Pomoxis spp.","crappie genus",8835160700,168165,NA,NA,NA,NA,NA,NA,NA
+"Longsnout Scorpionfish","Pontinus castor","Pontinus castor","longsnout scorpionfish",8826010501,166799,"Pontinus castor","SCORPIONFISH, LONGSNOUT",NA,166799,"Scorpaenidae","Pontinus castor","Longsnout Scorpionfish"
+"Longspine Scorpionfish","Pontinus longispinis","Pontinus longispinis","longspine scorpionfish",8826010503,166801,NA,NA,NA,NA,"Scorpaenidae","Pontinus longispinis","Longspine Scorpionfish"
+"Highfin Scorpionfish","Pontinus rathbuni","Pontinus rathbuni","highfin scorpionfish",8826010505,166803,NA,NA,NA,NA,"Scorpaenidae","Pontinus rathbuni","Highfin Scorpionfish"
+"Spotted Porcelain Crab","Porcellana sayana",NA,NA,NA,NA,"Porcellana sayana","CRAB, SPOTTED PORCELAIN",NA,98088,NA,NA,NA
+"Porcelain Crabs","Porcellanidae",NA,NA,NA,NA,"Porcellanidae","CRABS, PORCELAIN",NA,98058,NA,NA,NA
+"Atlantic Midshipman","Porichthys plectrodon","Porichthys plectrodon","atlantic midshipman",8783010106,164419,NA,NA,NA,NA,"Batrachoididae","Porichthys plectrodon","Atlantic Midshipman"
+"Sponges","Porifera",NA,NA,NA,NA,"Porifera","SPONGES",NA,46861,NA,NA,NA
+"Bleufer","Potamilus purpuratus",NA,NA,NA,NA,"Potamilus purpuratus","BLEUFER",NA,80289,NA,NA,NA
+"Bigeye Family","Priacanthidae","Priacanthidae","bigeye family",8835170000,168176,"Priacanthidae","BIGEYES",NA,168176,NA,NA,NA
+"Bigeye","Priacanthus arenatus","Priacanthus arenatus","bigeye",8835170101,168178,"Priacanthus arenatus","BIGEYE",140,168178,"Priacanthidae","Priacanthus arenatus","Bigeye"
+"Glasseye Snapper","Priacanthus cruentatus","Priacanthus cruentatus","glasseye snapper",8835170102,168181,NA,NA,NA,NA,NA,NA,NA
+"Blue Shark","Prionace glauca","Prionace glauca","blue shark",8708020601,160424,"Prionace glauca","SHARK, BLUE",3504,160424,"Carcharhinidae","Prionace glauca","Blue Shark"
+"Spiny Searobin","Prionotus alatus","Prionotus alatus","spiny searobin",8826020105,166978,NA,NA,NA,NA,"Triglidae","Prionotus alatus","Spiny Searobin"
+"Northern Searobin","Prionotus carolinus","Prionotus carolinus","northern searobin",8826020101,166974,NA,NA,NA,NA,"Triglidae","Prionotus carolinus","Northern Searobin"
+"Striped Searobin","Prionotus evolans","Prionotus evolans","striped searobin",8826020102,166975,NA,NA,NA,NA,"Triglidae","Prionotus evolans","Striped Searobin"
+"Bigeye Searobin","Prionotus longispinosus","Prionotus longispinosus","bigeye searobin",8826020118,166991,NA,NA,NA,NA,"Triglidae","Prionotus longispinosus","Bigeye Searobin"
+"Barred Searobin","Prionotus martis","Prionotus martis","barred searobin",8826020111,166984,NA,NA,NA,NA,"Triglidae","Prionotus martis","Barred Searobin"
+"Bandtail Searobin","Prionotus ophryas","Prionotus ophryas","bandtail searobin",8826020113,166986,NA,NA,NA,NA,"Triglidae","Prionotus ophryas","Bandtail Searobin"
+"Mexican Searobin","Prionotus paralatus","Prionotus paralatus","mexican searobin",8826020114,166987,NA,NA,NA,NA,"Triglidae","Prionotus paralatus","Mexican Searobin"
+"Bluespotted Searobin","Prionotus roseus","Prionotus roseus","bluespotted searobin",8826020117,166990,NA,NA,NA,NA,"Triglidae","Prionotus roseus","Bluespotted Searobin"
+"Blackwing Searobin","Prionotus rubio","Prionotus rubio","blackwing searobin",8826020120,166991,NA,NA,NA,NA,"Triglidae","Prionotus rubio","Blackwing Searobin"
+"Leopard Searobin","Prionotus scitulus","Prionotus scitulus","leopard searobin",8826020103,166976,NA,NA,NA,NA,"Triglidae","Prionotus scitulus","Leopard Searobin"
+"Searobin Genus","Prionotus spp.","Prionotus spp.","searobin genus",8826020100,166973,NA,NA,NA,NA,NA,NA,NA
+"Bighead Searobin","Prionotus tribulus","Prionotus tribulus","bighead searobin",8826020104,166977,NA,NA,NA,NA,"Triglidae","Prionotus tribulus","Bighead Searobin"
+"Sawfish Family","Pristidae","Pristidae","sawfish family",8713010000,160807,NA,NA,NA,NA,NA,NA,NA
+"Short Bigeye","Pristigenys alta","Pristigenys alta","short bigeye",8835170201,168190,"Pristigenys alta","BIGEYE, SHORT",145,168190,"Priacanthidae","Pristigenys alta","Short Bigeye"
+"Wenchman","Pristipomoides aquilonaris","Pristipomoides aquilonaris","wenchman",8835360701,168913,"Pristipomoides aquilonaris","WENCHMAN",3756,168913,"Lutjanidae","Pristipomoides aquilonaris","Wenchman"
+"Smalltooth Sawfish","Pristis pectinata","Pristis pectinata","smalltooth sawfish",8713010101,160809,"Pristis pectinata","SAWFISH, SMALLTOOTH",3230,160809,"Pristidae","Pristis pectinata","Smalltooth Sawfish"
+"Largetooth Sawfish","Pristis pristis","Pristis pristis","largetooth sawfish",8713010102,160810,NA,NA,NA,NA,"Pristidae","Pristis pristis","Largetooth Sawfish"
+"Sawfish Genus","Pristis spp.","Pristis spp.","sawfish genus",8713010100,160808,NA,NA,NA,NA,NA,NA,NA
+"Procambarus","Procambarus",NA,NA,NA,NA,"Procambarus","PROCAMBARUS",NA,97490,NA,NA,NA
+"Longsnout Butterflyfish","Prognathodes aculeatus",NA,NA,NA,NA,"Prognathodes aculeatus","BUTTERFLYFISH, LONGSNOUT",NA,169593,"Chaetodontidae","Prognathodes aculeatus","Longsnout Butterflyfish"
+"Bank Butterflyfish","Prognathodes aya",NA,NA,NA,NA,"Prognathodes aya","BUTTERFLYFISH, BANK",NA,646776,"Chaetodontidae","Prognathodes aya","Bank Butterflyfish"
+"Spring Peeper","Pseudacris crucifer",NA,NA,NA,NA,"Pseudacris crucifer","SPRING PEEPER",NA,207303,NA,NA,NA
+"Sliders Turtles","Pseudemys",NA,NA,NA,NA,"Pseudemys","TURTLES, SLIDERS",8115,173803,NA,NA,NA
+"River Cooter","Pseudemys concinna",NA,NA,NA,NA,"Pseudemys concinna","COOTER, RIVER",NA,173805,NA,NA,NA
+"Pelagic Armorhead","Pseudopentaceros richardsoni",NA,NA,NA,NA,"Pseudopentaceros richardsoni","ARMORHEAD, PELAGIC",126,169700,NA,NA,NA
+"Spotted Goatfish","Pseudupeneus maculatus","Pseudupeneus maculatus","spotted goatfish",8835450301,169421,"Pseudupeneus maculatus","GOATFISH, SPOTTED",NA,169421,"Mullidae","Pseudupeneus maculatus","Spotted Goatfish"
+"Sea Blades Gorgonian","Pterogorgia guadalupensis",NA,NA,NA,NA,"Pterogorgia guadalupensis","GORGONIAN, SEA BLADES",NA,52266,NA,NA,NA
+"Lionfishes","Pterois",NA,NA,NA,NA,"Pterois","LIONFISHES",NA,166882,NA,NA,NA
+"Lionfish Genus","Pterois spp.","Pterois spp.","lionfish genus",8826011400,166882,NA,NA,NA,NA,NA,NA,NA
+"Red Lionfish","Pterois volitans","Pterois volitans","turkeyfish",8826011401,166883,"Pterois volitans","LIONFISH, RED",NA,166883,"Scorpaenidae","Pterois volitans","Red Lionfish"
+"Flathead Catfish","Pylodictis olivaris","Pylodictis olivaris","flathead catfish",8777020301,164029,"Pylodictis olivaris","CATFISH, FLATHEAD",664,164029,"Ictaluridae","Pylodictis olivaris","Flathead Catfish"
+"Mapleleaf","Quadrula quadrula",NA,NA,NA,NA,"Quadrula quadrula","MAPLELEAF",NA,80060,NA,NA,NA
+"Cobia","Rachycentron canadum","Rachycentron canadum","cobia",8835260101,168566,"Rachycentron canadum","COBIA",570,168566,"Rachycentridae","Rachycentron canadum","Cobia"
+"Skates","Raja",NA,NA,NA,NA,"Raja","SKATES",NA,160846,NA,NA,NA
+"Clearnose Skate","Raja eglanteria","Raja eglanteria","clearnose skate",8713040113,160855,NA,NA,NA,NA,NA,NA,NA
+"Little Skate","Raja erinacea","Raja erinacea","little skate",8713040114,564130,NA,NA,NA,NA,NA,NA,NA
+"Rosette Skate","Raja garmani","Raja garmani","rosette skate",8713040124,564136,NA,NA,NA,NA,NA,NA,NA
+"Barndoor Skate","Raja laevis","Raja laevis","barndoor skate",8713040115,564139,NA,NA,NA,NA,NA,NA,NA
+"Freckled Skate","Raja lentiginosa","Raja lentiginosa","freckled skate",8713040126,160868,NA,NA,NA,NA,NA,NA,NA
+"Winter Skate","Raja ocellata","Raja ocellata","winter skate",8713040116,564145,NA,NA,NA,NA,NA,NA,NA
+"Thorny Skate","Raja radiata","Raja radiata","thorny skate",8713040134,564149,NA,NA,NA,NA,NA,NA,NA
+"Smooth Skate","Raja senta","Raja senta","smooth skate",8713040131,160873,NA,NA,NA,NA,NA,NA,NA
+"Spinytail Skate","Raja spinicauda","Raja spinicauda","spinytail skate",8713040135,160877,NA,NA,NA,NA,NA,NA,NA
+"Skate Genus","Raja spp.","Raja spp.","skate genus",8713040100,160846,NA,NA,NA,NA,NA,NA,NA
+"Roundel Skate","Raja texana","Raja texana","roundel skate",8713040133,160875,NA,NA,NA,NA,NA,NA,NA
+"Skate, Unidentified","Rajidae","Rajidae","skate, unidentified",8713040000,160845,"Rajidae","SKATES",3650,160845,NA,NA,NA
+"Unidentified Skate Or Ray","Rajiformes","Rajiformes","unidentified skate or ray",8.713e+09,160806,"Rajiformes","RAYS",NA,160806,NA,NA,NA
+"Cymatiidae","Ranellidae",NA,NA,NA,NA,"Ranellidae","CYMATIIDAE",NA,566913,NA,NA,NA
+"Atlantic Rangia","Rangia cuneata",NA,NA,NA,NA,"Rangia cuneata","RANGIA, ATLANTIC",7590,80962,NA,NA,NA
+"Frogs","Ranidae",NA,NA,NA,NA,"Ranidae","FROGS",8140,173433,NA,NA,NA
+"Oarfish","Regalecus glesne","Regalecus glesne","oarfish",8815030101,166356,NA,NA,NA,NA,"Regalecidae","Regalecus glesne","Oarfish"
+"Graham's Crayfish Snake","Regina grahamii",NA,NA,NA,NA,"Regina grahamii","SNAKE, GRAHAM'S CRAYFISH",NA,174127,NA,NA,NA
+"Whalesucker","Remora australis","Remora australis","whalesucker",8835270101,168569,NA,NA,NA,NA,"Echeneidae","Remora australis","Whalesucker"
+"Spearfish Remora","Remora brachyptera","Remora brachyptera","spearfish remora",8835270104,168572,NA,NA,NA,NA,"Echeneidae","Remora brachyptera","Spearfish Remora"
+"Marlinsucker","Remora osteochir","Remora osteochir","marlinsucker",8835270102,168570,NA,NA,NA,NA,"Echeneidae","Remora osteochir","Marlinsucker"
+"Remora","Remora remora","Remora remora","remora",8835270103,168571,NA,NA,NA,NA,"Echeneidae","Remora remora","Remora"
+"Remora Genus","Remora spp.","Remora spp.","remora genus",8835270100,168568,NA,NA,NA,NA,NA,NA,NA
+"Reptiles","Reptilia",NA,NA,NA,NA,"Reptilia","REPTILES",8120,173747,NA,NA,NA
+"Carpet Shark Family","Rhincodontidae","Rhincodontidae","carpet shark family",8707010000,159854,NA,NA,NA,NA,NA,NA,NA
+"Atlantic Guitarfish","Rhinobatos lentiginosus","Rhinobatos lentiginosus","atlantic guitarfish",8713020101,160815,NA,NA,NA,NA,NA,NA,NA
+"Cownosed Rays","Rhinoptera",NA,NA,NA,NA,"Rhinoptera","RAYS, COWNOSED",NA,160984,NA,NA,NA
+"Cownose Ray","Rhinoptera bonasus","Rhinoptera bonasus","cownose ray",8713070301,160985,"Rhinoptera bonasus","RAY, COWNOSE",NA,160985,"Rhinopteridae","Rhinoptera bonasus","Cownose Ray"
+"Atlantic Sharpnose Shark","Rhizoprionodon terraenovae","Rhizoprionodon terraenovae","atlantic sharpnose shark",8708020301,160200,"Rhizoprionodon terraenovae","SHARK, ATLANTIC SHARPNOSE",NA,160200,"Carcharhinidae","Rhizoprionodon terraenovae","Atlantic Sharpnose Shark"
+"Vermilion Snapper","Rhomboplites aurorubens","Rhomboplites aurorubens","vermilion snapper",8835360501,168909,"Rhomboplites aurorubens","SNAPPER, VERMILION",3765,168909,"Lutjanidae","Rhomboplites aurorubens","Vermilion Snapper"
+"Florida Corallimorph","Ricordea florida",NA,NA,NA,NA,"Ricordea florida","CORALLIMORPH, FLORIDA",NA,52484,NA,NA,NA
+"Oilfish","Ruvettus pretiosus","Ruvettus pretiosus","oilfish",8850010401,172364,"Ruvettus pretiosus","OILFISH",2502,172364,"Gempylidae","Ruvettus pretiosus","Oilfish"
+"Soapfishes","Rypticus",NA,NA,NA,NA,"Rypticus","SOAPFISHES",NA,167983,NA,NA,NA
+"Whitespotted Soapfish","Rypticus maculatus","Rypticus maculatus","whitespotted soapfish",8835030204,167987,NA,NA,NA,NA,"Epinephelidae","Rypticus maculatus","Whitespotted Soapfish"
+"Greater Soapfish","Rypticus saponaceus","Rypticus saponaceus","greater soapfish",8835030207,167990,NA,NA,NA,NA,"Epinephelidae","Rypticus saponaceus","Greater Soapfish"
+"Soapfish Genus","Rypticus spp.","Rypticus spp.","soapfish genus",8835030200,167983,NA,NA,NA,NA,NA,NA,NA
+"Spotted Soapfish","Rypticus subbifrenatus","Rypticus subbifrenatus","spotted soapfish",8835030208,167991,NA,NA,NA,NA,"Epinephelidae","Rypticus subbifrenatus","Spotted Soapfish"
+"Feather-Duster Polychaete","Sabellidae",NA,NA,NA,NA,"Sabellidae","POLYCHAETE, FEATHER-DUSTER",NA,68076,NA,NA,NA
+"Atlantic Salmon","Salmo salar","Salmo salar","atlantic salmon",8755010305,161996,"Salmo salar","SALMON, ATLANTIC",3050,161996,"Salmonidae","Salmo salar","Atlantic Salmon"
+"Brown Trout","Salmo trutta","Salmo trutta","brown trout",8755010306,161997,NA,NA,NA,NA,"Salmonidae","Salmo trutta","Brown Trout"
+"Trout Family","Salmonidae","Salmonidae","trout family",8755010000,161931,NA,NA,NA,NA,NA,NA,NA
+"Brook Trout","Salvelinus fontinalis","Salvelinus fontinalis","brook trout",8755010404,162003,NA,NA,NA,NA,"Salmonidae","Salvelinus fontinalis","Brook Trout"
+"Pacific Bonito","Sarda chiliensis","Sarda chiliensis","pacific bonito",8850030201,172408,NA,NA,NA,NA,"Scombridae","Sarda chiliensis","Pacific Bonito"
+"Bonito, Striped","Sarda orientalis","Sarda orientalis","bonito, striped",8850030203,172410,NA,NA,NA,NA,"Scombridae","Sarda orientalis","Striped Bonito"
+"Atlantic Bonito","Sarda sarda","Sarda sarda","atlantic bonito",8850030202,172409,"Sarda sarda","BONITO, ATLANTIC",330,172409,"Scombridae","Sarda sarda","Atlantic Bonito"
+"Sarda Genus","Sarda spp.","Sarda spp.","Sarda genus",8850030200,172407,NA,NA,NA,NA,NA,NA,NA
+"Spanish Sardine","Sardinella aurita","Sardinella aurita","spanish sardine",8747011003,161763,"Sardinella aurita","SARDINE, SPANISH",3870,161763,"Dorosomatidae","Sardinella aurita","Spanish Sardine"
+"Orangespot Sardine","Sardinella brasiliensis","Sardinella brasiliensis","orangespot sardine",8747011002,161764,NA,NA,NA,NA,NA,NA,NA
+"Pacific Sardine","Sardinops sagax",NA,NA,NA,NA,"Sardinops sagax","SARDINE, PACIFIC",3140,161729,"Alosidae","Sardinops sagax","Pacific Sardine"
+"Deepwater Squirrelfish","Sargocentron bullisi",NA,NA,NA,NA,"Sargocentron bullisi","SQUIRRELFISH, DEEPWATER",NA,622109,"Holocentridae","Sargocentron bullisi","Deepwater Squirrelfish"
+"Reef Squirrelfish","Sargocentron coruscum",NA,NA,NA,NA,"Sargocentron coruscum","SQUIRRELFISH, REEF",NA,622125,"Holocentridae","Sargocentron coruscum","Reef Squirrelfish"
+"Largescale Lizardfish","Saurida brasiliensis","Saurida brasiliensis","largescale lizardfish",8762020301,162408,NA,NA,NA,NA,"Synodontidae","Saurida brasiliensis","Largescale Lizardfish"
+"Shovelnose Sturgeon","Scaphirhynchus platorynchus",NA,NA,NA,NA,"Scaphirhynchus platorynchus","STURGEON, SHOVELNOSE",4212,161082,"Acipenseridae","Scaphirhynchus platorynchus","Shovelnose Sturgeon"
+"Parrotfish Family","Scaridae","Scaridae","parrotfish family",8839030000,170809,"Scaridae","PARROTFISHES",2520,170809,NA,NA,NA
+"Molly Miller","Scartella cristata","Scartella cristata","molly miller",8842010102,171307,NA,NA,NA,NA,"Blenniidae","Scartella cristata","Molly Miller"
+"Midnight Parrotfish","Scarus coelestinus","Scarus coelestinus","midnight parrotfish",8839030102,170812,"Scarus coelestinus","PARROTFISH, MIDNIGHT",NA,170812,"Labridae","Scarus coelestinus","Midnight Parrotfish"
+"Blue Parrotfish","Scarus coeruleus","Scarus coeruleus","blue parrotfish",8839030101,170811,"Scarus coeruleus","PARROTFISH, BLUE",NA,170811,"Labridae","Scarus coeruleus","Blue Parrotfish"
+"Striped Parrotfish","Scarus croicensis","Scarus croicensis","striped parrotfish",8839030103,170813,NA,NA,NA,NA,NA,NA,NA
+"Rainbow Parrotfish","Scarus guacamaia","Scarus guacamaia","rainbow parrotfish",8839030104,170814,"Scarus guacamaia","PARROTFISH, RAINBOW",NA,170814,"Labridae","Scarus guacamaia","Rainbow Parrotfish"
+"Striped Parrotfish","Scarus iseri",NA,NA,NA,NA,"Scarus iseri","PARROTFISH, STRIPED",NA,614740,"Labridae","Scarus iseri","Striped Parrotfish"
+"Princess Parrotfish","Scarus taeniopterus","Scarus taeniopterus","princess parrotfish",8839030105,170815,"Scarus taeniopterus","PARROTFISH, PRINCESS",NA,170815,"Labridae","Scarus taeniopterus","Princess Parrotfish"
+"Queen Parrotfish","Scarus vetula","Scarus vetula","queen parrotfish",8839030106,170816,"Scarus vetula","PARROTFISH, QUEEN",NA,170816,"Labridae","Scarus vetula","Queen Parrotfish"
+"School Bass","Schultzea beta","Schultzea beta","school bass",8835022101,167846,NA,NA,NA,NA,"Serranidae","Schultzea beta","School Bass"
+"Drum Family","Sciaenidae","Sciaenidae","drum family",8835440000,169237,"Sciaenidae","DRUMS",931,169237,NA,NA,NA
+"Red Drum","Sciaenops ocellatus","Sciaenops ocellatus","red drum",8835440901,169290,"Sciaenops ocellatus","DRUM, RED",1082,169290,"Sciaenidae","Sciaenops ocellatus","Red Drum"
+"Mackerels","Scomber",NA,NA,NA,NA,"Scomber","MACKERELS",2162,172411,NA,NA,NA
+"Atlantic Chub Mackerel","Scomber colias",NA,NA,NA,NA,"Scomber colias","MACKEREL, ATLANTIC CHUB",NA,172413,"Scombridae","Scomber colias","Atlantic Chub Mackerel"
+"Chub Mackerel","Scomber japonicus","Scomber japonicus","chub mackerel",8850030301,172412,"Scomber japonicus","MACKEREL, CHUB",NA,172412,"Scombridae","Scomber japonicus","Pacific Chub Mackerel"
+"Atlantic Mackerel","Scomber scombrus","Scomber scombrus","atlantic mackerel",8850030302,172414,NA,NA,NA,NA,"Scombridae","Scomber scombrus","Atlantic Mackerel"
+"Scomber Mackerel Genus","Scomber spp.","Scomber spp.","scomber mackerel genus",8850030300,172411,NA,NA,NA,NA,NA,NA,NA
+"Atlantic Saury","Scomberesox saurus","Scomberesox saurus","atlantic saury",8803030201,165612,NA,NA,NA,NA,"Scomberesocidae","Scomberesox saurus","Atlantic Saury"
+"Largemouthed Leatherskin","Scomberoides lysan",NA,NA,NA,NA,"Scomberoides lysan","Leatherskin, Largemouthed",2996,641950,NA,NA,NA
+"King And Cero Mackerels","Scomberomorus",NA,NA,NA,NA,"Scomberomorus","MACKERELS, KING AND CERO",1940,172434,NA,NA,NA
+"King Mackerel","Scomberomorus cavalla","Scomberomorus cavalla","king mackerel",8850030501,172435,"Scomberomorus cavalla","MACKEREL, KING",NA,172435,"Scombridae","Scomberomorus cavalla","King Mackerel"
+"Spanish Mackerel","Scomberomorus maculatus","Scomberomorus maculatus","spanish mackerel",8850030502,172436,"Scomberomorus maculatus","MACKEREL, SPANISH",3840,172436,"Scombridae","Scomberomorus maculatus","Spanish Mackerel"
+"Cero","Scomberomorus regalis","Scomberomorus regalis","cero",8850030503,172437,"Scomberomorus regalis","CERO",NA,172437,"Scombridae","Scomberomorus regalis","Cero"
+"Mackerel Genus","Scomberomorus spp.","Scomberomorus spp.","mackerel genus",8850030500,172434,NA,NA,NA,NA,NA,NA,NA
+"Mackerel Family","Scombridae","Scombridae","mackerel family",8850030000,172398,NA,NA,NA,NA,NA,NA,NA
+"Windowpane","Scophthalmus aquosus","Scophthalmus aquosus","windowpane",8857030401,172746,NA,NA,NA,NA,"Scophthalmidae","Scophthalmus aquosus","Windowpane"
+"Longfin Scorpionfish","Scorpaena agassizi","Scorpaena agassizi","longfin scorpionfish",8826010601,166812,NA,NA,NA,NA,NA,NA,NA
+"Goosehead Scorpionfish","Scorpaena bergi","Scorpaena bergi","goosehead scorpionfish",8826010603,166814,NA,NA,NA,NA,NA,NA,NA
+"Barbfish","Scorpaena brasiliensis","Scorpaena brasiliensis","barbfish",8826010605,166816,NA,NA,NA,NA,"Scorpaenidae","Scorpaena brasiliensis","Barbfish"
+"Plumed Scorpionfish","Scorpaena grandicornis","Scorpaena grandicornis","plumed scorpionfish",8826010609,166820,NA,NA,NA,NA,"Scorpaenidae","Scorpaena grandicornis","Plumed Scorpionfish"
+"Spotted Scorpionfish","Scorpaena plumieri","Scorpaena plumieri","spotted scorpionfish",8826010614,166825,"Scorpaena plumieri","SCORPIONFISH, SPOTTED",3265,166825,"Scorpaenidae","Scorpaena plumieri","Spotted Scorpionfish"
+"Scorpionfish Family","Scorpaenidae","Scorpaenidae","scorpionfish family",8826010000,166704,"Scorpaenidae","SCORPIONFISHES",NA,166704,NA,NA,NA
+"Reef Scorpionfish","Scorpaenodes caribbaeus","Scorpaenodes caribbaeus","reef scorpionfish",8826011201,166862,"Scorpaenodes caribbaeus","SCORPIONFISH, REEF",NA,166862,"Scorpaenidae","Scorpaenodes caribbaeus","Reef Scorpionfish"
+"Cat Shark Family","Scyliorhinidae","Scyliorhinidae","cat shark family",8708010000,159985,NA,NA,NA,NA,NA,NA,NA
+"Chain Dogfish","Scyliorhinus retifer","Scyliorhinus retifer","chain dogfish",8708010304,160060,NA,NA,NA,NA,"Scyliorhinidae","Scyliorhinus retifer","Chain Dogfish"
+"Slipper Lobsters","Scyllaridae",NA,NA,NA,NA,"Scyllaridae","LOBSTERS, SLIPPER",7280,97660,NA,NA,NA
+"Spanish Lobster","Scyllarides",NA,NA,NA,NA,"Scyllarides","LOBSTER, SPANISH",NA,97671,NA,NA,NA
+"Jellyfish","Scyphozoa",NA,NA,NA,NA,"Scyphozoa","JELLYFISH",NA,51483,NA,NA,NA
+"Acadian Redfish","Sebastes fasciatus","Sebastes fasciatus","acadian redfish",8826010169,166774,NA,NA,NA,NA,"Scorpaenidae","Sebastes fasciatus","Acadian Redfish"
+"Deepwater Redfish","Sebastes mentella","Sebastes mentella","deepwater redfish",8826010151,166756,NA,NA,NA,NA,"Scorpaenidae","Sebastes mentella","Deepwater Redfish"
+"Golden Redfish","Sebastes norvegicus","Sebastes norvegicus","golden redfish",8826010139,166774,NA,NA,NA,NA,"Scorpaenidae","Sebastes norvegicus","Golden Redfish"
+"Bigeye Scad","Selar crumenophthalmus","Selar crumenophthalmus","bigeye scad",8835280601,168677,"Selar crumenophthalmus","SCAD, BIGEYE",NA,168677,"Carangidae","Selar crumenophthalmus","Bigeye Scad"
+"Atlantic Moonfish","Selene setapinnis","Selene setapinnis","atlantic moonfish",8835281001,168684,"Selene setapinnis","MOONFISH, ATLANTIC",2310,168684,"Carangidae","Selene setapinnis","Atlantic Moonfish"
+"Lookdown","Selene vomer","Selene vomer","lookdown",8835280701,168680,"Selene vomer","LOOKDOWN",NA,168680,"Carangidae","Selene vomer","Lookdown"
+"Amberjacks","Seriola",NA,NA,NA,NA,"Seriola","AMBERJACKS",30,168688,NA,NA,NA
+"Greater Amberjack","Seriola dumerili","Seriola dumerili","greater amberjack",8835280801,168689,"Seriola dumerili","AMBERJACK, GREATER",NA,168689,"Carangidae","Seriola dumerili","Greater Amberjack"
+"Lesser Amberjack","Seriola fasciata","Seriola fasciata","lesser amberjack",8835280802,168690,"Seriola fasciata","AMBERJACK, LESSER",NA,168690,"Carangidae","Seriola fasciata","Lesser Amberjack"
+"Almaco Jack","Seriola rivoliana","Seriola rivoliana","almaco jack",8835280803,168691,"Seriola rivoliana","JACK, ALMACO",1810,168691,"Carangidae","Seriola rivoliana","Almaco Jack"
+"Amberjack Genus","Seriola spp.","Seriola spp.","amberjack genus",8835280800,168688,NA,NA,NA,NA,NA,NA,NA
+"Banded Rudderfish","Seriola zonata","Seriola zonata","banded rudderfish",8835280804,168693,"Seriola zonata","RUDDERFISH, BANDED",NA,168693,"Carangidae","Seriola zonata","Banded Rudderfish"
+"Fanworm Polychaete","Serpulidae",NA,NA,NA,NA,"Serpulidae","POLYCHAETE, FANWORM",NA,68232,NA,NA,NA
+"Sea Bass Family","Serranidae","Serranidae","sea bass family",8835020000,167674,"Serranidae","GROUPERS",1410,167674,NA,NA,NA
+"Blackear Bass","Serranus atrobranchus","Serranus atrobranchus","blackear bass",8835022302,167851,NA,NA,NA,NA,"Serranidae","Serranus atrobranchus","Blackear Bass"
+"Lantern Bass","Serranus baldwini","Serranus baldwini","lantern bass",8835022303,167852,"Serranus baldwini","BASS, LANTERN",NA,167852,"Serranidae","Serranus baldwini","Lantern Bass"
+"Tattler","Serranus phoebe","Serranus phoebe","tattler",8835022308,167857,NA,NA,NA,NA,"Serranidae","Serranus phoebe","Tattler"
+"Belted Sandfish","Serranus subligarius","Serranus subligarius","belted sandfish",8835022309,167858,"Serranus subligarius","SANDFISH, BELTED",NA,167858,"Serranidae","Serranus subligarius","Belted Sandfish"
+"Tobaccofish","Serranus tabacarius","Serranus tabacarius","tobaccofish",8835022310,167859,"Serranus tabacarius","TOBACCOFISH",NA,167859,"Serranidae","Serranus tabacarius","Tobaccofish"
+"Harlequin Bass","Serranus tigrinus","Serranus tigrinus","harlequin bass",8835022311,167860,"Serranus tigrinus","BASS, HARLEQUIN",NA,167860,"Serranidae","Serranus tigrinus","Harlequin Bass"
+"Chalk Bass","Serranus tortugarum",NA,NA,NA,NA,"Serranus tortugarum","BASS, CHALK",NA,167861,"Serranidae","Serranus tortugarum","Chalk Bass"
+"Rock Shrimps","Sicyonia",NA,NA,NA,NA,"Sicyonia","SHRIMPS, ROCK",7325,96027,NA,NA,NA
+"Rock Shrimp","Sicyonia brevirostris",NA,NA,NA,NA,"Sicyonia brevirostris","SHRIMP, ROCK",NA,96028,NA,NA,NA
+"Unidentified Catfishes","Siluriformes","Siluriformes","unidentified catfishes",8.777e+09,163992,NA,NA,NA,NA,NA,NA,NA
+"Sole Family","Soleidae","Soleidae","sole family",8858010000,172980,NA,NA,NA,NA,NA,NA,NA
+"Porgy Family","Sparidae","Sparidae","porgy family",8835430000,169180,"Sparidae","PORGIES",3295,169180,NA,NA,NA
+"Greenblotch Parrotfish","Sparisoma atomarium","Sparisoma atomarium","greenblotch parrotfish",8839030401,170862,NA,NA,NA,NA,"Labridae","Sparisoma atomarium","Greenblotch Parrotfish"
+"Redband Parrotfish","Sparisoma aurofrenatum","Sparisoma aurofrenatum","redband parrotfish",8839030402,170863,"Sparisoma aurofrenatum","PARROTFISH, REDBAND",NA,170863,"Labridae","Sparisoma aurofrenatum","Redband Parrotfish"
+"Redtail Parrotfish","Sparisoma chrysopterum","Sparisoma chrysopterum","redtail parrotfish",8839030403,170864,NA,NA,NA,NA,"Labridae","Sparisoma chrysopterum","Redtail Parrotfish"
+"Redfin Parrotfish","Sparisoma rubripinne","Sparisoma rubripinne","redfin parrotfish",8839030405,170866,NA,NA,NA,NA,"Labridae","Sparisoma rubripinne","Yellowtail Parrotfish"
+"Stoplight Parrotfish","Sparisoma viride","Sparisoma viride","stoplight parrotfish",8839030406,170867,"Sparisoma viride","PARROTFISH, STOPLIGHT",NA,170867,"Labridae","Sparisoma viride","Stoplight Parrotfish"
+"Marbled Puffer","Sphoeroides dorsalis","Sphoeroides dorsalis","marbled puffer",8861010205,173294,NA,NA,NA,NA,"Tetraodontidae","Sphoeroides dorsalis","Marbled Puffer"
+"Northern Puffer","Sphoeroides maculatus","Sphoeroides maculatus","northern puffer",8861010201,173290,NA,NA,NA,NA,"Tetraodontidae","Sphoeroides maculatus","Northern Puffer"
+"Southern Puffer","Sphoeroides nephelus","Sphoeroides nephelus","southern puffer",8861010208,173297,"Sphoeroides nephelus","PUFFER, SOUTHERN",NA,173297,"Tetraodontidae","Sphoeroides nephelus","Southern Puffer"
+"Blunthead Puffer","Sphoeroides pachygaster","Sphoeroides pachygaster","blunthead puffer",8861010209,173298,NA,NA,NA,NA,"Tetraodontidae","Sphoeroides pachygaster","Blunthead Puffer"
+"Least Puffer","Sphoeroides parvus","Sphoeroides parvus","least puffer",8861010210,173299,NA,NA,NA,NA,"Tetraodontidae","Sphoeroides parvus","Least Puffer"
+"Bandtail Puffer","Sphoeroides spengleri","Sphoeroides spengleri","bandtail puffer",8861010211,173300,NA,NA,NA,NA,"Tetraodontidae","Sphoeroides spengleri","Bandtail Puffer"
+"Puffer Genus Sphoeroides","Sphoeroides spp.","Sphoeroides spp.","puffer genus sphoeroides",8861010200,173290,NA,NA,NA,NA,NA,NA,NA
+"Checkered Puffer","Sphoeroides testudineus","Sphoeroides testudineus","checkered puffer",8861010202,173291,NA,NA,NA,NA,"Tetraodontidae","Sphoeroides testudineus","Checkered Puffer"
+"Great Barracuda","Sphyraena barracuda","Sphyraena barracuda","great barracuda",8837010104,650251,"Sphyraena barracuda","BARRACUDA, GREAT",NA,650251,"Sphyraenidae","Sphyraena barracuda","Great Barracuda"
+"Northern Sennet","Sphyraena borealis","Sphyraena borealis","northern sennet",8837010102,170427,"Sphyraena borealis","SENNET, NORTHERN",NA,170427,"Sphyraenidae","Sphyraena borealis","Sennet"
+"Guaguanche","Sphyraena guachancho","Sphyraena guachancho","guaguanche",8837010103,170428,NA,NA,NA,NA,"Sphyraenidae","Sphyraena guachancho","Guaguanche"
+"Southern Sennet","Sphyraena picudilla","Sphyraena picudilla","southern sennet",8837010105,170430,NA,NA,NA,NA,NA,NA,NA
+"Barracuda Genus","Sphyraena spp.","Sphyraena spp.","barracuda genus",8837010100,170425,NA,NA,NA,NA,NA,NA,NA
+"Barracuda Family","Sphyraenidae","Sphyraenidae","barracuda family",8837010000,170424,"Sphyraenidae","BARRACUDAS",180,170424,NA,NA,NA
+"Scalloped Hammerhead","Sphyrna lewini","Sphyrna lewini","scalloped hammerhead",8708030103,160508,"Sphyrna lewini","SHARK, HAMMERHEAD, SCALLOPED",NA,160508,"Sphyrnidae","Sphyrna lewini","Scalloped Hammerhead"
+"Great Hammerhead","Sphyrna mokarran","Sphyrna mokarran","great hammerhead",8708030104,160515,"Sphyrna mokarran","SHARK, HAMMERHEAD, GREAT",3524,160515,"Sphyrnidae","Sphyrna mokarran","Great Hammerhead"
+"Hammerhead Shark Genus","Sphyrna spp.","Sphyrna spp.","hammerhead shark genus",8708030100,160499,NA,NA,NA,NA,NA,NA,NA
+"Bonnethead","Sphyrna tiburo","Sphyrna tiburo","bonnethead",8708030101,160502,"Sphyrna tiburo","SHARK, BONNETHEAD",NA,160502,"Sphyrnidae","Sphyrna tiburo","Bonnethead"
+"Smalleye Hammerhead","Sphyrna tudes","Sphyrna tudes","smalleye hammerhead",8708030105,160519,NA,NA,NA,NA,NA,NA,NA
+"Smooth Hammerhead","Sphyrna zygaena","Sphyrna zygaena","smooth hammerhead",8708030102,160505,"Sphyrna zygaena","SHARK, HAMMERHEAD, SMOOTH",NA,160505,"Sphyrnidae","Sphyrna zygaena","Smooth Hammerhead"
+"Hammerhead Shark Family","Sphyrnidae","Sphyrnidae","hammerhead shark family",8708030000,160497,"Sphyrnidae","SHARKS, HAMMERHEAD",3516,160497,NA,NA,NA
+"Horned Christmas-T Polychaete","Spirobranchus gigantea",NA,NA,NA,NA,"Spirobranchus gigantea","POLYCHAETE, HORNED CHRISTMAS-T",NA,68304,NA,NA,NA
+"Atlantic Thorny Oyster","Spondylus americanus",NA,NA,NA,NA,"Spondylus americanus","OYSTER, ATLANTIC THORNY",NA,79779,NA,NA,NA
+"Yellow Sponge","Spongia barbara",NA,NA,NA,NA,"Spongia barbara","SPONGE, YELLOW",8205,196434,NA,NA,NA
+"Glove Sponge","Spongia cheiris",NA,NA,NA,NA,"Spongia cheiris","SPONGE, GLOVE",8201,196435,NA,NA,NA
+"Grass Sponge","Spongia graminea",NA,NA,NA,NA,"Spongia graminea","SPONGE, GRASS",8202,196436,NA,NA,NA
+"Wire Sponge","Spongia sterea",NA,NA,NA,NA,"Spongia sterea","SPONGE, WIRE",8204,196437,NA,NA,NA
+"Dogfish Shark Family","Squalidae","Squalidae","dogfish shark family",8710010000,160604,"Squalidae","SHARKS, DOGFISH",3503,160604,NA,NA,NA
+"Spiny Dogfish","Squalus acanthias","Squalus acanthias","spiny dogfish",8710010201,160617,"Squalus acanthias","DOGFISH, SPINY",3521,160617,"Squalidae","Squalus acanthias","Spiny Dogfish"
+"Cuban Dogfish","Squalus cubensis","Squalus cubensis","cuban dogfish",8710010203,160623,NA,NA,NA,NA,"Squalidae","Squalus cubensis","Cuban Dogfish"
+"Atlantic Angel Shark","Squatina dumeril","Squatina dumeril","atlantic angel shark",8711010102,160787,"Squatina dumeril","SHARK, ATLANTIC ANGEL",NA,160787,"Squatinidae","Squatina dumeril","Atlantic Angel Shark"
+"Squilla Empusa","Squilla empusa",NA,NA,NA,NA,"Squilla empusa","SQUILLA EMPUSA",7386,99143,NA,NA,NA
+"Eelgrass Blenny","Stathmonotus stahli","Stathmonotus stahli","eelgrass blenny",8842090702,171447,NA,NA,NA,NA,NA,NA,NA
+"Longfin Damselfish","Stegastes diencaeus",NA,NA,NA,NA,"Stegastes diencaeus","DAMSELFISH, LONGFIN",NA,615394,"Pomacentridae","Stegastes diencaeus","Longfin Damselfish"
+"Dusky Damselfish","Stegastes fuscus",NA,NA,NA,NA,"Stegastes fuscus","DAMSELFISH, DUSKY",NA,615421,NA,NA,NA
+"Bicolor Damselfish","Stegastes partitus",NA,NA,NA,NA,"Stegastes partitus","DAMSELFISH, BICOLOR",NA,615416,"Pomacentridae","Stegastes partitus","Bicolor Damselfish"
+"Threespot Damselfish","Stegastes planifrons",NA,NA,NA,NA,"Stegastes planifrons","DAMSELFISH, THREESPOT",NA,615485,"Pomacentridae","Stegastes planifrons","Threespot Damselfish"
+"Cocoa Damselfish","Stegastes variabilis",NA,NA,NA,NA,"Stegastes variabilis","DAMSELFISH,COCOA",NA,615412,NA,NA,NA
+"Luminous Hake","Steindachneria argentea","Steindachneria argentea","luminous hake",8791040201,164802,NA,NA,NA,NA,"Steindachneriidae","Steindachneria argentea","Luminous Hake"
+"Star Drum","Stellifer lanceolatus","Stellifer lanceolatus","star drum",8835441001,169292,NA,NA,NA,NA,"Sciaenidae","Stellifer lanceolatus","Star Drum"
+"Furcate Spider Crab","Stenocionops furcatus",NA,NA,NA,NA,"Stenocionops furcatus","CRAB, FURCATE SPIDER",NA,660512,NA,NA,NA
+"Banded Coral Shrimp","Stenopus hispidus",NA,NA,NA,NA,"Stenopus hispidus","SHRIMP, BANDED CORAL",NA,97298,NA,NA,NA
+"Golden Coral Shrimp","Stenopus scutellatus",NA,NA,NA,NA,"Stenopus scutellatus","SHRIMP, GOLDEN CORAL",NA,97297,NA,NA,NA
+"Yellowline Arrow Crab","Stenorhynchus seticornis",NA,NA,NA,NA,"Stenorhynchus seticornis","CRAB, YELLOWLINE ARROW",NA,98483,NA,NA,NA
+"Longspine Porgy","Stenotomus caprinus","Stenotomus caprinus","longspine porgy",8835430102,169183,"Stenotomus caprinus","PORGY, LONGSPINE",NA,169183,"Sparidae","Stenotomus caprinus","Longspine Porgy"
+"Scup","Stenotomus chrysops","Stenotomus chrysops","scup",8835430101,169182,NA,NA,NA,NA,"Sparidae","Stenotomus chrysops","Scup"
+"Porgy Sp.","Stenotomus sp.","Stenotomus sp.","porgy sp.",8835430105,169181,NA,NA,NA,NA,NA,NA,NA
+"Planehead Filefish","Stephanolepis hispidus",NA,NA,NA,NA,"Stephanolepis hispidus","FILEFISH, PLANEHEAD",NA,173183,NA,NA,NA
+"Pygmy Filefish","Stephanolepis setifer",NA,NA,NA,NA,"Stephanolepis setifer","FILEFISH, PYGMY",NA,173149,"Monacanthidae","Stephanolepis setifer","Pygmy Filefish"
+"Razor-Backed Musk Turtle","Sternotherus carinatus",NA,NA,NA,NA,"Sternotherus carinatus","TURTLE, RAZOR-BACKED MUSK",NA,173759,NA,NA,NA
+"Common Musk Turtle","Sternotherus odoratus",NA,NA,NA,NA,"Sternotherus odoratus","TURTLE, COMMON MUSK",NA,173758,NA,NA,NA
+"Sun Anemone","Stichodactyla helianthus",NA,NA,NA,NA,"Stichodactyla helianthus","ANEMONE, SUN",NA,52830,NA,NA,NA
+"Mantis Shrimps","Stomatopoda",NA,NA,NA,NA,"Stomatopoda","SHRIMPS, MANTIS",NA,99140,NA,NA,NA
+"Jellyfish","Stomolophus",NA,NA,NA,NA,"Stomolophus","JELLYFISH",NA,51925,NA,NA,NA
+"Florida Rocksnail","Stramonita haemastoma",NA,NA,NA,NA,"Stramonita haemastoma","FLORIDA ROCKSNAIL",NA,568327,NA,NA,NA
+"Butterfish Family","Stromateidae","Stromateidae","butterfish family",8851030000,172563,NA,NA,NA,NA,NA,NA,NA
+"Snails (Conch)","Strombus",NA,NA,NA,NA,"Strombus","SNAILS (CONCH)",7750,72555,NA,NA,NA
+"Florida Fighting Conch","Strombus alatus",NA,NA,NA,NA,"Strombus alatus","CONCH, FLORIDA FIGHTING",NA,72556,NA,NA,NA
+"Milk Conch","Strombus costatus",NA,NA,NA,NA,"Strombus costatus","CONCH, MILK",NA,72557,NA,NA,NA
+"Queen Conch","Strombus gigas",NA,NA,NA,NA,"Strombus gigas","CONCH, QUEEN",NA,72558,NA,NA,NA
+"Hawkwing Conch","Strombus raninus",NA,NA,NA,NA,"Strombus raninus","CONCH, HAWKWING",NA,72561,NA,NA,NA
+"Atlantic Needlefish","Strongylura marina","Strongylura marina","atlantic needlefish",8803020201,165551,"Strongylura marina","NEEDLEFISH, ATLANTIC",190,165551,"Belonidae","Strongylura marina","Atlantic Needlefish"
+"Redfin Needlefish","Strongylura notata","Strongylura notata","redfin needlefish",8803020202,165553,NA,NA,NA,NA,"Belonidae","Strongylura notata","Redfin Needlefish"
+"Timucu","Strongylura timucu","Strongylura timucu","timucu",8803020203,165554,NA,NA,NA,NA,"Belonidae","Strongylura timucu","Timucú"
+"Black Brotula","Stygnobrotula latebricola",NA,NA,NA,NA,"Stygnobrotula latebricola","BROTULA, BLACK",NA,164988,"Bythitidae","Stygnobrotula latebricola","Black Brotula"
+"Deepwater Coral","Swiftia exserta",NA,NA,NA,NA,"Swiftia exserta","CORAL, DEEPWATER",NA,52150,NA,NA,NA
+"Shoal Flounder","Syacium gunteri","Syacium gunteri","shoal flounder",8857031301,172791,NA,NA,NA,NA,"Cyclopsettidae","Syacium gunteri","Shoal Flounder"
+"Dusky Flounder","Syacium papillosum","Syacium papillosum","dusky flounder",8857031303,172793,NA,NA,NA,NA,"Cyclopsettidae","Syacium papillosum","Dusky Flounder"
+"Blackcheek Tonguefish","Symphurus plagiusa","Symphurus plagiusa","blackcheek tonguefish",8858020101,173062,NA,NA,NA,NA,"Cynoglossidae","Symphurus plagiusa","Blackcheek Tonguefish"
+"Tonguefish Genus","Symphurus spp.","Symphurus spp.","tonguefish genus",8858020000,173060,NA,NA,NA,NA,NA,NA,NA
+"Pipefish Family","Syngnathidae","Syngnathidae","pipefish family",8820020000,166443,NA,NA,NA,NA,NA,NA,NA
+"Pipefishes","Syngnathinae",NA,NA,NA,NA,"Syngnathinae","PIPEFISHES",NA,644844,NA,NA,NA
+"Dusky Pipefish","Syngnathus floridae","Syngnathus floridae","dusky pipefish",8820020102,166446,NA,NA,NA,NA,"Syngnathidae","Syngnathus floridae","Dusky Pipefish"
+"Sargassum Pipefish","Syngnathus pelagicus",NA,NA,NA,NA,"Syngnathus pelagicus","PIPEFISH, SARGASSUM",NA,166454,"Syngnathidae","Syngnathus pelagicus","Sargassum Pipefish"
+"Lizardfish Family","Synodontidae","Synodontidae","lizardfish family",8762020000,162374,"Synodontidae","LIZARDFISHES",NA,162374,NA,NA,NA
+"Inshore Lizardfish","Synodus foetens","Synodus foetens","inshore lizardfish",8762020101,162376,"Synodus foetens","LIZARDFISH, INSHORE",NA,162376,"Synodontidae","Synodus foetens","Inshore Lizardfish"
+"Sand Diver","Synodus intermedius","Synodus intermedius","sand diver",8762020102,162377,NA,NA,NA,NA,"Synodontidae","Synodus intermedius","Sand Diver"
+"Offshore Lizardfish","Synodus poeyi","Synodus poeyi","offshore lizardfish",8762020104,162379,NA,NA,NA,NA,"Synodontidae","Synodus poeyi","Offshore Lizardfish"
+"Lizardfish Genus","Synodus spp.","Synodus spp.","lizardfish genus",8762020100,162375,NA,NA,NA,NA,NA,NA,NA
+"Red Lizardfish","Synodus synodus","Synodus synodus","red lizardfish",8762020106,162382,NA,NA,NA,NA,"Synodontidae","Synodus synodus","Red Lizardfish"
+"Atlantic Gray Cowrie","Talparia cinerea",NA,NA,NA,NA,"Talparia cinerea","COWRIE, ATLANTIC GRAY",NA,568342,NA,NA,NA
+"Taractes Rubescens","Taractes rubescens","Taractes rubescens","taractes rubescens",8835710402,170301,NA,NA,NA,NA,"Bramidae","Taractes rubescens","Keeltail Pomfret"
+"Bigscale Pomfret","Taractichthys longipinnis","Taractichthys longipinnis","bigscale pomfret",8835710401,170311,"Taractichthys longipinnis","POMFRET, BIGSCALE",NA,170311,"Bramidae","Taractichthys longipinnis","Bigscale Pomfret"
+"Tautog","Tautoga onitis","Tautoga onitis","tautog",8839010101,170479,NA,NA,NA,NA,"Labridae","Tautoga onitis","Tautog"
+"Cunner","Tautogolabrus adspersus","Tautogolabrus adspersus","cunner",8839010201,170481,NA,NA,NA,NA,"Labridae","Tautogolabrus adspersus","Cunner"
+"Tegula","Tegula",NA,NA,NA,NA,"Tegula","TEGULA",NA,69948,NA,NA,NA
+"Three-Toed Box Turtle","Terrapene carolina triunguis",NA,NA,NA,NA,"Terrapene carolina triunguis","TURTLE, THREE-TOED BOX",NA,208600,NA,NA,NA
+"Turtles Terrapins","Testudines",NA,NA,NA,NA,"Testudines","TERRAPINS, TURTLES",NA,948936,NA,NA,NA
+"Puffer Family","Tetraodontidae","Tetraodontidae","puffer family",8861010000,173289,"Tetraodontidae","PUFFERS",NA,173283,NA,NA,NA
+"Spearfishes","Tetrapturus",NA,NA,NA,NA,"Tetrapturus","SPEARFISHES",4000,172498,NA,NA,NA
+"White Marlin","Tetrapturus albidus","Tetrapturus albidus","white marlin",8850060301,172499,NA,NA,NA,NA,NA,NA,NA
+"Longbill Spearfish","Tetrapturus pfluegeri","Tetrapturus pfluegeri","longbill spearfish",8850060304,172502,"Tetrapturus pfluegeri","SPEARFISH, LONGBILL",NA,172502,"Istiophoridae","Tetrapturus pfluegeri","Longbill Spearfish"
+"Bluehead","Thalassoma bifasciatum","Thalassoma bifasciatum","bluehead",8839011001,170568,"Thalassoma bifasciatum","BLUEHEAD",NA,170568,"Labridae","Thalassoma bifasciatum","Bluehead"
+"Ribbon Snakes","Thamnophis",NA,NA,NA,NA,"Thamnophis","RIBBON SNAKES",NA,174133,NA,NA,NA
+"Squids","Theuthoidea",NA,NA,NA,NA,"Theuthoidea","SQUIDS",NA,82367,NA,NA,NA
+"Tunas","Thunnus",NA,NA,NA,NA,"Thunnus","TUNAS",4656,172418,NA,NA,NA
+"Albacore","Thunnus alalunga","Thunnus alalunga","albacore",8850030401,172419,"Thunnus alalunga","TUNA, ALBACORE",4651,172419,"Scombridae","Thunnus alalunga","Albacore"
+"Yellowfin Tuna","Thunnus albacares","Thunnus albacares","yellowfin tuna",8850030403,172423,"Thunnus albacares","TUNA, YELLOWFIN",4655,172423,"Scombridae","Thunnus albacares","Yellowfin Tuna"
+"Blackfin Tuna","Thunnus atlanticus","Thunnus atlanticus","blackfin tuna",8850030404,172427,"Thunnus atlanticus","TUNA, BLACKFIN",4658,172427,"Scombridae","Thunnus atlanticus","Blackfin Tuna"
+"Bigeye Tuna","Thunnus obesus","Thunnus obesus","bigeye tuna",8850030405,172428,"Thunnus obesus","TUNA, BIGEYE",4657,172428,"Scombridae","Thunnus obesus","Bigeye Tuna"
+"Tuna Genus","Thunnus spp.","Thunnus spp.","tuna genus",8850030400,172418,NA,NA,NA,NA,NA,NA,NA
+"Bluefin Tuna","Thunnus thynnus","Thunnus thynnus","bluefin tuna",8850030402,172421,"Thunnus thynnus","TUNA, BLUEFIN",4652,172421,"Scombridae","Thunnus thynnus","Bluefin Tuna"
+"Bluefin Tuna","Thunnus thynnus","Thunnus thynnus","giant bluefin",8850030462,172421,"Thunnus thynnus","TUNA, BLUEFIN",4652,172421,"Scombridae","Thunnus thynnus","Bluefin Tuna"
+"Bluefin Tuna","Thunnus thynnus","Thunnus thynnus","large medium bluefin",8850030452,172421,"Thunnus thynnus","TUNA, BLUEFIN",4652,172421,"Scombridae","Thunnus thynnus","Bluefin Tuna"
+"Bluefin Tuna","Thunnus thynnus","Thunnus thynnus","large school bluefin",8850030432,172421,"Thunnus thynnus","TUNA, BLUEFIN",4652,172421,"Scombridae","Thunnus thynnus","Bluefin Tuna"
+"Bluefin Tuna","Thunnus thynnus","Thunnus thynnus","school bluefin",8850030422,172421,"Thunnus thynnus","TUNA, BLUEFIN",4652,172421,"Scombridae","Thunnus thynnus","Bluefin Tuna"
+"Bluefin Tuna","Thunnus thynnus","Thunnus thynnus","small medium bluefin",8850030442,172421,"Thunnus thynnus","TUNA, BLUEFIN",4652,172421,"Scombridae","Thunnus thynnus","Bluefin Tuna"
+"Bluefin Tuna","Thunnus thynnus","Thunnus thynnus","young school bluefin",8850030412,172421,"Thunnus thynnus","TUNA, BLUEFIN",4652,172421,"Scombridae","Thunnus thynnus","Bluefin Tuna"
+"Tilapias","Tilapia",NA,NA,NA,NA,"Tilapia","TILAPIAS",4460,169809,NA,NA,NA
+"Tilapia Genus","Tilapia spp.","Tilapia spp.","tilapia genus",8835610400,169809,NA,NA,NA,NA,NA,NA,NA
+"Electric Ray Family","Torpedinidae","Torpedinidae","electric ray family",8713030000,160829,NA,NA,NA,NA,NA,NA,NA
+"Atlantic Torpedo","Torpedo nobiliana","Torpedo nobiliana","atlantic torpedo",8713030102,160834,NA,NA,NA,NA,NA,NA,NA
+"Common Slider","Trachemys scripta",NA,NA,NA,NA,"Trachemys scripta","SLIDER, COMMON",NA,173819,NA,NA,NA
+"Redfishes","Trachichthyidae",NA,NA,NA,NA,"Trachichthyidae","REDFISHES",NA,166135,NA,NA,NA
+"Snakefish","Trachinocephalus myops","Trachinocephalus myops","snakefish",8762020401,162420,NA,NA,NA,NA,"Synodontidae","Trachinocephalus myops","Snakefish"
+"Florida Pompano","Trachinotus carolinus","Trachinotus carolinus","florida pompano",8835280901,168708,"Trachinotus carolinus","POMPANO, FLORIDA",2720,168708,"Carangidae","Trachinotus carolinus","Florida Pompano"
+"Permit","Trachinotus falcatus","Trachinotus falcatus","permit",8835280902,168709,"Trachinotus falcatus","PERMIT",2550,168709,"Carangidae","Trachinotus falcatus","Permit"
+"Palometa","Trachinotus goodei","Trachinotus goodei","palometa",8835280903,168710,NA,NA,NA,NA,"Carangidae","Trachinotus goodei","Palometa"
+"Pompano, Unidentified","Trachinotus sp.","Trachinotus sp.","pompano, unidentified",8835280900,168707,NA,NA,NA,NA,NA,NA,NA
+"Ribbonfish Family","Trachipteridae","Trachipteridae","ribbonfish family",8815020000,166339,NA,NA,NA,NA,NA,NA,NA
+"Dealfish","Trachipterus arcticus","Trachipterus arcticus","dealfish",8815020102,166342,NA,NA,NA,NA,"Trachipteridae","Trachipterus arcticus","Dealfish"
+"Tapertail Ribbonfish","Trachipterus fukuzakii","Trachipterus fukuzakii","tapertail ribbonfish",8815020103,166343,NA,NA,NA,NA,"Trachipteridae","Trachipterus fukuzakii","Tapertail Ribbonfish"
+"Rough Scad","Trachurus lathami","Trachurus lathami","rough scad",8835280102,168587,NA,NA,NA,NA,"Carangidae","Trachurus lathami","Rough Scad"
+"Roughneck Shrimp","Trachypenaeus",NA,NA,NA,NA,"Trachypenaeus","SHRIMP, ROUGHNECK",7339,95647,NA,NA,NA
+"Leopard Shark","Triakis semifasciata","Triakis semifasciata","leopard shark",8708020902,160448,NA,NA,NA,NA,"Triakidae","Triakis semifasciata","Leopard Shark"
+"Cutlassfish, Unidentified","Trichiuridae","Trichiuridae","cutlassfish, unidentified",8850020000,172378,NA,NA,NA,NA,NA,NA,NA
+"Cutlassfishes","Trichiurus",NA,NA,NA,NA,"Trichiurus","CUTLASSFISHES",NA,172384,NA,NA,NA
+"Atlantic Cutlassfish","Trichiurus lepturus","Trichiurus lepturus","atlantic cutlassfish",8850020201,172385,"Trichiurus lepturus","CUTLASSFISH, ATLANTIC",990,172385,"Trichiuridae","Trichiurus lepturus","Atlantic Cutlassfish"
+"Searobin Family","Triglidae","Triglidae","searobin family",8826020000,166972,"Triglidae","SEAROBINS",NA,166972,NA,NA,NA
+"Hogchoker","Trinectes maculatus","Trinectes maculatus","hogchoker",8858010101,172982,NA,NA,NA,NA,"Achiridae","Trinectes maculatus","Hogchoker"
+"Soft-Shell Turtles","Trionyx",NA,NA,NA,NA,"Trionyx","TURTLES, SOFT-SHELL",8117,173846,NA,NA,NA
+"Topsnail Snail","Trochidae",NA,NA,NA,NA,"Trochidae","SNAIL, TOPSNAIL",NA,69794,NA,NA,NA
+"Turbonella Snail","Turbinellidae",NA,NA,NA,NA,"Turbinellidae","SNAIL, TURBONELLA",NA,74474,NA,NA,NA
+"Turbinidae","Turbinidae",NA,NA,NA,NA,"Turbinidae","TURBINIDAE",NA,566920,NA,NA,NA
+"Chestnut Turban","Turbo castanea",NA,NA,NA,NA,"Turbo castanea","TURBAN, CHESTNUT",NA,70088,NA,NA,NA
+"Agujon","Tylosurus acus","Tylosurus acus","agujon",8803020301,165571,NA,NA,NA,NA,"Belonidae","Tylosurus acus","Atlantic Agujón"
+"Houndfish","Tylosurus crocodilus","Tylosurus crocodilus","houndfish",8803020302,165577,NA,NA,NA,NA,"Belonidae","Tylosurus crocodilus","Houndfish"
+"Needlefish Genus","Tylosurus spp.","Tylosurus spp.","needlefish genus",8803020300,165570,NA,NA,NA,NA,NA,NA,NA
+"Fiddler Crabs","Uca",NA,NA,NA,NA,"Uca","CRABS, FIDDLER",NA,99084,NA,NA,NA
+"Ulotrichales","Ulotrichales",NA,NA,NA,NA,"Ulotrichales","ULOTRICHALES",NA,6409,NA,NA,NA
+"Sand Drum","Umbrina coroides","Umbrina coroides","sand drum",8835441101,169298,NA,NA,NA,NA,"Sciaenidae","Umbrina coroides","Sand Drum"
+"Unidentified Bottom Fish","Unidentified bottom fish","unidentified bottom fish","unidentified bottom fish",1000000001,161030,NA,NA,NA,NA,NA,NA,NA
+"Unidentified Fish","Unidentified fish","unidentified fish","unidentified fish",1e+09,161030,NA,NA,NA,NA,NA,NA,NA
+"Unidentified Sharks","Unidentified sharks","unidentified sharks","unidentified sharks",1000000002,159786,NA,NA,NA,NA,NA,NA,NA
+"Unidentified Surface Fish","Unidentified surface fish","unidentified surface fish","unidentified surface fish",1000000003,161030,NA,NA,NA,NA,NA,NA,NA
+"Pearls&Slugs Fw Mussels","Unionidae",NA,NA,NA,NA,"Unionidae","MUSSELS, FW,PEARLS&SLUGS",7830,79913,NA,NA,NA
+"Stargazer Family","Uranoscopidae","Uranoscopidae","stargazer family",8840140000,171053,"Uranoscopidae","STARGAZERS",NA,171053,NA,NA,NA
+"Cottonmouth Jack","Uraspis secunda","Uraspis secunda","cottonmouth jack",8835281701,168746,NA,NA,NA,NA,NA,NA,NA
+"Yellow Stingray","Urolophus jamaicensis","Urolophus jamaicensis","yellow stingray",8713050301,621035,"Urolophus jamaicensis","STINGRAY, YELLOW",NA,621035,NA,NA,NA
+"Stingray Genus","Urolophus spp.","Urolophus spp.","stingray genus",8713050300,160964,NA,NA,NA,NA,NA,NA,NA
+"Red And White Hakes","Urophycis",NA,NA,NA,NA,"Urophycis","HAKES, RED AND WHITE",1550,164729,NA,NA,NA
+"Longfin Hake","Urophycis chesteri","Urophycis chesteri","longfin hake",8791031601,164733,NA,NA,NA,NA,NA,NA,NA
+"Red Hake","Urophycis chuss","Urophycis chuss","red hake",8791031001,164730,"Urophycis chuss","HAKE, RED",1520,164730,"Phycidae","Urophycis chuss","Red Hake"
+"Gulf Hake","Urophycis cirrata","Urophycis cirrata","gulf hake",8791031005,164735,NA,NA,NA,NA,"Phycidae","Urophycis cirrata","Gulf Hake"
+"Carolina Hake","Urophycis earlli","Urophycis earlli","carolina hake",8791031006,164736,NA,NA,NA,NA,NA,NA,NA
+"Southern Hake","Urophycis floridana","Urophycis floridana","southern hake",8791031007,164737,NA,NA,NA,NA,"Phycidae","Urophycis floridana","Southern Hake"
+"Spotted Hake","Urophycis regia","Urophycis regia","spotted hake",8791031002,164731,NA,NA,NA,NA,"Phycidae","Urophycis regia","Spotted Hake"
+"Hake Genus","Urophycis spp.","Urophycis spp.","hake genus",8791031000,164729,NA,NA,NA,NA,NA,NA,NA
+"White Hake","Urophycis tenuis","Urophycis tenuis","white hake",8791031003,164732,"Urophycis tenuis","HAKE, WHITE",1540,164732,"Phycidae","Urophycis tenuis","White Hake"
+"Sargassum Triggerfish","Xanthichthys ringens","Xanthichthys ringens","sargassum triggerfish",8860020801,173187,NA,NA,NA,NA,"Balistidae","Xanthichthys ringens","Sargassum Triggerfish"
+"Swordfish","Xiphias gladius","Xiphias gladius","swordfish",8850040101,172482,"Xiphias gladius","SWORDFISH",4320,172482,"Xiphiidae","Xiphias gladius","Swordfish"
+"Atlanic Seabob Shrimp","Xiphopenaeus kroyeri",NA,NA,NA,NA,"Xiphopenaeus kroyeri","SHRIMP, ATLANIC SEABOB",7338,95750,NA,NA,NA
+"Razorfishes","Xyrichtys",NA,NA,NA,NA,"Xyrichtys","RAZORFISHES",NA,613036,NA,NA,NA
+"Tricorn Batfish","Zalieutes mcgintyi","Zalieutes mcgintyi","tricorn batfish",8787040401,164597,NA,NA,NA,NA,"Ogcocephalidae","Zalieutes mcgintyi","Tricorn Batfish"
+"Buckler Dory","Zenopsis conchifera","Zenopsis conchifera","buckler dory",8811030201,166283,NA,NA,NA,NA,NA,NA,NA
+"Green Sea Mat","Zoanthus sociatus",NA,NA,NA,NA,"Zoanthus sociatus","MAT, GREEN SEA",NA,52440,NA,NA,NA
+"Eelpout Family","Zoarcidae","Zoarcidae","eelpout family",8793010000,165215,NA,NA,NA,NA,NA,NA,NA
+"Bigmouth Buffalo",NA,NA,NA,NA,NA,NA,"buffalo, bigmouth",NA,163956,NA,NA,NA
+"Rough Fileclam",NA,NA,NA,NA,NA,NA,"fileclam, rough",NA,79819,NA,NA,NA
+"Mooneye",NA,NA,NA,NA,NA,NA,"mooneye",NA,161906,NA,NA,NA
+"Pomfrets",NA,NA,NA,NA,NA,NA,"pomfrets",NA,170288,NA,NA,NA
+"Scaly Sardines",NA,NA,NA,NA,NA,NA,"sardines, scaly",NA,161752,NA,NA,NA
+"Ohio River Shrimp",NA,NA,NA,NA,NA,NA,"shrimp, ohio river",NA,96221,NA,NA,NA
+"Ground Skink",NA,NA,NA,NA,NA,NA,"skink, ground",NA,174008,NA,NA,NA
+"Myliobatiformes (Order) Stingrays",NA,NA,NA,NA,NA,NA,"stingrays, myliobatiformes (order)",NA,649685,NA,NA,NA

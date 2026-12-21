@@ -33,14 +33,6 @@ sppList$complex_species<- ifelse(sppList$species == 'Yellowedge Grouper', 'Deep 
 biomass_file <- "data/intermediate/combined_biomass_trends.csv"
 biomass_raw  <- read.csv(biomass_file, stringsAsFactors = FALSE)
 
-# Load Red Sanpper biomass estimates from SEDAR 98
-# redSnapper98_biomass   <- read.csv('./data/formatted/formatted_csvs/Red Snapper_SEDAR98_Biomass_formatted.csv')
-# redSnapper98_biomass   <- redSnapper98_biomass[-c(1:2),] 
-# redSnapper98_biomass[] <- lapply(redSnapper98_biomass, as.numeric)
-# 
-# biomass_raw <- left_join(biomass_raw[,-grep('Red.Snapper',colnames(biomass_raw))],# remove sedar 74
-#                          redSnapper98_biomass,
-#                          by = 'indicator')
 
 # Prep biomass data -- sum biomass across regions (when applicable) 
 biomass_long <- biomass_raw %>%
@@ -66,7 +58,14 @@ sero_comm$year     <- as.integer(sero_comm$year)
 # Convert Landings and ACL to millions of pounds
 sero_comm$landings <- as.numeric(sero_comm$total_landings_lbs) / 1e6
 sero_comm$acl      <- as.numeric(sero_comm$acl_lbs) / 1e6
-sero_comm          <- sero_comm[, c("species", "year", "sector", "landings", "acl",'acl_percent')]
+sero_comm$act      <- ifelse(is.na(sero_comm$act_percent),NA,as.numeric(sero_comm$act_lbs)/1e6)
+sero_comm          <- sero_comm[, c("species", "year", "sector", "landings", "acl",'acl_percent', 'act')]
+
+# Lever to change if you want to plot ACT (plotACT == TRUE) or not (FALSE)
+plotACT <- TRUE 
+if(!plotACT){
+  sero_comm <- sero_comm[,-which(colnames(sero_comm) == 'act')]
+}
 
 
 # 4. Function for plotting -----------------------------------------------
@@ -75,6 +74,7 @@ sero_comm          <- sero_comm[, c("species", "year", "sector", "landings", "ac
 BAL_palette <- c(
   'Landings' = 'black',
   'ACL' =  "#e41a1c",
+  'ACT' = 'orange1',
   'Stock Biomass' = "#1E90FF" 
 )
 
@@ -85,6 +85,22 @@ mfloor <- function(x, base = 2) {
 mround <- function(x, base = 2) {
   base * round(x / base)
 }
+
+
+# Open management changes table to extract the last time the species was assessed
+manTable <- read_excel('./data/reference/assessmentYearToManagementAction.xlsx',
+                       col_types = "text")[,1:10] %>%
+  rename_with(~ gsub(" ", "", .x)) %>%
+  mutate(AssessmentYear = ifelse(grepl('progress', AssessmentYear), NA, 
+                                 as.numeric(stringr::str_sub(AssessmentYear, -4, -1)))) %>%
+  group_by(Species) %>%
+  arrange(-AssessmentYear, .by_group = TRUE) %>%
+  slice(1)
+
+sp <- "Red Snapper" 
+sero_data <- sero_comm[which(sero_comm$sector == 'commercial' & sero_comm$species == sp),]
+biomass_data <- biomass_long[which(biomass_long$species == sp),]
+manTable[grepl(sp, manTable$Species, ignore.case = TRUE),]$AssessmentYear
 
 # Function for plotting each species
 f.plotBAL <- function(sp, sero_data, biomass_data){
@@ -97,7 +113,8 @@ f.plotBAL <- function(sp, sero_data, biomass_data){
   # Filter the data to the species
   sero_dt    <- sero_data[which(sero_data$species == sp),] %>%
     pivot_longer(!c(species,year,sector,acl_percent),names_to = 'landings_acl',values_to = 'value') %>%
-    mutate(landings_acl = ifelse(landings_acl == 'landings', 'Landings', 'ACL'))
+    mutate(landings_acl = toupper(landings_acl),
+           landings_acl = ifelse(landings_acl == 'LANDINGS', 'Landings', landings_acl))
   biomass_dt <- biomass_data[which(biomass_data$species == sp),]%>%
     mutate(legend = 'Stock Biomass')
   
@@ -126,14 +143,6 @@ f.plotBAL <- function(sp, sero_data, biomass_data){
     if(nrow(biomass_dt) > 1) {
       
       # Make scale factor for plotting the secondary axis
-      p1_max <- max(sero_dt$value, na.rm = TRUE)
-      p1_mean<- mean(sero_dt$value, na.rm = TRUE)
-      p2_min <- min(biomass_dt$Biomass, na.rm = TRUE)
-      p2_max <- max(biomass_dt$Biomass, na.rm = TRUE)
-      p2_mean<- mean(biomass_dt$Biomass, na.rm = TRUE)
-      
-      # buffer <- 1.10
-      # SF     <- ifelse(p2_min == 0, p1_mean / p2_mean, (p1_mean * buffer) / p2_min)
       SF      <- p1_mean/p2_mean      
       
       
@@ -223,7 +232,8 @@ BALplot_combined
 
 # Save plot
 dir.create("figures", showWarnings = FALSE, recursive = TRUE)
-output_path <- "figures/plots/combined_biomass_acl_ggplot_final.png"
+if(plotACT){pathSuffix <- '_withACT'}else{pathSuffix<-''}
+output_path <- paste0("figures/plots/combined_biomass_acl_ggplot",pathSuffix,".png")
 png(output_path, width = 19, height = 11, units = "in", res = 500, pointsize = 20)
 print(BALplot_combined)
 dev.off()
@@ -280,7 +290,8 @@ BALplot_commercial
 
 # Save plot
 dir.create("figures", showWarnings = FALSE, recursive = TRUE)
-output_path <- "figures/plots/commercial_biomass_acl_ggplot_final.png"
+if(plotACT){pathSuffix <- '_withACT'}else{pathSuffix<-''}
+output_path <- paste0("figures/plots/commercial_biomass_acl_ggplot",pathSuffix,".png")
 png(output_path, width = 19, height = 10, units = "in", res = 500, pointsize = 20)
 print(BALplot_commercial)
 dev.off()
@@ -318,9 +329,9 @@ biomass_recreational <- biomass_long[which(biomass_long$species %in% unique(c(se
 
 unique(biomass_recreational$species)
 
-
-
-# # # 
+# Drop 2024 red snapper landings becasue private angler data
+# only updated to 2023 (> 2023 = federal for hire landings only)
+sero_recreational[which(sero_recreational$species == 'Red Snapper' & sero_recreational$year == 2024),]$landings <- NA
 
 # Plot by looping over each species and wrapping outputs together
 BALplt_lst_rec       <- list()
@@ -341,9 +352,14 @@ BALplot_recreational
 
 # Save plot
 dir.create("figures", showWarnings = FALSE, recursive = TRUE)
-output_path <- "figures/plots/recreational_biomass_acl_ggplot_final_updatedRedSnapper_stateLandingsIncluded.png"
+if(plotACT){pathSuffix <- '_withACT'}else{pathSuffix<-''}
+output_path <- paste0("figures/plots/recreational_biomass_acl_ggplot_stateLandingsIncluded",pathSuffix,".png")
 png(output_path, width = 19, height = 10, units = "in", res = 500, pointsize = 20)
 print(BALplot_recreational)
 dev.off()
+
+
+
+
 
 
