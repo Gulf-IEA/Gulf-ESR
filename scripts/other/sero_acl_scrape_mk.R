@@ -265,9 +265,7 @@ labs <- table_head[2:length(table_head)] |>
 #   lapply(function(x) strsplit(x, "\\(")[[1]][1]) |> trimws()
 labs <- gsub("[*]", "", labs)
 
-# colist <- c("spp", "Year", "Total.Reported", "Total.Reported.", "ACL", "ACL.", "ACL..")
-colist <- c("spp", "year",'sector' ,"total_landings", "acl", "acl_percent" )
-# dat <- data.frame()
+colist <- c("spp", "year",'sector' ,"total_landings", "acl", "acl_percent", 'act' )
 
 for (i in 1:length(labs))  { 
   d1 <- tables[[i]] 
@@ -275,15 +273,6 @@ for (i in 1:length(labs))  {
     d1 <- d1 |> row_to_names(row_number = 1) |> 
       clean_names() |> data.frame()
   }
-  # tab <- html_table(table_node)[[i]] 
-  # ### need to add a condition that if the first row is empty, try the second row for headers
-  # if(tab[1,1]!='Year') {
-  #   irow <- 2
-  # } else {
-  #   irow <- 1
-  # }
-  # d1 <- tab |> row_to_names(row_number = irow) |> 
-  #   clean_names() |> data.frame()
   d1$year <- substr(d1$year, 1, 4) |> as.numeric()
   d1 <- d1[which(!is.na(as.numeric(d1$year))), ]
   d1$spp <- labs[i]
@@ -299,18 +288,23 @@ for (i in 1:length(labs))  {
   rm(d1, d2)
 }
 
+# Format the blanks as NAs
+dat[which(dat$act == ''),]$act <- NA
 
+# Format species names
 dat$spp[grep('cobia', dat$spp, ignore.case = T)] <- 'Cobia'
 dat$spp[grep('shallow', dat$spp, ignore.case = T)] <- 'Shallow Water Grouper'
 dat$spp[grep('King Mackerel', dat$spp, ignore.case = T)] <- 'King Mackerel'
 
+# Format column names
 names(dat) <- c("spp", "year", "sector", "total_landings_lbs", "acl_lbs", "acl_percent", 'act_lbs')
-dat$acl_percent <- dat$total_landings_lbs/dat$acl_lbs*100
 
+# Calculate ACT % and ACT %
 dat <- dat %>%
-  mutate(act_percent = ifelse(is.na(act_lbs), NA, total_landings_lbs/as.numeric(act_lbs)*100))
+  mutate(acl_percent = total_landings_lbs/acl_percent*100,
+         act_percent = ifelse(is.na(act_lbs), NA, total_landings_lbs/as.numeric(act_lbs)*100))
 
-
+# Save the file
 write.csv(dat, here('data', 'intermediate', 'sero_acl_pull.csv'), row.names = F)
 
 

@@ -319,49 +319,6 @@ biomass_recreational <- biomass_long[which(biomass_long$species %in% unique(c(se
 unique(biomass_recreational$species)
 
 
-# # #
-
-# RED SNAPPER STATE-WIDE RECREATIONAL LANDINGS:  
-# These are slightly different than the ables on https://www.fisheries.noaa.gov/southeast/science-data/state-recreational-red-snapper-management-exempted-fishing-permits
-# at least for 2018
-
-# Load the state-wide landings (see stateRecreational_RedSnapperLandings_Scrape.R)
-stateRS_landings_df <- read.csv('./data/intermediate/stateRecreational_RedSnapperLandings_Scrape.csv')
-stateRS_landings    <- stateRS_landings_df %>%
-    group_by(year, species, sector) %>%
-    summarise(total_landings_lbs_state = sum(total_landings_lbs) / 1000000) # convert to millions of lbs
-
-# add the state landings to the federal landings
-sero_recreational <- sero_recreational %>%
-  filter(species == 'Red Snapper') %>%
-  left_join(stateRS_landings, by = c('species','year','sector')) %>%
-  mutate(landings2 = landings + total_landings_lbs_state)        %>%
-  mutate(landings = ifelse(is.na(landings2) & year < min(stateRS_landings_df$year), landings, landings2)) %>%
-  dplyr::select(-c(landings2, total_landings_lbs_state)) %>%
-  bind_rows(sero_recreational[which(sero_recreational$species != 'Red Snapper'),])
-
-# 
-#                              
-#                              
-# # # #
-# 
-# # TEMPORARY FIX ~ ~ ~ 
-# 
-# # Load red snapper recreational landings and exclude all private sector landings
-# # after-2018
-# rs_landings_file    <- "C:/Users/jill.thorr/Documents/StockAssessment/Gulf/Data/red_snapper_landings_2010_2024.xlsx"
-# redSnapper_landings <- read_xlsx(rs_landings_file, sheet = 2) %>%
-#   mutate(year = as.numeric(Year)) %>%
-#   filter(year >= 2018)
-# rs_private_landings <- redSnapper_landings[which(redSnapper_landings$Sector == 'Private Angler'),c('year','ACL')] 
-# colnames(rs_private_landings)[2] <- 'Private_ACL'
-# sero_recreational_rs <- sero_recreational[which(sero_recreational$species == 'Red Snapper'),] %>%
-#   left_join(., rs_private_landings, by = 'year') %>%
-#   mutate(acl2 = acl - (Private_ACL/1000000)) %>%
-#   mutate(acl = ifelse(is.na(acl2), acl, acl2)) %>%
-#   select(-c(Private_ACL, acl2))
-# sero_recreational <- rbind(sero_recreational[-which(sero_recreational$species == 'Red Snapper'),],
-#                            sero_recreational_rs)
 
 # # # 
 
