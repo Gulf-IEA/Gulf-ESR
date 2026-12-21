@@ -15,6 +15,9 @@ library(dplyr)
 
 url <- "https://www.fisheries.noaa.gov/southeast/commercial-fishing/gulf-america-historical-commercial-landings-and-annual-catch-limit"
 
+spp_act <- c("Deep Water Grouper", "Gag Grouper", "Gray Triggerfish", "Greater Amberjack",
+             "Red Grouper", "Red Snapper", "Shallow Waters Grouper", "Tilefish")
+
 webpage <- read_html(url) 
 
 # Select the table using CSS selector 
@@ -29,7 +32,7 @@ labs <- table_head[2:(length(tables)+1)] |>
   lapply(function(x) strsplit(x, "\\(")[[1]][1]) |> trimws()
 labs <- gsub("[*]", "", labs)
 
-colist <- c("spp", "year",'sector', "total_reported", "acl", "acl_percent" )
+#colist <- c("spp", "year",'sector', "total_reported","acl", "acl_percent")
 dat <- data.frame()
 
 ### do king mackerel separate
@@ -42,6 +45,15 @@ for (i in spp_ls){
     d1 <- d1 |> row_to_names(row_number = 1) |> 
       clean_names() |> data.frame()
   }
+  
+  # Add column for ACT if available
+  if(labs[i] %in% spp_act) {
+    colist <- c("spp", "year",'sector', "total_reported","acl", "acl_percent", "act")
+  } else {
+    colist <- c("spp", "year",'sector', "total_reported","acl", "acl_percent")
+  }
+  
+  
   # tab <- html_table(table_node)[[i]]
   # ### need to add a condition that if the first row is empty, try the second row for headers
   # if(all(tab[1,]=='')) {
@@ -60,6 +72,10 @@ for (i in spp_ls){
   names(d2)[which(names(d2)=='total_reported')] <- "total_landings"
   d2$total_landings <- gsub(",", "", d2$total_landings)
   d2$acl <- gsub(",", "", d2$acl)
+  
+  if('act' %in%  names(d2)){d2$act <- gsub(",", "", d2$act)}
+  if(!'act' %in% names(d2)){d2$act <- NA}
+  
   dat <- rbind(dat, d2) |> type.convert(as.is = T)
   rm(d1, d2)
 }
@@ -67,51 +83,52 @@ for (i in spp_ls){
 ### king mackerel
 # for (i in kgm){ 
 ### hand line
-  d1 <- tables[[kgm[1]]] 
-  if(names(d1)[1]== "x") {
-    d1 <- d1 |> row_to_names(row_number = 1) |> 
-      clean_names() |> data.frame()
-  }
-  d1$year <- substr(d1$year, 1, 4) |> as.numeric()
-  d1 <- d1[which(!is.na(as.numeric(d1$year))), ]
-  # d1$spp <- labs[i]
-  d1$sector <- "hl"
-  d1$total_landings <- gsub(",", "", d1$total_reported) |> as.numeric()
-  d1$acl <- gsub(",", "", d1$acl) |> as.numeric()
-  # d1$acl_percent <- as.numeric(d1$acl_percent)
-  
-  d1 <- d1 |>
-    group_by(year, sector) |>
-    summarize(total_landings = sum(total_landings, na.rm = T),
-              acl = max(acl, na.rm = T)) |>
-              # acl_percent = max(acl_percent, na.rm = T)) |>
-    as.data.frame()
-  
-  ### gillnet
-  d2 <- tables[[kgm[2]]] 
-  if(names(d2)[1]== "x") {
-    d2 <- d2 |> row_to_names(row_number = 1) |> 
-      clean_names() |> data.frame()
-  }
-  d2$year <- substr(d2$year, 1, 4) |> as.numeric()
-  d2 <- d2[which(!is.na(as.numeric(d2$year))), ]
-  # d2$spp <- labs[i]
-  d2$sector <- "gn"
-  d2$total_landings <- gsub(",", "", d2$total_reported) |> as.numeric()
-  d2$acl <- gsub(",", "", d2$acl) |> as.numeric()
-  
-  d2 <- select(d2, year, sector, total_landings, acl)
-  
-  dt <- rbind(d1, d2) |>
-    group_by(year) |>
-    summarize(total_landings = sum(total_landings, na.rm = T),
-              acl = sum(acl, na.rm = T)) |>
-    mutate(acl_percent = total_landings / acl * 100) |>
-    mutate(spp = "King Mackerel", .before = year) |>
-    mutate(sector = 'commercial', .after = year)
+d1 <- tables[[kgm[1]]] 
+if(names(d1)[1]== "x") {
+  d1 <- d1 |> row_to_names(row_number = 1) |> 
+    clean_names() |> data.frame()
+}
+d1$year <- substr(d1$year, 1, 4) |> as.numeric()
+d1 <- d1[which(!is.na(as.numeric(d1$year))), ]
+# d1$spp <- labs[i]
+d1$sector <- "hl"
+d1$total_landings <- gsub(",", "", d1$total_reported) |> as.numeric()
+d1$acl <- gsub(",", "", d1$acl) |> as.numeric()
+# d1$acl_percent <- as.numeric(d1$acl_percent)
 
-  dat <- rbind(dat, dt) |> type.convert(as.is = T)
-  rm(d1, d2, dt)
+d1 <- d1 |>
+  group_by(year, sector) |>
+  summarize(total_landings = sum(total_landings, na.rm = T),
+            acl = max(acl, na.rm = T)) |>
+  # acl_percent = max(acl_percent, na.rm = T)) |>
+  as.data.frame()
+
+### gillnet
+d2 <- tables[[kgm[2]]] 
+if(names(d2)[1]== "x") {
+  d2 <- d2 |> row_to_names(row_number = 1) |> 
+    clean_names() |> data.frame()
+}
+d2$year <- substr(d2$year, 1, 4) |> as.numeric()
+d2 <- d2[which(!is.na(as.numeric(d2$year))), ]
+# d2$spp <- labs[i]
+d2$sector <- "gn"
+d2$total_landings <- gsub(",", "", d2$total_reported) |> as.numeric()
+d2$acl <- gsub(",", "", d2$acl) |> as.numeric()
+
+d2 <- select(d2, year, sector, total_landings, acl)
+
+dt <- rbind(d1, d2) |>
+  group_by(year) |>
+  summarize(total_landings = sum(total_landings, na.rm = T),
+            acl = sum(acl, na.rm = T)) |>
+  mutate(acl_percent = total_landings / acl * 100) |>
+  mutate(spp = "King Mackerel", .before = year) |>
+  mutate(sector = 'commercial', .after = year) %>%
+  mutate(act = NA)
+
+dat <- rbind(dat, dt) |> type.convert(as.is = T)
+rm(d1, d2, dt)
 # }
 
 
@@ -123,6 +140,11 @@ url <- "https://www.fisheries.noaa.gov/southeast/recreational-fishing-data/gulf-
 
 webpage <- read_html(url) 
 
+# Species with ACT 
+spp_act <- c("Cobia - east coast Florida","Gag Grouper", "Gray Triggerfish", 
+             "Greater Amberjack", "Red Grouper", "Red Snapper")
+
+
 # Select the table using CSS selector 
 table_head <- html_elements(webpage, "h3") 
 # table_node <- html_elements(webpage, "table") 
@@ -132,18 +154,20 @@ tables <- html_table(webpage, header = T) |>
 ### clean up spp list
 labs <- table_head |>
   html_text2() #|>
-#   lapply(function(x) strsplit(x, "\\(")[[1]][1]) |> trimws()
-# labs <- gsub("[*]", "", labs)
 
-# colist <- c("spp", "Year", "Total.Reported", "Total.Reported.", "ACL", "ACL.", "ACL..")
-colist <- c("spp", "year",'sector', "total_reported", "acl", "acl_percent" )
-# dat <- data.frame()
+
 
 for (i in 1:length(labs))  { 
   d1 <- tables[[i]] 
   if(names(d1)[1]!= "year") {
     d1 <- d1 |> row_to_names(row_number = 1) |> 
       clean_names() |> data.frame()
+  }
+  # Add column for ACT if available
+  if(labs[i] %in% spp_act) {
+    colist <- c("spp", "year",'sector', "total_reported","acl", "acl_percent", "act")
+  } else {
+    colist <- c("spp", "year",'sector', "total_reported","acl", "acl_percent")
   }
   # tab <- html_table(table_node)[[i]] 
   # ### need to add a condition that if the first row is empty, try the second row for headers
@@ -163,18 +187,49 @@ for (i in 1:length(labs))  {
   names(d2)[which(names(d2)=='total_reported')] <- "total_landings"
   d2$total_landings <- as.numeric(gsub(",", "", d2$total_landings))
   d2$acl <- as.numeric(gsub(",", "", d2$acl))
+  if('act' %in%  names(d2)){d2$act <- gsub(",", "", d2$act)}
+  if(!'act' %in% names(d2)){d2$act <- NA}
   
-  ### red snapper needs summation across private and for-hire sectors
+  ### red snapper needs summation across private and for-hire sectors +
+  ### account for private-angler landings are missing in SERO table since 2018
+  ### but included in supplementary table 
+  
   if(d2$spp[1] == "Red Snapper") {
-    d2 <- d2 |>
+    
+    # Load Red Snapper private angler landings for 2018-present
+    file_rs_private <- "data/intermediate/stateRecreational_RedSnapperLandings_Scrape.csv"
+    if(file_rs_private %in% list.files('data/intermediate/')){
+      print('Run run "scripts/other/stateRecreational_RedSnapperLandings_scrape.R"')
+    } else {
+      rs_private <- read.csv(file_rs_private)  
+    }
+    rs_private <- rs_private %>%
+      group_by(year,species,sector) %>%
+      summarise(total_landings = sum(total_landings_lbs)) %>%
+      mutate('acl'=NA,'acl_percent'=NA,'act'=NA) %>%
+      dplyr::rename(spp=species) %>%
+      ungroup()
+    
+    # Sum private angler and federal for hire (the scraped data) 
+    #d2 <- rbind.data.frame(data.frame(d2),rs_private) %>%
+    out <- rbind.data.frame(data.frame(d2),rs_private) %>%
       group_by(year, sector) |>
       summarize(total_landings = sum(as.numeric(gsub(",", "", total_landings)), na.rm = T),
                 acl = sum(as.numeric(gsub(",", "", acl)), na.rm = T)) |>
-      mutate(acl_percent = total_landings / acl * 100) |>
-      ### private-angler landings are missing since 2018
-      mutate(total_landings = ifelse(year >= 2018, NA_real_, total_landings),
-             acl_percent = ifelse(year >= 2018, NA_real_, acl_percent)) |>
-      mutate(spp = "Red Snapper", .before = year) |> as.data.frame()
+      mutate(acl_percent = total_landings / acl * 100) %>% 
+      mutate(spp = "Red Snapper", .before = year) |> as.data.frame()  %>%
+      mutate()
+    
+    # Update the ACT to reflect no ACT between 2010-2013, and ACT values
+    # only reflecting the federal for hire sector starting in 2018
+    d2 <- d2[c('year','act')] %>%
+      group_by(year) %>%
+      summarise(act = sum(as.numeric(gsub(",", "", act)), na.rm = T)) %>%
+      mutate(act = ifelse(year <= 2013, NA, act)) %>%
+      mutate(act = ifelse(year >= 2018, paste(act,'*'), act)) %>%
+      left_join(out,., by = 'year')
+    
+    
   }
   ### Greater Amberjack changed to different fishing year 2018 Aug-July,
   ### so summed the second 2017, which is 2017/2018 FYr to 2018
@@ -187,6 +242,7 @@ for (i in 1:length(labs))  {
   dat <- rbind(dat, d2) |> type.convert(as.is = T)
   rm(d1, d2)
 }
+
 
 
 ##############################
@@ -237,6 +293,8 @@ for (i in 1:length(labs))  {
   # names(d2)[3] <- "total_landings"
   d2$total_landings <- as.numeric(gsub(",", "", d2$total_landings))
   d2$acl <- as.numeric(gsub(",", "", d2$acl))
+  if('act' %in%  names(d2)){d2$act <- gsub(",", "", d2$act)}
+  if(!'act' %in% names(d2)){d2$act <- NA}
   dat <- rbind(dat, d2) |> type.convert(as.is = TRUE)
   rm(d1, d2)
 }
@@ -246,10 +304,15 @@ dat$spp[grep('cobia', dat$spp, ignore.case = T)] <- 'Cobia'
 dat$spp[grep('shallow', dat$spp, ignore.case = T)] <- 'Shallow Water Grouper'
 dat$spp[grep('King Mackerel', dat$spp, ignore.case = T)] <- 'King Mackerel'
 
-names(dat) <- c("spp", "year", "sector", "total_landings_lbs", "acl_lbs", "acl_percent")
+names(dat) <- c("spp", "year", "sector", "total_landings_lbs", "acl_lbs", "acl_percent", 'act_lbs')
 dat$acl_percent <- dat$total_landings_lbs/dat$acl_lbs*100
 
+dat <- dat %>%
+  mutate(act_percent = ifelse(is.na(act_lbs), NA, total_landings_lbs/as.numeric(act_lbs)*100))
+
+
 write.csv(dat, here('data', 'intermediate', 'sero_acl_pull.csv'), row.names = F)
+
 
 
 ### question: how to deal with units (as reported, gw, ww) when aggregating?
