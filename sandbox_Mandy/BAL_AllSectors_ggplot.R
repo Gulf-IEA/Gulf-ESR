@@ -100,7 +100,6 @@ manTable <- read_excel('./data/reference/assessmentYearToManagementAction.xlsx',
 sp <- "Red Snapper" 
 sero_data <- sero_comm[which(sero_comm$sector == 'commercial' & sero_comm$species == sp),]
 biomass_data <- biomass_long[which(biomass_long$species == sp),]
-manTable[grepl(sp, manTable$Species, ignore.case = TRUE),]$AssessmentYear
 
 # Function for plotting each species
 f.plotBAL <- function(sp, sero_data, biomass_data){
@@ -114,16 +113,39 @@ f.plotBAL <- function(sp, sero_data, biomass_data){
   sero_dt    <- sero_data[which(sero_data$species == sp),] %>%
     pivot_longer(!c(species,year,sector,acl_percent),names_to = 'landings_acl',values_to = 'value') %>%
     mutate(landings_acl = toupper(landings_acl),
-           landings_acl = ifelse(landings_acl == 'LANDINGS', 'Landings', landings_acl))
+           landings_acl = ifelse(landings_acl == 'LANDINGS', 'Landings', landings_acl)) 
   biomass_dt <- biomass_data[which(biomass_data$species == sp),]%>%
     mutate(legend = 'Stock Biomass')
   
+  # if the species is managed with an ACT, plot the acl on top
+  drawOrd <- rev(names(BAL_palette)[names(BAL_palette) %in% unique(sero_dt$landings_acl)])
+  sero_dt <- sero_dt %>% arrange(factor(landings_acl, levels = drawOrd))
+  
+  
+  # COMMENT THIS OUT IF WE WANT TO REMOVE VERTICAL BAR WITH LAST TIME SPECIES WAS ASSESSED
+  # Identify the year the species was last assessed for plotting
+  if(length(grep(sp, manTable$Species)) > 0){
+    sa_year <- manTable[grepl(sp, manTable$Species, ignore.case = TRUE),]$AssessmentYear
+    
+    # Make base plot with (if year is in range of plot) or without the year the specie
+    # was last assessed plotted
+    if(as.numeric(sa_year) %in% as.numeric(c(mfloor(min(sero_dt$year)):mround(max(sero_dt$year))))){
+      p1 <- ggplot() + geom_vline(xintercept = sa_year, color = 'navy', lty = 'dotted')
+    } else{
+      p1 <- ggplot()
+    }
+  } else {p1 <- ggplot()}
+  
+  
+  
+  # if there is data, plot
   if(nrow(sero_dt) > 1) {
     
     # Plot ACL and landings
-    p1 <- ggplot() +
+    #p1 <- ggplot() +
+    p1 <- p1 +
       geom_point(data = sero_dt, aes(x = year, y = value, color = landings_acl)) +
-      geom_line(data  = sero_dt, aes(x = year, y = value, color = landings_acl), lwd = 1.3) +
+      geom_line(data  = sero_dt, aes(x = year, y = value, color = landings_acl), lwd = 1.3, alpha = 0.8) +
       scale_color_manual(values = BAL_palette) +
       scale_x_continuous(breaks = seq(mfloor(min(sero_dt$year)),mround(max(sero_dt$year)),2),
                          limits = c(mfloor(min(sero_dt$year)),mround(max(sero_dt$year))),
@@ -143,6 +165,10 @@ f.plotBAL <- function(sp, sero_data, biomass_data){
     if(nrow(biomass_dt) > 1) {
       
       # Make scale factor for plotting the secondary axis
+      p1_mean <- mean(sero_dt$value, na.rm = TRUE)
+      p2_mean <- mean(biomass_dt$Biomass, na.rm = TRUE)
+      p1_max  <- max(sero_dt$value, na.rm = TRUE)
+      p2_max  <- max(biomass_dt$Biomass, na.rm = TRUE)
       SF      <- p1_mean/p2_mean      
       
       
@@ -230,9 +256,11 @@ BALplot_combined <- wrap_plots(BALplt_lst) +
                   theme = theme(plot.title = element_text(hjust = 0.5, size = 16, face = "bold")))
 BALplot_combined
 
+
 # Save plot
 dir.create("figures", showWarnings = FALSE, recursive = TRUE)
 if(plotACT){pathSuffix <- '_withACT'}else{pathSuffix<-''}
+pathSuffix  <- paste0(pathSuffix, '_withLastTimeAssessedLine')
 output_path <- paste0("figures/plots/combined_biomass_acl_ggplot",pathSuffix,".png")
 png(output_path, width = 19, height = 11, units = "in", res = 500, pointsize = 20)
 print(BALplot_combined)
@@ -291,6 +319,7 @@ BALplot_commercial
 # Save plot
 dir.create("figures", showWarnings = FALSE, recursive = TRUE)
 if(plotACT){pathSuffix <- '_withACT'}else{pathSuffix<-''}
+pathSuffix  <- paste0(pathSuffix, '_withLastTimeAssessedLine')  # change if no line added for year last assessed
 output_path <- paste0("figures/plots/commercial_biomass_acl_ggplot",pathSuffix,".png")
 png(output_path, width = 19, height = 10, units = "in", res = 500, pointsize = 20)
 print(BALplot_commercial)
@@ -353,6 +382,7 @@ BALplot_recreational
 # Save plot
 dir.create("figures", showWarnings = FALSE, recursive = TRUE)
 if(plotACT){pathSuffix <- '_withACT'}else{pathSuffix<-''}
+pathSuffix  <- paste0(pathSuffix, '_withLastTimeAssessedLine')  # change if no line added for year last assessed
 output_path <- paste0("figures/plots/recreational_biomass_acl_ggplot_stateLandingsIncluded",pathSuffix,".png")
 png(output_path, width = 19, height = 10, units = "in", res = 500, pointsize = 20)
 print(BALplot_recreational)
