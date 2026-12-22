@@ -56,8 +56,9 @@ Guidance for the rec data: https://sefsc.github.io/SEFSC-dolphin-analyses/MRIP.h
 ```{r}
 Sys.setenv(TZ = "UTC", ORA_SDTZ = "UTC")
 
-# Define your username
-my_username <- "CGERVASI"
+# Define your username using the local path (specified under users)
+if(grepl(tolower('THORR'), tolower(getwd()))){my_username <- "JTHORR"}
+if(grepl(tolower('GERVASI'), tolower(getwd()))){my_username <- "CGERVASI"}
 
 # Connect using stored keyring password
 con <- dbConnect(dbDriver("Oracle"), 
