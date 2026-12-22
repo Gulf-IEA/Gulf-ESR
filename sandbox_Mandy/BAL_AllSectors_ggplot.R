@@ -16,7 +16,7 @@ library(patchwork)
 #
 # Load file that identifies the type of plot (combined ACL or separate 
 # recreational and commercial ACLs) wanted for each species.
-sppList_file      <- "sandbox_Mandy/BALplot_spp_lists.xlsx" # file from Mandy and saved in sandbox 
+sppList_file      <- "data/reference/BALplot_spp_lists.xlsx" # file from Mandy and saved in sandbox 
 sppList           <- read_excel(sppList_file)[2:21,2:9] 
 colnames(sppList) <- gsub("\\ ", "", colnames(sppList))
 sppList$species   <- stringr::str_to_title(sppList$species)
