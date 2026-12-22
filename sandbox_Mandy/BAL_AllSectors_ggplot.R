@@ -72,9 +72,9 @@ if(!plotACT){
 
 # Color palette
 BAL_palette <- c(
-  'Landings' = 'black',
-  'ACL' =  "#e41a1c",
-  'ACT' = 'orange1',
+  'Landings'      = 'black',
+  'ACL'           =  "#e41a1c",
+  'ACT'           = 'orange1',
   'Stock Biomass' = "#1E90FF" 
 )
 
@@ -97,9 +97,6 @@ manTable <- read_excel('./data/reference/assessmentYearToManagementAction.xlsx',
   arrange(-AssessmentYear, .by_group = TRUE) %>%
   slice(1)
 
-sp <- "Red Snapper" 
-sero_data <- sero_comm[which(sero_comm$sector == 'commercial' & sero_comm$species == sp),]
-biomass_data <- biomass_long[which(biomass_long$species == sp),]
 
 # Function for plotting each species
 f.plotBAL <- function(sp, sero_data, biomass_data){
@@ -121,6 +118,7 @@ f.plotBAL <- function(sp, sero_data, biomass_data){
   drawOrd <- rev(names(BAL_palette)[names(BAL_palette) %in% unique(sero_dt$landings_acl)])
   sero_dt <- sero_dt %>% arrange(factor(landings_acl, levels = drawOrd))
   
+  #
   
   # COMMENT THIS OUT IF WE WANT TO REMOVE VERTICAL BAR WITH LAST TIME SPECIES WAS ASSESSED
   # Identify the year the species was last assessed for plotting
@@ -136,6 +134,7 @@ f.plotBAL <- function(sp, sero_data, biomass_data){
     }
   } else {p1 <- ggplot()}
   
+  #
   
   
   # if there is data, plot
