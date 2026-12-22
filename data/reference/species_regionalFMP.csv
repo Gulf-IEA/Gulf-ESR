@@ -1,0 +1,75 @@
+Species,Group_Category,Gulf_FMP,SouthAtlantic_FMP,Caribbean_PuertoRico_FMP,Caribbean_StCroix_FMP,Caribbean_StThomasStJohn_FMP,Management_Notes
+Blackfin Snapper,Snappers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Cubera Snapper,Snappers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,NA,NA,NA
+Gray Snapper,Snappers,Reef Fish FMP,Snapper Grouper FMP,NA,St. Croix FMP,NA,NA
+Lane Snapper,Snappers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Mutton Snapper,Snappers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Queen Snapper,Snappers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Red Snapper,Snappers,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,NA
+Silk Snapper,Snappers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Vermilion Snapper,Snappers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Wenchman Snapper,Snappers,Reef Fish FMP,NA,Puerto Rico FMP,NA,NA,NA
+Yellowtail Snapper,Snappers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Atlantic Goliath Grouper,Groupers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,"Gulf, South Atlantic, Caribbean: Harvest prohibited in federal waters"
+Black Grouper,Groupers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,NA,St. Thomas/St. John FMP,NA
+Coney,Groupers,NA,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Gag Grouper,Groupers,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,NA
+Graysby,Groupers,NA,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,NA,NA
+Nassau Grouper,Groupers,NA,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,"South Atlantic, Caribbean: Harvest prohibited in federal waters"
+Red Grouper,Groupers,Reef Fish FMP,Snapper Grouper FMP,NA,St. Croix FMP,St. Thomas/St. John FMP,NA
+Red Hind,Groupers,NA,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Rock Hind,Groupers,NA,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,NA,NA
+Scamp,Groupers,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,NA
+Snowy Grouper,Groupers,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,NA
+Speckled Hind,Groupers,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,South Atlantic: Harvest prohibited in federal waters
+Warsaw Grouper,Groupers,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,South Atlantic: Harvest prohibited in federal waters
+Yellowedge Grouper,Groupers,Reef Fish FMP,Snapper Grouper FMP,NA,NA,St. Thomas/St. John FMP,NA
+Yellowfin Grouper,Groupers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Yellowmouth Grouper,Groupers,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,NA,St. Thomas/St. John FMP,NA
+Bank Sea Bass,Sea Basses,NA,Snapper Grouper FMP,NA,NA,NA,NA
+Black Sea Bass,Sea Basses,NA,Snapper Grouper FMP,NA,NA,NA,NA
+Rock Sea Bass,Sea Basses,NA,Snapper Grouper FMP,NA,NA,NA,NA
+Almaco Jack,Jacks,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,NA
+Banded Rudderfish,Jacks,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,NA
+Bar Jack,Jacks,NA,Snapper Grouper FMP,NA,NA,NA,NA
+Greater Amberjack,Jacks,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,NA
+Lesser Amberjack,Jacks,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,NA
+Blueline Tilefish,Tilefishes,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,NA
+Golden Tilefish,Tilefishes,Reef Fish FMP,Snapper Grouper FMP,NA,NA,NA,NA
+Goldface Tilefish,Tilefishes,Reef Fish FMP,NA,NA,NA,NA,NA
+Sand Tilefish,Tilefishes,NA,Snapper Grouper FMP,NA,NA,NA,NA
+Gray Triggerfish,Triggerfishes,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,NA,NA,NA
+Ocean Triggerfish,Triggerfishes,NA,Snapper Grouper FMP,Puerto Rico FMP,NA,NA,NA
+Queen Triggerfish,Triggerfishes,NA,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Jolthead Porgy,Porgies,NA,Snapper Grouper FMP,NA,NA,St. Thomas/St. John FMP,NA
+Knobbed Porgy,Porgies,NA,Snapper Grouper FMP,NA,NA,NA,NA
+Red Porgy,Porgies,NA,Snapper Grouper FMP,NA,NA,NA,NA
+Saucereye Porgy,Porgies,NA,Snapper Grouper FMP,NA,NA,St. Thomas/St. John FMP,NA
+Scup,Porgies,NA,Snapper Grouper FMP,NA,NA,NA,"South Atlantic: Managed south of Cape Hatteras, NC"
+Whitebone Porgy,Porgies,NA,Snapper Grouper FMP,NA,NA,NA,NA
+Margate,Grunts,NA,Snapper Grouper FMP,NA,NA,St. Thomas/St. John FMP,NA
+Sailors Choice,Grunts,NA,Snapper Grouper FMP,NA,NA,NA,NA
+Tomtate,Grunts,NA,Snapper Grouper FMP,NA,NA,NA,NA
+White Grunt,Grunts,NA,Snapper Grouper FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,NA
+Hogfish,Wrasses,Reef Fish FMP,Snapper Grouper FMP,Puerto Rico FMP,NA,St. Thomas/St. John FMP,NA
+Puddingwife,Wrasses,NA,Snapper Grouper FMP,Puerto Rico FMP,NA,NA,NA
+Atlantic Spadefish,Spadefishes,NA,Snapper Grouper FMP,NA,NA,NA,NA
+Wreckfish,Wreckfishes,NA,Snapper Grouper FMP,NA,NA,NA,South Atlantic: Managed under an ITQ program
+Cobia,Coastal Migratory Pelagics,Coastal Migratory Pelagics FMP,Coastal Migratory Pelagics FMP,NA,NA,NA,Gulf & South Atlantic: Jointly managed
+King Mackerel,Coastal Migratory Pelagics,Coastal Migratory Pelagics FMP,Coastal Migratory Pelagics FMP,Puerto Rico FMP,NA,NA,Gulf & South Atlantic: Jointly managed
+Spanish Mackerel,Coastal Migratory Pelagics,Coastal Migratory Pelagics FMP,Coastal Migratory Pelagics FMP,NA,NA,NA,Gulf & South Atlantic: Jointly managed
+Dolphin (Mahi-Mahi),Pelagics,NA,Dolphin Wahoo FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,South Atlantic: Jointly managed with Mid-Atlantic & New England Councils
+Wahoo,Pelagics,NA,Dolphin Wahoo FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,South Atlantic: Jointly managed with Mid-Atlantic & New England Councils
+Red Drum,Drums,Red Drum FMP,NA,NA,NA,NA,Gulf: Harvest prohibited in federal waters
+Brown Shrimp,Shrimp,Shrimp FMP,Shrimp FMP,NA,NA,NA,NA
+Pink Shrimp,Shrimp,Shrimp FMP,Shrimp FMP,NA,NA,NA,NA
+Rock Shrimp,Shrimp,NA,Shrimp FMP,NA,NA,NA,NA
+Royal Red Shrimp,Shrimp,Shrimp FMP,NA,NA,NA,NA,NA
+White Shrimp,Shrimp,Shrimp FMP,Shrimp FMP,NA,NA,NA,NA
+Spiny Lobster,Lobsters,Spiny Lobster FMP,Spiny Lobster FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,Gulf & South Atlantic: Jointly managed
+Golden Crab,Crabs,NA,Golden Crab FMP,NA,NA,NA,South Atlantic: Commercial fishery only
+Pelagic Sargassum,Habitat / Algae,NA,Sargassum FMP,NA,NA,NA,South Atlantic: Strictly regulated; commercial harvest prohibited
+Stony Corals,Corals,Coral and Coral Reefs FMP,Coral and Live Bottom Habitat FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,"Gulf, South Atlantic, Caribbean: Harvest prohibited in federal waters"
+Octocorals,Corals,Coral and Coral Reefs FMP,Coral and Live Bottom Habitat FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,"Gulf, South Atlantic, Caribbean: Harvest prohibited in federal waters"
+Black Corals,Corals,Coral and Coral Reefs FMP,Coral and Live Bottom Habitat FMP,Puerto Rico FMP,St. Croix FMP,St. Thomas/St. John FMP,"Gulf, South Atlantic, Caribbean: Harvest prohibited in federal waters"
+Live Rock,Coral Reef Habitat,Coral and Coral Reefs FMP,Coral and Live Bottom Habitat FMP,NA,NA,NA,Gulf & South Atlantic: Limited/regulated harvest (aquacultured in South Atlantic)
