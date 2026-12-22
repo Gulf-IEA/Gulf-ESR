@@ -273,8 +273,7 @@ ssname           <- gsub("_.*",'',filtered_names); ssname # paste into gemini
 
 
 # TROPHIC LEVEL INFORMAITON ------------------------------------------------------- 
-ref <- read.csv("C:/Users/jill.thorr/Downloads/temp_cbd_speciesNameRef2_with_MH_exact-v10.csv",
-                na.strings = c("", " ", "NA"))
+
 
 # COMMERCIAL SPECIES:
 # There are 3 references on the 2017 Gulf ESR google drive and 1 on the 
@@ -282,8 +281,8 @@ ref <- read.csv("C:/Users/jill.thorr/Downloads/temp_cbd_speciesNameRef2_with_MH_
 # and it appears that the landings_CONF_ref_2016update.csv version on
 # the 2017 google drive is the most comprehensive reference
 
-# com_ref1 <- read.csv('data/intermediate/landings_ref_MKedits.csv')
-# com_ref2 <- read.csv("G:/Shared drives/NOAA Gulf-IEA/Ecosystem Status Reports/2017 Gulf ESR/ESR_2017_update/MTL_comm_landings_data/landings_ref_MKedits_2016update.csv")
+#com_ref1 <- read.csv('data/intermediate/landings_ref_MKedits.csv')
+#com_ref2 <- read.csv("G:/Shared drives/NOAA Gulf-IEA/Ecosystem Status Reports/2017 Gulf ESR/ESR_2017_update/MTL_comm_landings_data/landings_ref_MKedits_2016update.csv")
 # com_ref3 <- read.csv("G:/Shared drives/NOAA Gulf-IEA/Ecosystem Status Reports/2017 Gulf ESR/ESR_2017_update/MTL_comm_landings_data/landings_CONF_ref_2016update.csv")
 # com_ref4 <- read.csv("G:/Shared drives/NOAA Gulf-IEA/Ecosystem Status Reports/2017 Gulf ESR/ESR_2017_update/MTL_comm_landings_data/landings_ref_MKedits.csv")
 
@@ -295,30 +294,30 @@ ref <- read.csv("C:/Users/jill.thorr/Downloads/temp_cbd_speciesNameRef2_with_MH_
 # 
 # rec_ref <- read.csv("G:/Shared drives/NOAA Gulf-IEA/Ecosystem Status Reports/2017 Gulf ESR/ESR_2017_update/MTL_rec_landings_data/rec_spp_ref.csv")
 # which(rec_ref)
+ref <- read.csv("C:/Users/jill.thorr/Downloads/temp_cbd_speciesNameRef2_here_with_category_freshwater_v9.csv",
+                na.strings = c("", " ", "NA"))
 
-
-# Problems with two files having different info???
-library(dplyr)
 library(rfishbase)
 
-
-# 2. Get unique binomial scientific names (skip family/genus-only names and NAs)
-species_list <- ref %>%
+# 1. Split reference names into species vs. family-level names
+all_names <- ref %>%
   filter(!is.na(SCIENTIFIC_NAME_REF)) %>%
   pull(SCIENTIFIC_NAME_REF) %>%
   unique()
 
-# 3. Validate names against FishBase (handles older synonyms automatically)
+# Identify family names (single word ending in "idae")
+family_list <- all_names[grepl("idae$", all_names, ignore.case = TRUE)]
+species_list <- setdiff(all_names, family_list)
+
+# 2. Pull SPECIES-level trophic data
 name_map <- validate_names(species_list)
 
-# 4. Pull trophic levels from the FishBase ecology table
-eco_raw <- ecology(
+eco_species_raw <- ecology(
   species_list = unique(na.omit(name_map)),
   fields = c("Species", "FoodTroph", "FoodSeTroph", "DietTroph", "DietSeTroph")
 )
 
-# 5. Summarize to 1 row per species (in case FishBase has multiple ecology records)
-eco_summary <- eco_raw %>%
+eco_species <- eco_species_raw %>%
   group_by(Species) %>%
   summarize(
     FB_FOOD_TROPH    = mean(FoodTroph, na.rm = TRUE),
@@ -328,28 +327,53 @@ eco_summary <- eco_raw %>%
     .groups = "drop"
   ) %>%
   mutate(across(where(is.numeric), ~ ifelse(is.nan(.), NA_real_, .))) %>%
-  # Create a single preferred trophic level (DietTroph if available, else FoodTroph)
-  mutate(FB_TROPH_LEVEL = coalesce(FB_DIET_TROPH, FB_FOOD_TROPH))
-
-# 6. Join back onto your master reference table
-ref_with_troph <- ref %>%
-  left_join(eco_summary, by = c("SCIENTIFIC_NAME_REF" = "Species"))
-
-# # 7. Save updated CSV with literal NA for missing values
-# write.csv(ref_with_troph,
-#           "temp_cbd_speciesNameRef2_with_MH_exact-v11_trophic.csv",
-#           row.names = FALSE,
-#           na = "NA")
-# 
-# Quick check of coverage
-ref_with_troph %>%
-  summarize(
-    total_rows       = n(),
-    with_food_troph  = sum(!is.na(FB_FOOD_TROPH)),
-    with_diet_troph  = sum(!is.na(FB_DIET_TROPH)),
-    with_any_troph   = sum(!is.na(FB_TROPH_LEVEL))
+  mutate(
+    FB_TROPH_LEVEL = coalesce(FB_DIET_TROPH, FB_FOOD_TROPH),
+    FB_TROPH_LEVEL_TYPE = "species"
   )
 
+# 3. Pull FAMILY-level trophic data using load_taxa()
+taxa <- load_taxa()
+
+# Get all species belonging to the families in your reference table
+family_species <- taxa %>%
+  filter(Family %in% family_list) %>%
+  select(Species, Family) %>%
+  distinct()
+
+# Pull ecology records for all species in those families
+eco_family_raw <- ecology(
+  species_list = unique(family_species$Species),
+  fields = c("Species", "FoodTroph", "FoodSeTroph", "DietTroph", "DietSeTroph")
+)
+
+# Join Family name back on and average across all species in each family
+eco_family <- eco_family_raw %>%
+  left_join(family_species, by = "Species") %>%
+  group_by(Family) %>%
+  summarize(
+    FB_FOOD_TROPH    = mean(FoodTroph, na.rm = TRUE),
+    FB_FOOD_SE_TROPH = mean(FoodSeTroph, na.rm = TRUE),
+    FB_DIET_TROPH    = mean(DietTroph, na.rm = TRUE),
+    FB_DIET_SE_TROPH = mean(DietSeTroph, na.rm = TRUE),
+    .groups = "drop"
+  ) %>%
+  mutate(across(where(is.numeric), ~ ifelse(is.nan(.), NA_real_, .))) %>%
+  mutate(
+    FB_TROPH_LEVEL = coalesce(FB_DIET_TROPH, FB_FOOD_TROPH),
+    FB_TROPH_LEVEL_TYPE = "family_mean"
+  ) %>%
+  rename(SCIENTIFIC_NAME_REF = Family)
+
+# 4. Combine species and family summaries into one lookup table
+eco_all <- bind_rows(
+  eco_species %>% rename(SCIENTIFIC_NAME_REF = Species),
+  eco_family
+)
+
+# 5. Join back onto your master reference table
+ref_with_troph <- ref %>%
+  left_join(eco_all, by = "SCIENTIFIC_NAME_REF")
 
 
 
@@ -358,6 +382,92 @@ ref_with_troph %>%
 
 
 
+
+
+
+# nanana <- ref_with_troph[which(is.na(ref_with_troph$FB_TROPH_LEVEL)),]
+# table(nanana$CATEGORY)
+# 
+# # 4. Pull FishBase habitat/environment fields directly
+# fb_env <- species(
+#   species_list = unique(na.omit(name_map)),
+#   fields = c("Species", "DemersPelag", "Fresh", "Brack", "Saltwater")
+# )
+# 
+# # 5. Map FishBase fields -> your CATEGORY taxonomy
+# fb_cat <- fb_env %>%
+#   mutate(
+#     FB_CATEGORY = case_when(
+#       Fresh == 1 & Saltwater == 0 ~ "freshwater",
+#       DemersPelag %in% c("pelagic-oceanic", "bathypelagic", "pelagic") ~ "marine_pelagic",
+#       DemersPelag %in% c("pelagic-neritic") | (Brack == 1 & Saltwater == 1 & DemersPelag == "demersal") ~ "coastal",
+#       DemersPelag %in% c("demersal", "reef-associated", "bathydemersal", "benthopelagic") ~ "marine_demersal",
+#       TRUE ~ NA_character_
+#     )
+#   ) %>%
+#   select(Species, FB_CATEGORY, FB_DEMERSPELAG = DemersPelag, Fresh, Brack, Saltwater) %>%
+#   distinct(Species, .keep_all = TRUE)
+# 
+# 
+# # Problems with two files having different info???
+# library(dplyr)
+# library(rfishbase)
+# 
+
+# # 2. Get unique binomial scientific names (skip family/genus-only names and NAs)
+# species_list <- ref %>%
+#   filter(!is.na(SCIENTIFIC_NAME_REF)) %>%
+#   pull(SCIENTIFIC_NAME_REF) %>%
+#   unique()
+# 
+# # 3. Validate names against FishBase (handles older synonyms automatically)
+# name_map <- validate_names(species_list)
+# 
+# # 4. Pull trophic levels from the FishBase ecology table
+# eco_raw <- ecology(
+#   species_list = unique(na.omit(name_map)),
+#   fields = c("Species", "FoodTroph", "FoodSeTroph", "DietTroph", "DietSeTroph")
+# )
+# 
+# # 5. Summarize to 1 row per species (in case FishBase has multiple ecology records)
+# eco_summary <- eco_raw %>%
+#   group_by(Species) %>%
+#   summarize(
+#     FB_FOOD_TROPH    = mean(FoodTroph, na.rm = TRUE),
+#     FB_FOOD_SE_TROPH = mean(FoodSeTroph, na.rm = TRUE),
+#     FB_DIET_TROPH    = mean(DietTroph, na.rm = TRUE),
+#     FB_DIET_SE_TROPH = mean(DietSeTroph, na.rm = TRUE),
+#     .groups = "drop"
+#   ) %>%
+#   mutate(across(where(is.numeric), ~ ifelse(is.nan(.), NA_real_, .))) %>%
+#   # Create a single preferred trophic level (DietTroph if available, else FoodTroph)
+#   mutate(FB_TROPH_LEVEL = coalesce(FB_DIET_TROPH, FB_FOOD_TROPH))
+# 
+# # 6. Join back onto your master reference table
+# ref_with_troph <- ref %>%
+#   left_join(eco_summary, by = c("SCIENTIFIC_NAME_REF" = "Species"))
+# 
+# 
+# 
+# # # 7. Save updated CSV with literal NA for missing values
+# # write.csv(ref_with_troph,
+# #           "temp_cbd_speciesNameRef2_with_MH_exact-v11_trophic.csv",
+# #           row.names = FALSE,
+# #           na = "NA")
+# # 
+# # Quick check of coverage
+# ref_with_troph %>%
+#   summarize(
+#     total_rows       = n(),
+#     with_food_troph  = sum(!is.na(FB_FOOD_TROPH)),
+#     with_diet_troph  = sum(!is.na(FB_DIET_TROPH)),
+#     with_any_troph   = sum(!is.na(FB_TROPH_LEVEL))
+#   )
+
+
+
+# ref %>% mutate()
+# 
 uu <-oo %>%
   mutate(
     # Normalize species name to lowercase and strip special whitespace characters
@@ -367,14 +477,14 @@ uu <-oo %>%
     category = case_when(
       # Empty / NA rows
       sp == "" ~ "other",
-      
+
       # ------------------------------------------------------------------
       # 1. INVERTEBRATES
       # ------------------------------------------------------------------
       sp %in% c("chloeia viridis", "hypogastrura glancei") |
-        grepl("crab|shrimp|lobster|squid|octopus|clam|oyster|scallop|snail|conch|worm", sp) & 
+        grepl("crab|shrimp|lobster|squid|octopus|clam|oyster|scallop|snail|conch|worm", sp) &
         !grepl("eel|toadfish|blenny|goby|fish", sp) ~ "invertebrate",
-      
+
       # ------------------------------------------------------------------
       # 2. OTHER / UNIDENTIFIED / AMBIGUOUS AGGREGATES
       # ------------------------------------------------------------------
@@ -385,7 +495,7 @@ uu <-oo %>%
         "unidentified sharks", "unidentified skate or ray",
         "unidentified flounder or sole", "NA", "unidentified grouper"
       ) ~ "other",
-      
+
       # ------------------------------------------------------------------
       # 3. FRESHWATER TAXA
       # (Exclude coastal marine catfishes: gafftopsail & hardhead)
@@ -400,7 +510,7 @@ uu <-oo %>%
         grepl("catfish|bullhead", sp) |
         grepl("\\bgar\\b|gar family|gar genus", sp) |
         grepl("tilapia|sunfish", sp) ~ "freshwater",
-      
+
       # ------------------------------------------------------------------
       # 4. MARINE PELAGIC (Open water / Oceanic / Epipelagic Migratory)
       # ------------------------------------------------------------------
@@ -414,7 +524,7 @@ uu <-oo %>%
       grepl("blue shark|mako|thresher|oceanic whitetip|silky shark|dusky shark", sp) ~ "marine_pelagic",
       grepl("devil ray|manta|antenna codlet|ribbonfish|oarfish", sp) ~ "marine_pelagic",
       grepl("cutlassfish", sp) ~ "marine_pelagic",
-      
+
       # ------------------------------------------------------------------
       # 5. COASTAL (Inshore, Estuarine, Surf, Bays, Salt Marsh)
       # ------------------------------------------------------------------
@@ -427,7 +537,7 @@ uu <-oo %>%
       grepl("needlefish|houndfish|pipefish|seahorse", sp) ~ "coastal",
       grepl("stingray|cownose ray|bullnose ray|eagle ray|guitarfish|sawfish", sp) ~ "coastal",
       grepl("blacktip shark|spinner shark|bonnethead|bull shark|sharpnose shark|finetooth shark|lemon shark", sp) ~ "coastal",
-      
+
       # ------------------------------------------------------------------
       # 6. MARINE DEMERSAL (Reef, Shelf, Benthic & Slope Fishes)
       # ------------------------------------------------------------------
@@ -441,7 +551,7 @@ uu <-oo %>%
       grepl("tang|surgeonfish|doctorfish|goby|blenny|jawfish|cardinalfish|soldierfish|squirrelfish|bigeye", sp) ~ "marine_demersal",
       grepl("hake|codlet|rosefish|scorpionfish|lionfish|cornetfish|trumpetfish|gurnard", sp) ~ "marine_demersal",
       grepl("skate|electric ray|torpedo|skate or ray|smoothhound|dogfish|nurse shark|cat shark|angel shark|sand tiger|hammerhead", sp) ~ "marine_demersal",
-      
+
       # ------------------------------------------------------------------
       # DEFAULT FALLBACK
       # ------------------------------------------------------------------
