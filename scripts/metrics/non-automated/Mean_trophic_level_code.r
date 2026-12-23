@@ -24,8 +24,53 @@ plot_filename <- here(paste0("figures/plots/", root_name, "_plot.png"))
 # If intermediate data (shapefiles etc.) are needed, please put them in data>intermediate
 #   - Filename should use the syntax rootname_descriptivename
 
-managed <- read.csv(here("data/unformatted/managed_species_landings_with_trophic.csv"))
-unmanaged <- read.csv(here("data/unformatted/unmanaged_species_landings_with_trophic.csv"))
+# managed   <- read.csv(here("data/unformatted/managed_species_landings_with_trophic.csv"))
+# unmanaged <- read.csv(here("data/unformatted/unmanaged_species_landings_with_trophic.csv"))
+
+
+# Open the data
+spRef           <- read.csv('./data/reference/species_NamesInfo_refCrosswalk.csv') # species reference file
+recLandings_raw <- readRDS("data/intermediate/gulf_rec_landings_raw.rds")          # recreational landings
+comLandings_raw <- readRDS("data/intermediate/all_commercial_landings_1950_2025_nonconf_raw.rds") # commercial landings
+spFMP           <- read.csv("data/reference/species_regionalFMP.csv") %>%                         # species listed in FMPs by region
+  dplyr::select(1:5) %>% # just select Gulf FMP column
+  rename_with(toupper)   # make uppercase for consistancy
+
+# PREP LANDINGS DATA ------------------------------------------------
+
+# Commercial landings
+comLandings <- left_join(comLandings_raw %>% mutate(SPECIES_ITIS = as.numeric(SPECIES_ITIS)),
+                         spRef[c('COMMON_NAME_REF', 'SCIENTIFIC_NAME_REF', 'COMM_COMMON_NAME', # Add the species information from the reference file
+                                 'COMM_SPECIES_ITIS', 'TROPHIC_LEVEL','FMP_COMMON_NAME',
+                                 'FRESHWATER')] %>%
+                           # Drop the multiple bluefin tuna rows related to size (required for MRIP data)
+                           group_by(COMM_SPECIES_ITIS,SCIENTIFIC_NAME_REF) %>%
+                           slice(1),
+                         by = c('COMMON_NAME'='COMM_COMMON_NAME','SPECIES_ITIS'='COMM_SPECIES_ITIS')) %>%
+  # Add the species FMP information to identify managed vs unmanaged species
+  left_join(., spFMP,by=c('COMMON_NAME_REF', 'SCIENTIFIC_NAME_REF','FMP_COMMON_NAME')) %>% # Note -- species not listed in a FMP are considered 'UNMANAGED' (will have NA for GULF_FMP column)
+  # Drop freshwater species
+  filter(FRESHWATER == 0)
+
+# Recreational landings -- drop rows with no species identifer (just a blank row with no info) 
+# then prep data similar to commercial landings
+recland     <- recLandings_raw[-which(is.na(recLandings_raw$NEW_COM) & is.na(recLandings_raw$SP_CODE) & is.na(recLandings_raw$NEW_SCI)),]
+recLandings <- left_join(recland %>% 
+                           mutate(SP_CODE = as.numeric(SP_CODE), SPECIES_ITIS = as.numeric(SPECIES_ITIS)),
+                         spRef[c('COMMON_NAME_REF', 'SCIENTIFIC_NAME_REF', 'MRIP_NEW_COM', # Add the species information from the reference file
+                                 'MRIP_NEW_SCI', 'MRIP_SP_CODE', 'MRIP_SPECIES_ITIS', 
+                                 'TROPHIC_LEVEL','FMP_COMMON_NAME',
+                                 'FRESHWATER')],
+                         by = c('NEW_COM'='MRIP_NEW_COM',
+                                'NEW_SCI'='MRIP_NEW_SCI',
+                                'SP_CODE'='MRIP_SP_CODE',
+                                'SPECIES_ITIS' = 'MRIP_SPECIES_ITIS')) %>%
+  # Add the species FMP information to identify managed vs unmanaged species
+  left_join(., spFMP,by=c('COMMON_NAME_REF', 'SCIENTIFIC_NAME_REF','FMP_COMMON_NAME')) %>% # Note -- species not listed in a FMP are considered 'UNMANAGED' (will have NA for GULF_FMP column)
+  # Drop freshwater species
+  filter(FRESHWATER == 0) %>%
+  # Need to exclude FL_REG = 3 from the unmanaged AND managed recreational landings - this is south Florida counties that are not part of Gulf managed species. 
+  filter(FL_REG != 3)
 
 #----------------------------------------------------
 #### 2. Clean data and create time series csv ####
@@ -37,37 +82,43 @@ unmanaged <- read.csv(here("data/unformatted/unmanaged_species_landings_with_tro
 #Define header components for the data rows (ignore year). Fill in the blanks here.
 # Calculate annual catch-weighted mean trophic level.
 calculate_mtl <- function(data) {
-
+  
   years <- sort(unique(data$LAND_YEAR))
-
+  
   mtl <- sapply(years, function(y) {
-
+    
     d <- data[data$LAND_YEAR == y, ]
-
+    
     # Use only positive landings with known trophic levels
     valid <- !is.na(d$`TOTAL_LIVE_POUNDS`) &
       is.finite(d$`TOTAL_LIVE_POUNDS`) &
       d$`TOTAL_LIVE_POUNDS` > 0 &
-      !is.na(d$trophic) &
-      is.finite(d$trophic)
-
+      !is.na(d$TROPHIC_LEVEL) &
+      is.finite(d$TROPHIC_LEVEL)
+    
     d <- d[valid, ]
-
+    
     if (nrow(d) == 0) {
       return(NA_real_)
     }
-
+    
     weighted.mean(
-      d$trophic,
+      d$TROPHIC_LEVEL,
       d$`TOTAL_LIVE_POUNDS`
     )
   })
-
+  
   data.frame(year = years, MTL = as.numeric(mtl))
 }
 
-managed_mtl <- calculate_mtl(managed)
-unmanaged_mtl <- calculate_mtl(unmanaged)
+# managed_mtl <- calculate_mtl(managed)
+# unmanaged_mtl <- calculate_mtl(unmanaged)
+
+commercial_managed   <- calculate_mtl(comLandings[which(!is.na(comLandings$GULF_FMP)),])
+commercial_unmanaged <- calculate_mtl(comLandings[which(is.na(comLandings$GULF_FMP)),])
+
+recreational_managed   <- calculate_mtl(recLandings[which(!is.na(recLandings$GULF_FMP)),]) # START HERE
+recreational_unmanaged <- calculate_mtl(recLandings[which(is.na(recLandings$GULF_FMP)),])
 
 # Combine the two annual time series
 your_data <- merge(
