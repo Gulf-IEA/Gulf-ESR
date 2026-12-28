@@ -5,14 +5,19 @@
 library(IEAnalyzeR)
 library(here)
 library(ggplot2)
+library(dplyr)
 
 # File Naming Setup.
 # !! Auto generated-Do Not Change !!
-root_name <- "Mean_trophic_level"
+root_name_bySector      <- "Mean_trophic_level_bySector"
+csv_filename_bySector    <- here(paste0("data/formatted/formatted_csvs/", root_name_bySector, "_formatted.csv"))
+object_filename_bySector <- here(paste0("data/formatted/final_objects/", root_name_bySector, "_object.rds"))
+plot_filename_bySector   <- here(paste0("figures/plots/", root_name_bySector, "_plot.png"))
 
-csv_filename <- here(paste0("data/formatted/formatted_csvs/", root_name, "_formatted.csv"))
-object_filename <- here(paste0("data/formatted/final_objects/", root_name, "_object.rds"))
-plot_filename <- here(paste0("figures/plots/", root_name, "_plot.png"))
+root_name_combined       <- "Mean_trophic_level_combined"
+csv_filename_combined    <- here(paste0("data/formatted/formatted_csvs/", root_name_combined, "_formatted.csv"))
+object_filename_combined <- here(paste0("data/formatted/final_objects/", root_name_combined, "_object.rds"))
+plot_filename_combined   <- here(paste0("figures/plots/", root_name_combined, "_plot.png"))
 
 #----------------------------------------------------
 #### 1. Read Data ####
@@ -33,8 +38,8 @@ spRef           <- read.csv('./data/reference/species_NamesInfo_refCrosswalk.csv
 recLandings_raw <- readRDS("data/intermediate/gulf_rec_landings_raw.rds")          # recreational landings
 comLandings_raw <- readRDS("data/intermediate/all_commercial_landings_1950_2025_nonconf_raw.rds") # commercial landings
 spFMP           <- read.csv("data/reference/species_regionalFMP.csv") %>%                         # species listed in FMPs by region
-  dplyr::select(1:5) %>% # just select Gulf FMP column
-  rename_with(toupper)   # make uppercase for consistancy
+                   dplyr::select(1:5) %>% # just select Gulf FMP column
+                   rename_with(toupper)   # make uppercase for consistancy
 
 # PREP LANDINGS DATA ------------------------------------------------
 
@@ -50,7 +55,9 @@ comLandings <- left_join(comLandings_raw %>% mutate(SPECIES_ITIS = as.numeric(SP
   # Add the species FMP information to identify managed vs unmanaged species
   left_join(., spFMP,by=c('COMMON_NAME_REF', 'SCIENTIFIC_NAME_REF','FMP_COMMON_NAME')) %>% # Note -- species not listed in a FMP are considered 'UNMANAGED' (will have NA for GULF_FMP column)
   # Drop freshwater species
-  filter(FRESHWATER == 0)
+  filter(FRESHWATER == 0) %>%
+  # Make names the same for both recreational and commercial datasets
+  dplyr::rename(YEAR = LAND_YEAR)
 
 # Recreational landings -- drop rows with no species identifer (just a blank row with no info) 
 # then prep data similar to commercial landings
@@ -70,7 +77,28 @@ recLandings <- left_join(recland %>%
   # Drop freshwater species
   filter(FRESHWATER == 0) %>%
   # Need to exclude FL_REG = 3 from the unmanaged AND managed recreational landings - this is south Florida counties that are not part of Gulf managed species. 
-  filter(FL_REG != 3)
+  filter(FL_REG != 3) %>%
+  # Make names the same for both recreational and commercial datasets
+  dplyr::rename(TOTAL_LIVE_POUNDS = LBSEST_SECWWT)
+
+
+# Identify managed and not managed species
+commercial_managed     <- comLandings[which(!is.na(comLandings$GULF_FMP)),]
+commercial_unmanaged   <- comLandings[which(is.na(comLandings$GULF_FMP)),]
+
+recreational_managed   <- recLandings[which(!is.na(recLandings$GULF_FMP)),]
+recreational_unmanaged <- recLandings[which(is.na(recLandings$GULF_FMP)),]
+
+
+# Combine commercial and recreational by managed and unmanaged
+keepCols <- c('COMMON_NAME_REF','YEAR','TOTAL_LIVE_POUNDS','TROPHIC_LEVEL',
+              'FMP_COMMON_NAME','GROUP_CATEGORY','GULF_FMP')
+manLand   <- rbind(commercial_managed[keepCols]     %>% mutate(SECTOR = 'COMMERCIAL'),
+                   recreational_managed[keepCols]   %>% mutate(SECTOR = 'RECREATIONAL'))
+unmanLand <- rbind(commercial_unmanaged[keepCols]   %>% mutate(SECTOR = 'COMMERCIAL'),
+                   recreational_unmanaged[keepCols] %>% mutate(SECTOR = 'RECREATIONAL'))
+
+
 
 #----------------------------------------------------
 #### 2. Clean data and create time series csv ####
@@ -83,11 +111,11 @@ recLandings <- left_join(recland %>%
 # Calculate annual catch-weighted mean trophic level.
 calculate_mtl <- function(data) {
   
-  years <- sort(unique(data$LAND_YEAR))
+  years <- sort(unique(data$YEAR))
   
   mtl <- sapply(years, function(y) {
     
-    d <- data[data$LAND_YEAR == y, ]
+    d <- data[data$YEAR == y, ]
     
     # Use only positive landings with known trophic levels
     valid <- !is.na(d$`TOTAL_LIVE_POUNDS`) &
@@ -111,55 +139,91 @@ calculate_mtl <- function(data) {
   data.frame(year = years, MTL = as.numeric(mtl))
 }
 
-# managed_mtl <- calculate_mtl(managed)
-# unmanaged_mtl <- calculate_mtl(unmanaged)
 
-commercial_managed   <- calculate_mtl(comLandings[which(!is.na(comLandings$GULF_FMP)),])
-commercial_unmanaged <- calculate_mtl(comLandings[which(is.na(comLandings$GULF_FMP)),])
+# Calculate MTL for each dataset 
+managed_mtl                <- calculate_mtl(manLand)
+unmanaged_mtl              <- calculate_mtl(unmanLand)
 
-recreational_managed   <- calculate_mtl(recLandings[which(!is.na(recLandings$GULF_FMP)),]) # START HERE
-recreational_unmanaged <- calculate_mtl(recLandings[which(is.na(recLandings$GULF_FMP)),])
+commercial_managed_MTL     <- calculate_mtl(comLandings[which(!is.na(comLandings$GULF_FMP)),])
+commercial_unmanaged_MTL   <- calculate_mtl(comLandings[which(is.na(comLandings$GULF_FMP)),])
+
+recreational_managed_MTL   <- calculate_mtl(recLandings[which(!is.na(recLandings$GULF_FMP)),]) # START HERE
+recreational_unmanaged_MTL <- calculate_mtl(recLandings[which(is.na(recLandings$GULF_FMP)),])
 
 # Combine the two annual time series
 your_data <- merge(
-  managed_mtl,
-  unmanaged_mtl,
+  merge(commercial_managed_MTL,  commercial_unmanaged_MTL,  by = 'year',all= T,suffixes = c("_commercial_managed",  "_commercial_unmanaged")),
+  merge(recreational_managed_MTL,recreational_unmanaged_MTL,by = 'year',all= T,suffixes = c("_recreational_managed","_recreational_unmanaged")),
   by = "year",
-  all = TRUE,
-  suffixes = c("_managed", "_unmanaged")
+  all = TRUE
 )
+
+# Add the combined time series 
+your_data <- merge(
+  your_data,
+  merge(managed_mtl %>% filter(year >= 1981), # Make 1950-1980 NAs because only commercial
+        unmanaged_mtl%>% filter(year >= 1981),by = 'year',all= T,suffixes = c("_combined_managed","_combined_unmanaged")),
+  by = "year",
+  all = TRUE
+)
+
 
 # Arrange columns in the required format
 names(your_data) <- c(
   "year",
-  "Managed species",
-  "Unmanaged species"
+  "Commercial managed species",
+  "Commercial unmanaged species",
+  "Recreational managed species",
+  "Recreational unmanaged species",
+  "Combined managed species",
+  "Combined unmanaged species"
 )
 
 your_data <- your_data[order(your_data$year), ]
 
 # Define header components for the data rows (ignore year).
 indicator_names <- c(
-  "Managed species",
-  "Unmanaged Species"
+  "Commercial managed species",
+  "Commercial unmanaged species",
+  "Recreational managed species",
+  "Recreational unmanaged species",
+  "Combined managed species",
+  "Combined unmanaged species"
 )
 
 unit_names <- c(
+  "Trophic level",
+  "Trophic level",
+  "Trophic level",
+  "Trophic level",
   "Trophic level",
   "Trophic level"
 )
 
 extent_names <- c(
-  "Managed species",
-  "Unmanaged species"
+  "Commercial managed species",
+  "Commercial unmanaged species",
+  "Recreational managed species",
+  "Recreational unmanaged species",
+  "managed species",
+  "unmanaged species"
 )
 
-formatted_data <- IEAnalyzeR::convert_cleaned_data(
+formatted_data_combined <- IEAnalyzeR::convert_cleaned_data(
   your_data,
   indicator_names,
   unit_names,
   extent_names
 )
+
+formatted_data_bySector <- IEAnalyzeR::convert_cleaned_data(
+  your_data[c(1:5)],
+  indicator_names[1:4],
+  unit_names[1:4],
+  extent_names[1:4]
+)
+
+
 
 
 #----------------------------------------------------
@@ -167,7 +231,10 @@ formatted_data <- IEAnalyzeR::convert_cleaned_data(
  
 # This will save your data to the appropriate folder.
 
-write.csv(formatted_data, file = csv_filename, row.names = F)
+write.csv(formatted_data_combined, file = csv_filename_combined, row.names = F)
+write.csv(formatted_data_bySector, file = csv_filename_bySector, row.names = F)
+
+
 
 #----------------------------------------------------
 #### 4. Create Data_Prep object ####
@@ -175,15 +242,16 @@ write.csv(formatted_data, file = csv_filename, row.names = F)
 #Please use your formatted csv to create a "data_prep" object.
 #For more info on the data_prep function see the vignette linked above.
 
-data_obj <- IEAnalyzeR::data_prep(csv_filename)
+data_obj_combined <- IEAnalyzeR::data_prep(csv_filename_combined)
+data_obj_bySector <- IEAnalyzeR::data_prep(csv_filename_bySector)
 
 
 #----------------------------------------------------
 #### 5. Save Formatted data_prep object ####
 
 #This will save your data to the appropriate folder.
-  
-saveRDS(data_obj, file = object_filename)
+saveRDS(data_obj_combined, file = object_filename_combined)
+saveRDS(data_obj_bySector, file = object_filename_bySector)
 
 
 #----------------------------------------------------
@@ -192,12 +260,22 @@ saveRDS(data_obj, file = object_filename)
 # For more info on the plot_fn_obj function go HERE
 
 #IEAnalyzeR::plot_fn_obj(df_obj = data_obj, trend = TRUE)
-p <- IEAnalyzeR::plot_fn_obj(df_obj = data_obj, trend = TRUE) +
-  ggplot2::labs(title = "Catch Weighted Mean Trophic Level")
+p_cbd    <- IEAnalyzeR::plot_fn_obj(df_obj = data_obj_combined, trend = TRUE) +
+            ggplot2::labs(title = "Catch Weighted Mean Trophic Level")
+p_sector <- IEAnalyzeR::plot_fn_obj(df_obj = data_obj_bySector, trend = TRUE) +
+            ggplot2::labs(title = "Catch Weighted Mean Trophic Level")
+
 
 #----------------------------------------------------
 #### 7. Save plot ####
 # This will save the plot to the correct folder.
 # Adjust height & width using (height=, width=, unit="in") if needed.
 
-ggsave(filename = plot_filename, plot=p)
+# The trend dot/arrow icons sit to the right of each panel, so leave room for them
+# (extra panel spacing + right margin); otherwise they are covered or cut off.
+p_save_cbd <- p_cbd + ggplot2::theme(
+  panel.spacing.x = grid::unit(1.2, "in"),
+  plot.margin = grid::unit(c(0.15, 1.3, 0.15, 0.15), "in")
+)
+ggsave(filename = plot_filename_combined, plot = p_save_cbd, height = 10, width = 20, unit = 'in')
+
