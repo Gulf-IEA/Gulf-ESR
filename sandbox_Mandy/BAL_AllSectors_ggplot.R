@@ -73,7 +73,7 @@ if(!plotACT){
 # Color palette
 BAL_palette <- c(
   'Landings'      = 'black',
-  'ACL'           =  "#e41a1c",
+  'ACL'           = '#e41a1c',
   'ACT'           = 'orange1',
   'Stock Biomass' = "#1E90FF" 
 )
