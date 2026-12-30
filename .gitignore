@@ -3,6 +3,7 @@
 .RData
 .Ruserdata
 *.Rproj
+settings.json
 
 /.quarto/
 
