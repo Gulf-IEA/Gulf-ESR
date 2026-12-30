@@ -421,7 +421,7 @@ ggsave(filename = plot_filename,height=3, width=6, unit="in")
 ```{r}
 root_name_contour<- "SST_Tripole_contour"
 
-csv_filename_contour<-here(paste0("data/intermediate", root_name_contour, ".csv")) 
+csv_filename_contour<-here("data", "intermediate", paste0(root_name_contour, ".csv"))
 plot_filename_contour<-here(paste0("figures/plots/", root_name_contour, "_plot.png"))
 ```
 
